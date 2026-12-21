@@ -1,0 +1,994 @@
+LEVEL AKUN,KATEGORI,PENGIKUT,GENDER PENONTON DOMINAN,PERSENTASE PENONTON,RENTANG UMUR,LENCANA AKUN,GMV,PRODUK TERJUAL,RATA RATA TAYANGAN,INTERAKSI,KLASTER,NAMA KLASTER,KLASTER 3 FITUR,ID KREATOR
+Lv. 0,Pakaian & Dalaman Wanita,4800.0,Perempuan,"28%,",25-34,,Rp1JT+,7200.0,557.0,0.7,0,Kreator Kecil Laris,0,K0001
+Lv. 7,Pakaian & Dalaman Wanita,130000.0,Laki-laki,"44%,",25-34,Star Creator,"Rp2,9M",54500.0,1500.0,1.5,1,Kreator Besar,1,K0002
+Lv. 6,Pakaian & Dalaman Wanita,11600.0,Perempuan,"36%,",25-34,Star Creator,"Rp580,8jt",18500.0,120.0,1.2,0,Kreator Kecil Laris,0,K0003
+Lv. 7,Pakaian & Dalaman Wanita,24000.0,Perempuan,"65%,",25-34,Star Creator,Rp1JT+,9400.0,1400.0,1.1,1,Kreator Besar,1,K0004
+Lv. 7,Pakaian & Dalaman Wanita,28000.0,Perempuan,"24%,",25-34,Star Creator,Rp1JT+,23900.0,11000.0,0.5,1,Kreator Besar,1,K0005
+Lv. 6,Pakaian & Dalaman Wanita,9600.0,Perempuan,"12%,",25-34,Star Creator,"Rp290,5jt",8600.0,565.0,0.6,0,Kreator Kecil Laris,0,K0006
+Lv. 7,Pakaian & Dalaman Wanita,83200.0,Perempuan,"57%,",25-34,Star Creator,"Rp1,2M",13400.0,26700.0,4.0,2,Kreator Interaktif,1,K0007
+Lv. 7,Pakaian & Dalaman Wanita,283100.0,Perempuan,"51%,",25-34,Star Creator,"Rp1,5M",53600.0,4100.0,0.3,1,Kreator Besar,1,K0008
+Lv. 6,Pakaian & Dalaman Wanita,183000.0,Perempuan,"57%,",35-44,,Rp1JT+,5200.0,566.0,0.4,1,Kreator Besar,1,K0009
+Lv. 3,Pakaian & Dalaman Wanita,2800.0,Laki-laki,"31%,",18-24,,"Rp325,4jt",8200.0,2.0,1.7,3,Kreator Laris Minim Tayangan,2,K0010
+Lv. 6,Pakaian & Dalaman Wanita,20100.0,Perempuan,"35%,",25-34,Star Creator,"Rp234,5jt",6500.0,6.0,1.7,3,Kreator Laris Minim Tayangan,2,K0011
+Lv. 4,Pakaian & Dalaman Wanita,1600.0,Laki-laki,"34%,",25-34,,"Rp73,5jt",2800.0,643.0,1.1,0,Kreator Kecil Laris,0,K0012
+Lv. 7,Pakaian & Dalaman Wanita,22200.0,Perempuan,"52%,",25-34,Star Creator,Rp3M,30000.0,1200.0,0.6,1,Kreator Besar,1,K0013
+Lv. 7,Pakaian & Dalaman Wanita,99900.0,Perempuan,"52%,",25-34,Star Creator,Rp1JT+,27400.0,27600.0,0.8,1,Kreator Besar,1,K0014
+Lv. 7,Pakaian & Dalaman Wanita,16700.0,Perempuan,"42%,",25-34,Star Creator,"Rp908,4jt",11400.0,469.0,0.6,0,Kreator Kecil Laris,0,K0015
+Lv. 7,Pakaian & Dalaman Wanita,702400.0,Perempuan,"46%,",25-34,Star Creator,Rp1JT+,66700.0,4900.0,1.4,1,Kreator Besar,1,K0016
+Lv. 7,Pakaian & Dalaman Wanita,9300.0,Perempuan,"44%,",25-34,,Rp1JT+,15900.0,904.0,1.3,0,Kreator Kecil Laris,0,K0017
+Lv. 4,Pakaian & Dalaman Wanita,4000.0,Laki-laki,"21%,",25-34,,"Rp137,6jt",4900.0,494.0,1.8,0,Kreator Kecil Laris,0,K0018
+Lv. 1,Pakaian & Dalaman Wanita,1800.0,Perempuan,"30%,",25-34,,Rp1JT+,8700.0,576.0,0.9,0,Kreator Kecil Laris,0,K0019
+Lv. 4,Pakaian & Dalaman Wanita,35200.0,Perempuan,"44%,",25-34,Star Creator,Rp1JT+,3100.0,288.0,1.4,0,Kreator Kecil Laris,0,K0020
+Lv. 5,Pakaian & Dalaman Wanita,2000.0,Perempuan,"18%,",35-44,,"Rp192,6jt",6000.0,713.0,0.5,0,Kreator Kecil Laris,0,K0021
+Lv. 6,Pakaian & Dalaman Wanita,13500.0,Perempuan,"48%,",25-34,Star Creator,"Rp576,8jt",13200.0,356.0,0.6,0,Kreator Kecil Laris,0,K0022
+Lv. 6,Pakaian & Dalaman Wanita,2900.0,Laki-laki,"33%,",25-34,,Rp1JT+,7500.0,483.0,2.0,0,Kreator Kecil Laris,0,K0023
+Lv. 4,Pakaian & Dalaman Wanita,59500.0,Laki-laki,"39%,",25-34,,Rp1JT+,21600.0,4700.0,7.1,2,Kreator Interaktif,1,K0024
+Lv. 5,Pakaian & Dalaman Wanita,1700.0,Perempuan,"22%,",25-34,,Rp209jt,5800.0,472.0,0.7,0,Kreator Kecil Laris,0,K0025
+Lv. 6,Pakaian & Dalaman Wanita,104000.0,Perempuan,"42%,",25-34,,Rp1JT+,18400.0,468.0,1.2,1,Kreator Besar,1,K0026
+Lv. 7,Pakaian & Dalaman Wanita,904100.0,Perempuan,"49%,",25-34,Star Creator,"Rp26,7M",252800.0,81600.0,0.5,1,Kreator Besar,1,K0027
+Lv. 5,Pakaian & Dalaman Wanita,4000.0,Laki-laki,"34%,",25-34,Star Creator,Rp1JT+,3800.0,538.0,2.0,0,Kreator Kecil Laris,0,K0028
+Lv. 6,Pakaian & Dalaman Wanita,170000.0,Perempuan,"57%,",35-44,Star Creator,Rp1JT+,7300.0,3.0,3.1,3,Kreator Laris Minim Tayangan,2,K0029
+Lv. 5,Pakaian & Dalaman Wanita,4500.0,Perempuan,"37%,",25-34,,"Rp158,5jt",7300.0,339.0,2.4,0,Kreator Kecil Laris,0,K0030
+Lv. 7,Pakaian & Dalaman Wanita,3300.0,Perempuan,"47%,",18-24,Star Creator,Rp1JT+,14900.0,1200.0,1.7,0,Kreator Kecil Laris,0,K0031
+Lv. 4,Pakaian & Dalaman Wanita,4900.0,Perempuan,"39%,",25-34,,Rp1JT+,4700.0,1400.0,1.6,0,Kreator Kecil Laris,0,K0032
+Lv. 7,Pakaian & Dalaman Wanita,15100.0,Perempuan,"45%,",25-34,Star Creator,Rp1JT+,40500.0,2100.0,0.8,1,Kreator Besar,1,K0033
+Lv. 7,Pakaian & Dalaman Wanita,52600.0,Laki-laki,"35%,",25-34,Star Creator,"Rp1,6M",17400.0,2600.0,3.5,2,Kreator Interaktif,1,K0034
+Lv. 6,Pakaian & Dalaman Wanita,22200.0,Laki-laki,"27%,",25-34,,"Rp409,5jt",9300.0,1400.0,3.3,2,Kreator Interaktif,1,K0035
+Lv. 7,Pakaian & Dalaman Wanita,88000.0,Laki-laki,"56%,",25-34,Star Creator,"Rp862,4jt",12700.0,238.0,0.6,1,Kreator Besar,1,K0036
+Lv. 6,Pakaian & Dalaman Wanita,17300.0,Laki-laki,"68%,",18-24,Star Creator,"Rp406,8jt",7100.0,1200.0,1.7,0,Kreator Kecil Laris,0,K0037
+Lv. 3,Pakaian & Dalaman Wanita,2900.0,Perempuan,"38%,",25-34,,"Rp364,6jt",10200.0,116.0,1.8,0,Kreator Kecil Laris,0,K0038
+Lv. 6,Pakaian & Dalaman Wanita,1100.0,Perempuan,"40%,",25-34,,Rp1JT+,5700.0,977.0,1.0,0,Kreator Kecil Laris,0,K0039
+Lv. 6,Pakaian & Dalaman Wanita,12300.0,Perempuan,"15%,",25-34,,"Rp502,6jt",9300.0,1400.0,1.6,0,Kreator Kecil Laris,0,K0040
+Lv. 4,Pakaian & Dalaman Wanita,3700.0,Laki-laki,"33%,",25-34,,"Rp125,9jt",6000.0,181.0,1.9,0,Kreator Kecil Laris,0,K0041
+Lv. 5,Pakaian & Dalaman Wanita,21600.0,Perempuan,"44%,",25-34,Star Creator,"Rp126,1jt",3400.0,411.0,0.7,0,Kreator Kecil Laris,0,K0042
+Lv. 6,Pakaian & Dalaman Wanita,17400.0,Laki-laki,"42%,",25-34,Star Creator,Rp1JT+,7900.0,348.0,1.3,0,Kreator Kecil Laris,0,K0043
+Lv. 6,Pakaian & Dalaman Wanita,45600.0,Perempuan,"52%,",25-34,,Rp1JT+,10200.0,1400.0,0.5,1,Kreator Besar,1,K0044
+Lv. 6,Pakaian & Dalaman Wanita,2600.0,Perempuan,"21%,",25-34,,"Rp385,6jt",6500.0,1400.0,0.5,0,Kreator Kecil Laris,0,K0045
+Lv. 4,Pakaian & Dalaman Wanita,15000.0,Perempuan,"23%,",25-34,,Rp1JT+,9000.0,383.0,0.9,0,Kreator Kecil Laris,0,K0046
+Lv. 7,Pakaian & Dalaman Wanita,34000.0,Perempuan,"48%,",25-34,Star Creator,"Rp1,1M",11600.0,564.0,1.0,1,Kreator Besar,1,K0047
+Lv. 5,Pakaian & Dalaman Wanita,3300.0,Perempuan,"36%,",25-34,,Rp184jt,5600.0,100.0,1.6,0,Kreator Kecil Laris,0,K0048
+Lv. 5,Pakaian & Dalaman Wanita,30700.0,Perempuan,"60%,",25-34,Star Creator,"Rp107,6jt",2100.0,134.0,0.8,0,Kreator Kecil Laris,0,K0049
+Lv. 6,Pakaian & Dalaman Wanita,12600.0,Perempuan,"35%,",25-34,,"Rp434,9jt",10500.0,131.0,0.8,0,Kreator Kecil Laris,0,K0050
+Lv. 4,Pakaian & Dalaman Wanita,1400.0,Perempuan,"24%,",35-44,,"Rp249,8jt",4100.0,595.0,0.6,0,Kreator Kecil Laris,0,K0051
+Lv. 6,Pakaian & Dalaman Wanita,15700.0,Perempuan,"60%,",25-34,Star Creator,"Rp1,1M",10400.0,3500.0,1.1,1,Kreator Besar,1,K0052
+Lv. 5,Pakaian & Dalaman Wanita,1700.0,Perempuan,"23%,",55+,,Rp1JT+,2800.0,321.0,0.8,0,Kreator Kecil Laris,0,K0053
+Lv. 7,Pakaian & Dalaman Wanita,17900.0,Perempuan,"53%,",25-34,Star Creator,"Rp890,2jt",11600.0,1200.0,1.1,1,Kreator Besar,1,K0054
+Lv. 6,Pakaian & Dalaman Wanita,1700.0,Perempuan,"27%,",25-34,,Rp1JT+,5100.0,694.0,0.4,0,Kreator Kecil Laris,0,K0055
+Lv. 7,Pakaian & Dalaman Wanita,38000.0,Laki-laki,"30%,",25-34,Star Creator,"Rp1,8M",15600.0,1700.0,2.5,1,Kreator Besar,1,K0056
+Lv. 7,Pakaian & Dalaman Wanita,8800.0,Perempuan,"50%,",25-34,Star Creator,Rp1JT+,22000.0,38.0,1.3,3,Kreator Laris Minim Tayangan,2,K0057
+Lv. 7,Pakaian & Dalaman Wanita,391700.0,Perempuan,"60%,",25-34,Star Creator,Rp1JT+,16400.0,2400.0,1.1,1,Kreator Besar,1,K0058
+Lv. 1,Pakaian & Dalaman Wanita,2200.0,Perempuan,"41%,",25-34,,Rp1JT+,5300.0,1300.0,1.3,0,Kreator Kecil Laris,0,K0059
+Lv. 7,Pakaian & Dalaman Wanita,109700.0,Perempuan,"50%,",35-44,Star Creator,"Rp1,3M",21900.0,1600.0,0.6,1,Kreator Besar,1,K0060
+Lv. 5,Pakaian & Dalaman Wanita,10400.0,Perempuan,"35%,",25-34,Star Creator,"Rp101,1jt",3800.0,59.0,0.7,0,Kreator Kecil Laris,0,K0061
+Lv. 2,Pakaian & Dalaman Wanita,15000.0,Laki-laki,"63%,",25-34,,"Rp747,2jt",9200.0,1900.0,0.9,0,Kreator Kecil Laris,0,K0062
+Lv. 6,Pakaian & Dalaman Wanita,2800.0,Perempuan,"23%,",25-34,,Rp1JT+,9500.0,605.0,2.0,0,Kreator Kecil Laris,0,K0063
+Lv. 1,Pakaian & Dalaman Wanita,4000.0,Perempuan,"30%,",25-34,,Rp1JT+,8600.0,706.0,0.7,0,Kreator Kecil Laris,0,K0064
+Lv. 6,Pakaian & Dalaman Wanita,3000.0,Perempuan,"32%,",25-34,Star Creator,Rp652jt,11900.0,1600.0,1.6,0,Kreator Kecil Laris,0,K0065
+Lv. 6,Pakaian & Dalaman Wanita,3300.0,Perempuan,"24%,",45-54,,"Rp642,3jt",10300.0,6300.0,0.6,0,Kreator Kecil Laris,0,K0066
+Lv. 1,Pakaian & Dalaman Wanita,1100.0,Perempuan,"18%,",25-34,,"Rp136,5jt",3600.0,728.0,1.0,0,Kreator Kecil Laris,0,K0067
+Lv. 4,Pakaian & Dalaman Wanita,20600.0,Laki-laki,"33%,",25-34,,"Rp511,3jt",11900.0,3800.0,4.5,2,Kreator Interaktif,1,K0068
+Lv. 4,Pakaian & Dalaman Wanita,11100.0,Perempuan,"21%,",18-24,,"Rp206,5jt",6300.0,340.0,3.2,2,Kreator Interaktif,0,K0069
+Lv. 4,Pakaian & Dalaman Wanita,6300.0,Perempuan,"62%,",25-34,,"Rp350,7jt",6200.0,570.0,0.4,0,Kreator Kecil Laris,0,K0070
+Lv. 7,Pakaian & Dalaman Wanita,59800.0,Perempuan,"34%,",25-34,Star Creator,Rp1JT+,61500.0,878.0,0.6,1,Kreator Besar,1,K0071
+Lv. 5,Pakaian & Dalaman Wanita,82600.0,Perempuan,"45%,",35-44,Star Creator,"Rp150,4jt",3600.0,487.0,1.8,1,Kreator Besar,1,K0072
+Lv. 5,Pakaian & Dalaman Wanita,18100.0,Perempuan,"47%,",25-34,Star Creator,"Rp126,5jt",4300.0,195.0,1.1,0,Kreator Kecil Laris,0,K0073
+Lv. 2,Pakaian & Dalaman Wanita,24000.0,Laki-laki,"33%,",25-34,,"Rp216,2jt",5900.0,5400.0,7.3,2,Kreator Interaktif,1,K0074
+Lv. 3,Pakaian & Dalaman Wanita,137600.0,Laki-laki,"30%,",25-34,,Rp813jt,9300.0,1600.0,1.7,1,Kreator Besar,1,K0075
+Lv. 7,Pakaian & Dalaman Wanita,52000.0,Laki-laki,"36%,",25-34,,"Rp1,9M",31200.0,896.0,1.0,1,Kreator Besar,1,K0076
+Lv. 6,Pakaian & Dalaman Wanita,55300.0,Perempuan,"53%,",25-34,Star Creator,Rp1JT+,7700.0,486.0,0.8,1,Kreator Besar,1,K0077
+Lv. 7,Pakaian & Dalaman Wanita,56300.0,Perempuan,"54%,",25-34,,Rp1JT+,11000.0,2300.0,0.5,1,Kreator Besar,1,K0078
+Lv. 1,Pakaian & Dalaman Wanita,1800.0,Perempuan,"21%,",25-34,,"Rp507,8jt",12700.0,2800.0,0.7,0,Kreator Kecil Laris,0,K0079
+Lv. 6,Pakaian & Dalaman Wanita,1900.0,Perempuan,"33%,",25-34,Pernah diundang,"Rp310,5jt",9500.0,608.0,3.7,0,Kreator Kecil Laris,0,K0080
+Lv. 7,Pakaian & Dalaman Wanita,27400.0,Perempuan,"26%,",45-54,Star Creator,"Rp2,6M",42100.0,12300.0,0.7,1,Kreator Besar,1,K0081
+Lv. 7,Pakaian & Dalaman Wanita,32600.0,Perempuan,"50%,",25-34,,Rp1JT+,16700.0,1100.0,0.5,1,Kreator Besar,1,K0082
+Lv. 5,Pakaian & Dalaman Wanita,1900.0,Perempuan,"22%,",25-34,,Rp1JT+,5200.0,893.0,0.6,0,Kreator Kecil Laris,0,K0083
+Lv. 2,Pakaian & Dalaman Wanita,25100.0,Perempuan,"55%,",25-34,,Rp1JT+,5300.0,8.0,0.8,3,Kreator Laris Minim Tayangan,2,K0084
+Lv. 5,Pakaian & Dalaman Wanita,6300.0,Perempuan,"29%,",25-34,Star Creator,"Rp784,8jt",10400.0,2500.0,2.1,0,Kreator Kecil Laris,0,K0085
+Lv. 5,Pakaian & Dalaman Wanita,146800.0,Laki-laki,"28%,",25-34,Star Creator,Rp707jt,10400.0,14200.0,6.2,2,Kreator Interaktif,1,K0086
+Lv. 6,Pakaian & Dalaman Wanita,3100.0,Perempuan,"21%,",18-24,,"Rp848,7jt",8100.0,236.0,2.7,0,Kreator Kecil Laris,0,K0087
+Lv. 7,Pakaian & Dalaman Wanita,23400.0,Perempuan,"50%,",25-34,,"Rp1,9M",16900.0,158.0,0.7,0,Kreator Kecil Laris,0,K0088
+Lv. 7,Pakaian & Dalaman Wanita,126200.0,Perempuan,"20%,",25-34,,"Rp1,9M",22800.0,417.0,0.4,1,Kreator Besar,1,K0089
+Lv. 6,Pakaian & Dalaman Wanita,50700.0,Perempuan,"50%,",25-34,Star Creator,Rp1JT+,32800.0,2300.0,0.9,1,Kreator Besar,1,K0090
+Lv. 6,Pakaian & Dalaman Wanita,7500.0,Perempuan,"38%,",25-34,,Rp1JT+,10600.0,754.0,0.6,0,Kreator Kecil Laris,0,K0091
+Lv. 7,Pakaian & Dalaman Wanita,23800.0,Laki-laki,"27%,",25-34,Star Creator,Rp1JT+,61700.0,1600.0,1.5,1,Kreator Besar,1,K0092
+Lv. 5,Pakaian & Dalaman Wanita,5000.0,Perempuan,"23%,",25-34,,"Rp667,9jt",12200.0,4200.0,0.6,0,Kreator Kecil Laris,0,K0093
+Lv. 6,Pakaian & Dalaman Wanita,36100.0,Perempuan,"46%,",25-34,,Rp1JT+,6400.0,2900.0,1.0,1,Kreator Besar,1,K0094
+Lv. 6,Pakaian & Dalaman Wanita,25000.0,Perempuan,"34%,",35-44,,Rp1JT+,9400.0,377.0,0.9,0,Kreator Kecil Laris,0,K0095
+Lv. 7,Pakaian & Dalaman Wanita,193500.0,Perempuan,"41%,",25-34,Star Creator,"Rp1,4M",16000.0,627.0,0.8,1,Kreator Besar,1,K0096
+Lv. 5,Pakaian & Dalaman Wanita,2400.0,Laki-laki,"34%,",25-34,,"Rp111,5jt",2700.0,163.0,1.7,0,Kreator Kecil Laris,0,K0097
+Lv. 5,Pakaian & Dalaman Wanita,8200.0,Perempuan,"47%,",25-34,Star Creator,"Rp154,8jt",4100.0,178.0,2.8,0,Kreator Kecil Laris,0,K0098
+Lv. 5,Pakaian & Dalaman Wanita,3500.0,Perempuan,"38%,",25-34,Star Creator,"Rp119,7jt",3800.0,159.0,2.6,0,Kreator Kecil Laris,0,K0099
+Lv. 5,Pakaian & Dalaman Wanita,10700.0,Laki-laki,"30%,",25-34,Star Creator,Rp1JT+,3900.0,11.0,5.3,3,Kreator Laris Minim Tayangan,2,K0100
+Lv. 6,Pakaian & Dalaman Wanita,107000.0,Perempuan,"52%,",35-44,Star Creator,Rp1JT+,10900.0,8400.0,0.8,1,Kreator Besar,1,K0101
+Lv. 7,Pakaian & Dalaman Wanita,15600.0,Perempuan,"31%,",25-34,,Rp1JT+,18200.0,1200.0,1.2,1,Kreator Besar,1,K0102
+Lv. 7,Pakaian & Dalaman Wanita,262200.0,Perempuan,"67%,",25-34,Star Creator,"Rp1,3M",10000.0,1800.0,0.9,1,Kreator Besar,1,K0103
+Lv. 6,Pakaian & Dalaman Wanita,13400.0,Perempuan,"48%,",25-34,,Rp1JT+,3800.0,1900.0,0.9,0,Kreator Kecil Laris,0,K0104
+Lv. 6,Pakaian & Dalaman Wanita,21200.0,Laki-laki,"48%,",25-34,Star Creator,"Rp646,6jt",14500.0,1200.0,2.3,1,Kreator Besar,1,K0105
+Lv. 6,Pakaian & Dalaman Wanita,2900.0,Perempuan,"24%,",25-34,,"Rp336,6jt",4300.0,62.0,1.1,0,Kreator Kecil Laris,0,K0106
+Lv. 1,Pakaian & Dalaman Wanita,4800.0,Perempuan,"31%,",35-44,,"Rp491,4jt",7300.0,610.0,0.7,0,Kreator Kecil Laris,0,K0107
+Lv. 7,Pakaian & Dalaman Wanita,238100.0,Perempuan,"64%,",25-34,Star Creator,Rp1JT+,17000.0,1100.0,0.7,1,Kreator Besar,1,K0108
+Lv. 6,Pakaian & Dalaman Wanita,151100.0,Perempuan,"28%,",25-34,,"Rp1,1M",11000.0,862.0,2.8,1,Kreator Besar,1,K0109
+Lv. 7,Pakaian & Dalaman Wanita,683400.0,Perempuan,"60%,",25-34,,Rp1JT+,38500.0,20200.0,0.5,1,Kreator Besar,1,K0110
+Lv. 7,Pakaian & Dalaman Wanita,11500.0,Perempuan,"25%,",35-44,Star Creator,"Rp942,9jt",14000.0,1900.0,0.8,0,Kreator Kecil Laris,0,K0111
+Lv. 4,Pakaian & Dalaman Wanita,3200.0,Perempuan,"49%,",25-34,Star Creator,"Rp65,2jt",1800.0,120.0,2.4,4,Kreator Kecil Kurang Laris,0,K0112
+Lv. 4,Pakaian & Dalaman Wanita,8800.0,Perempuan,"42%,",25-34,Star Creator,Rp1JT+,5400.0,2400.0,0.9,0,Kreator Kecil Laris,0,K0113
+Lv. 2,Pakaian & Dalaman Wanita,1900.0,Laki-laki,"22%,",25-34,,"Rp106,9jt",2500.0,815.0,0.7,0,Kreator Kecil Laris,0,K0114
+Lv. 7,Pakaian & Dalaman Wanita,447900.0,Perempuan,"56%,",35-44,Star Creator,Rp1JT+,20200.0,1800.0,1.1,1,Kreator Besar,1,K0115
+Lv. 7,Pakaian & Dalaman Wanita,10600.0,Perempuan,"24%,",25-34,,Rp1JT+,24500.0,661.0,0.4,0,Kreator Kecil Laris,0,K0116
+Lv. 6,Pakaian & Dalaman Wanita,21800.0,Perempuan,"47%,",25-34,Star Creator,Rp1JT+,12500.0,1500.0,0.8,1,Kreator Besar,1,K0117
+Lv. 2,Pakaian & Dalaman Wanita,3400.0,Perempuan,"33%,",25-34,,Rp1JT+,12300.0,1800.0,1.2,0,Kreator Kecil Laris,0,K0118
+Lv. 7,Pakaian & Dalaman Wanita,213400.0,Perempuan,"58%,",25-34,Star Creator,Rp1JT+,18900.0,4900.0,1.4,1,Kreator Besar,1,K0119
+Lv. 6,Pakaian & Dalaman Wanita,7000.0,Perempuan,"38%,",25-34,Star Creator,"Rp773,8jt",11600.0,1700.0,0.8,0,Kreator Kecil Laris,0,K0120
+Lv. 7,Pakaian & Dalaman Wanita,187800.0,Perempuan,"39%,",25-34,Star Creator,Rp1JT+,132900.0,2900.0,0.5,1,Kreator Besar,1,K0121
+Lv. 5,Pakaian & Dalaman Wanita,3800.0,Laki-laki,"24%,",25-34,Star Creator,"Rp81,3jt",2300.0,310.0,11.6,2,Kreator Interaktif,0,K0122
+Lv. 5,Pakaian & Dalaman Wanita,27800.0,Laki-laki,"43%,",25-34,,"Rp227,8jt",4400.0,324.0,1.2,0,Kreator Kecil Laris,0,K0123
+Lv. 5,Pakaian & Dalaman Wanita,3800.0,Perempuan,"32%,",18-24,Star Creator,Rp1JT+,3200.0,362.0,5.9,2,Kreator Interaktif,0,K0124
+Lv. 6,Pakaian & Dalaman Wanita,59600.0,Perempuan,"53%,",35-44,Star Creator,Rp1JT+,14200.0,1600.0,0.7,1,Kreator Besar,1,K0125
+Lv. 7,Pakaian & Dalaman Wanita,169600.0,Perempuan,"65%,",35-44,Star Creator,Rp1JT+,6900.0,1300.0,0.9,1,Kreator Besar,1,K0126
+Lv. 1,Pakaian & Dalaman Wanita,1700.0,Perempuan,"39%,",25-34,,Rp1JT+,4300.0,1200.0,4.0,2,Kreator Interaktif,0,K0127
+Lv. 7,Pakaian & Dalaman Wanita,9900.0,Perempuan,"54%,",25-34,,Rp1JT+,12900.0,2400.0,0.9,0,Kreator Kecil Laris,0,K0128
+Lv. 1,Pakaian & Dalaman Wanita,1300.0,Laki-laki,"18%,",25-34,,Rp1JT+,3800.0,995.0,0.8,0,Kreator Kecil Laris,0,K0129
+Lv. 6,Pakaian & Dalaman Wanita,257300.0,Perempuan,"76%,",25-34,Star Creator,Rp1JT+,7400.0,3500.0,0.5,1,Kreator Besar,1,K0130
+Lv. 7,Pakaian & Dalaman Wanita,626600.0,Perempuan,"60%,",25-34,,Rp1JT+,27800.0,60300.0,0.8,1,Kreator Besar,1,K0131
+Lv. 7,Pakaian & Dalaman Wanita,26200.0,Perempuan,"55%,",25-34,Star Creator,Rp1M,16400.0,712.0,1.4,1,Kreator Besar,1,K0132
+Lv. 7,Pakaian & Dalaman Wanita,51700.0,Laki-laki,"45%,",25-34,Star Creator,Rp1JT+,8200.0,926.0,1.3,1,Kreator Besar,1,K0133
+Lv. 6,Pakaian & Dalaman Wanita,39000.0,Perempuan,"47%,",25-34,Star Creator,"Rp645,1jt",12500.0,158.0,0.7,1,Kreator Besar,1,K0134
+Lv. 7,Pakaian & Dalaman Wanita,9800.0,Perempuan,"63%,",25-34,Star Creator,Rp1JT+,15300.0,1900.0,2.1,0,Kreator Kecil Laris,0,K0135
+Lv. 7,Pakaian & Dalaman Wanita,52100.0,Perempuan,"38%,",25-34,Star Creator,Rp1JT+,36500.0,2500.0,2.2,1,Kreator Besar,1,K0136
+Lv. 6,Pakaian & Dalaman Wanita,3200.0,Perempuan,"30%,",25-34,,"Rp322,9jt",5400.0,287.0,0.5,0,Kreator Kecil Laris,0,K0137
+Lv. 6,Pakaian & Dalaman Wanita,13200.0,Perempuan,"38%,",25-34,Star Creator,"Rp302,6jt",8000.0,7.0,2.0,3,Kreator Laris Minim Tayangan,2,K0138
+Lv. 5,Pakaian & Dalaman Wanita,7100.0,Perempuan,"46%,",25-34,Star Creator,Rp1JT+,4500.0,8.0,0.2,3,Kreator Laris Minim Tayangan,2,K0139
+Lv. 6,Pakaian & Dalaman Wanita,87300.0,Perempuan,"67%,",25-34,Star Creator,"Rp380,4jt",8800.0,1700.0,0.8,1,Kreator Besar,1,K0140
+Lv. 6,Pakaian & Dalaman Wanita,21300.0,Perempuan,"54%,",25-34,Star Creator,"Rp299,2jt",4900.0,604.0,0.9,0,Kreator Kecil Laris,0,K0141
+Lv. 7,Pakaian & Dalaman Wanita,117300.0,Perempuan,"30%,",25-34,Star Creator,"Rp1,2M",11700.0,10200.0,4.2,2,Kreator Interaktif,1,K0142
+Lv. 0,Pakaian & Dalaman Wanita,5600.0,Perempuan,"18%,",25-34,,"Rp328,2jt",5800.0,1900.0,1.8,0,Kreator Kecil Laris,0,K0143
+Lv. 2,Pakaian & Dalaman Wanita,27200.0,Laki-laki,"26%,",25-34,,Rp1JT+,3500.0,6100.0,0.6,1,Kreator Besar,1,K0144
+Lv. 7,Pakaian & Dalaman Wanita,5500.0,Perempuan,"32%,",25-34,,"Rp573,4jt",17100.0,194.0,0.7,0,Kreator Kecil Laris,0,K0145
+Lv. 6,Pakaian & Dalaman Wanita,102600.0,Perempuan,"60%,",25-34,Star Creator,"Rp730,7jt",10300.0,1700.0,1.6,1,Kreator Besar,1,K0146
+Lv. 7,Pakaian & Dalaman Wanita,40500.0,Perempuan,"65%,",25-34,,Rp1JT+,13000.0,5900.0,1.0,1,Kreator Besar,1,K0147
+Lv. 7,Pakaian & Dalaman Wanita,35400.0,Perempuan,"48%,",25-34,Star Creator,"Rp1,2M",14700.0,2.0,1.1,3,Kreator Laris Minim Tayangan,2,K0148
+Lv. 6,Pakaian & Dalaman Wanita,4500.0,Perempuan,"34%,",25-34,Star Creator,Rp972jt,6300.0,163.0,2.6,0,Kreator Kecil Laris,0,K0149
+Lv. 6,Pakaian & Dalaman Wanita,10400.0,Perempuan,"56%,",25-34,,"Rp392,2jt",7200.0,207.0,0.7,0,Kreator Kecil Laris,0,K0150
+Lv. 6,Pakaian & Dalaman Wanita,41700.0,Perempuan,"49%,",25-34,Star Creator,Rp1JT+,15600.0,977.0,1.0,1,Kreator Besar,1,K0151
+Lv. 6,Pakaian & Dalaman Wanita,40300.0,Perempuan,"37%,",35-44,Star Creator,Rp1JT+,14600.0,2900.0,0.6,1,Kreator Besar,1,K0152
+Lv. 7,Pakaian & Dalaman Wanita,440700.0,Perempuan,"62%,",35-44,Star Creator,Rp1JT+,7400.0,6.0,0.6,3,Kreator Laris Minim Tayangan,2,K0153
+Lv. 7,Pakaian & Dalaman Wanita,321800.0,Perempuan,"43%,",25-34,Star Creator,Rp1JT+,21600.0,2200.0,1.5,1,Kreator Besar,1,K0154
+Lv. 6,Pakaian & Dalaman Wanita,51500.0,Perempuan,"48%,",35-44,Star Creator,Rp1JT+,4200.0,220.0,2.9,2,Kreator Interaktif,1,K0155
+Lv. 5,Pakaian & Dalaman Wanita,6200.0,Perempuan,"35%,",25-34,Star Creator,Rp1JT+,3900.0,224.0,0.8,0,Kreator Kecil Laris,0,K0156
+Lv. 5,Pakaian & Dalaman Wanita,8000.0,Perempuan,"32%,",25-34,,Rp131jt,4100.0,2600.0,2.0,0,Kreator Kecil Laris,0,K0157
+Lv. 4,Pakaian & Dalaman Wanita,20900.0,Laki-laki,"33%,",25-34,,Rp1JT+,8800.0,1900.0,3.4,2,Kreator Interaktif,1,K0158
+Lv. 7,Pakaian & Dalaman Wanita,10900.0,Perempuan,"29%,",25-34,Star Creator,Rp1JT+,40200.0,1600.0,1.0,1,Kreator Besar,1,K0159
+Lv. 6,Pakaian & Dalaman Wanita,10900.0,Laki-laki,"22%,",25-34,Star Creator,"Rp281,1jt",5900.0,323.0,2.7,0,Kreator Kecil Laris,0,K0160
+Lv. 5,Pakaian & Dalaman Wanita,6800.0,Perempuan,"27%,",25-34,,"Rp448,7jt",9400.0,3300.0,2.2,0,Kreator Kecil Laris,0,K0161
+Lv. 7,Pakaian & Dalaman Wanita,250300.0,Perempuan,"70%,",25-34,Star Creator,Rp1JT+,10000.0,652.0,1.2,1,Kreator Besar,1,K0162
+Lv. 7,Pakaian & Dalaman Wanita,4900.0,Perempuan,"28%,",25-34,,Rp1JT+,10000.0,263.0,1.0,0,Kreator Kecil Laris,0,K0163
+Lv. 7,Pakaian & Dalaman Wanita,114600.0,Perempuan,"42%,",25-34,Star Creator,"Rp716,6jt",24200.0,1500.0,0.6,1,Kreator Besar,1,K0164
+Lv. 7,Pakaian & Dalaman Wanita,198900.0,Perempuan,"48%,",25-34,Star Creator,Rp1JT+,29000.0,1400.0,0.8,1,Kreator Besar,1,K0165
+Lv. 6,Pakaian & Dalaman Wanita,57200.0,Perempuan,"44%,",25-34,Star Creator,"Rp833,8jt",12400.0,882.0,1.0,1,Kreator Besar,1,K0166
+Lv. 6,Pakaian & Dalaman Wanita,6000.0,Perempuan,"35%,",25-34,,Rp861jt,13300.0,1300.0,1.2,0,Kreator Kecil Laris,0,K0167
+Lv. 7,Pakaian & Dalaman Wanita,8400.0,Perempuan,"33%,",25-34,,Rp1JT+,10500.0,277.0,0.8,0,Kreator Kecil Laris,0,K0168
+Lv. 6,Pakaian & Dalaman Wanita,83700.0,Perempuan,"53%,",25-34,Star Creator,"Rp476,6jt",9100.0,660.0,0.8,1,Kreator Besar,1,K0169
+Lv. 5,Pakaian & Dalaman Wanita,39500.0,Perempuan,"50%,",25-34,,Rp1JT+,3400.0,0.0,0.0,3,Kreator Laris Minim Tayangan,2,K0170
+Lv. 6,Pakaian & Dalaman Wanita,255900.0,Perempuan,"62%,",25-34,Star Creator,Rp1JT+,28100.0,4300.0,0.6,1,Kreator Besar,1,K0171
+Lv. 7,Pakaian & Dalaman Wanita,75900.0,Perempuan,"44%,",25-34,Star Creator,Rp1JT+,14500.0,3100.0,0.6,1,Kreator Besar,1,K0172
+Lv. 6,Pakaian & Dalaman Wanita,31900.0,Perempuan,"70%,",25-34,Star Creator,Rp1JT+,9700.0,532.0,0.5,1,Kreator Besar,1,K0173
+Lv. 6,Pakaian & Dalaman Wanita,25400.0,Perempuan,"50%,",25-34,Star Creator,Rp1JT+,11500.0,0.0,0.0,3,Kreator Laris Minim Tayangan,2,K0174
+Lv. 2,Pakaian & Dalaman Wanita,20400.0,Perempuan,"47%,",25-34,,Rp1JT+,3500.0,0.0,0.0,3,Kreator Laris Minim Tayangan,2,K0175
+Lv. 7,Pakaian & Dalaman Wanita,7400.0,Perempuan,"31%,",25-34,,Rp816jt,11300.0,324.0,0.9,0,Kreator Kecil Laris,0,K0176
+Lv. 5,Pakaian & Dalaman Wanita,49500.0,Perempuan,"57%,",18-24,Star Creator,Rp1JT+,3800.0,739.0,1.0,1,Kreator Besar,1,K0177
+Lv. 7,Pakaian & Dalaman Wanita,11100.0,Perempuan,"31%,",45-54,Star Creator,"Rp841,2jt",13400.0,2000.0,0.5,0,Kreator Kecil Laris,0,K0178
+Lv. 5,Pakaian & Dalaman Wanita,10200.0,Perempuan,"41%,",25-34,Star Creator,"Rp235,2jt",6100.0,352.0,0.5,0,Kreator Kecil Laris,0,K0179
+Lv. 2,Pakaian & Dalaman Wanita,58500.0,Perempuan,"65%,",25-34,,"Rp100,4jt",3600.0,95.0,0.0,0,Kreator Kecil Laris,0,K0180
+Lv. 7,Pakaian & Dalaman Wanita,75300.0,Perempuan,"23%,",25-34,,"Rp6,5M",69100.0,519.0,0.7,1,Kreator Besar,1,K0181
+Lv. 5,Pakaian & Dalaman Wanita,11700.0,Perempuan,"42%,",35-44,Star Creator,Rp1JT+,10200.0,5200.0,0.5,1,Kreator Besar,1,K0182
+Lv. 7,Pakaian & Dalaman Wanita,476000.0,Perempuan,"65%,",25-34,Star Creator,Rp1JT+,16700.0,1000.0,1.6,1,Kreator Besar,1,K0183
+Lv. 6,Pakaian & Dalaman Wanita,12300.0,Laki-laki,"50%,",25-34,Star Creator,"Rp919,3jt",12700.0,529.0,0.9,0,Kreator Kecil Laris,0,K0184
+Lv. 6,Pakaian & Dalaman Wanita,8000.0,Perempuan,"33%,",25-34,Star Creator,"Rp756,7jt",8700.0,396.0,0.5,0,Kreator Kecil Laris,0,K0185
+Lv. 7,Pakaian & Dalaman Wanita,25900.0,Laki-laki,"26%,",25-34,Star Creator,"Rp1,2M",19000.0,433.0,1.0,1,Kreator Besar,1,K0186
+Lv. 7,Pakaian & Dalaman Wanita,40900.0,Laki-laki,"41%,",25-34,,"Rp744,6jt",7900.0,927.0,1.4,1,Kreator Besar,1,K0187
+Lv. 2,Pakaian & Dalaman Wanita,34700.0,Perempuan,"42%,",25-34,,Rp1JT+,3600.0,3800.0,0.8,1,Kreator Besar,1,K0188
+Lv. 6,Pakaian & Dalaman Wanita,5900.0,Perempuan,"25%,",25-34,Star Creator,"Rp474,8jt",5700.0,468.0,0.8,0,Kreator Kecil Laris,0,K0189
+Lv. 6,Pakaian & Dalaman Wanita,14100.0,Perempuan,"41%,",35-44,Star Creator,"Rp674,8jt",9300.0,370.0,0.6,0,Kreator Kecil Laris,0,K0190
+Lv. 6,Pakaian & Dalaman Wanita,47100.0,Perempuan,"49%,",25-34,Star Creator,"Rp437,9jt",7900.0,340.0,0.7,1,Kreator Besar,1,K0191
+Lv. 5,Pakaian & Dalaman Wanita,65099.99999999999,Perempuan,"54%,",35-44,Star Creator,"Rp165,7jt",3600.0,1600.0,0.7,1,Kreator Besar,1,K0192
+Lv. 5,Pakaian & Dalaman Wanita,1900.0,Perempuan,"63%,",18-24,,"Rp251,6jt",3400.0,122.0,1.6,0,Kreator Kecil Laris,0,K0193
+Lv. 6,Pakaian & Dalaman Wanita,4600.0,Perempuan,"30%,",45-54,Star Creator,"Rp454,6jt",6500.0,1300.0,0.8,0,Kreator Kecil Laris,0,K0194
+Lv. 6,Pakaian & Dalaman Wanita,8700.0,Perempuan,"32%,",35-44,Star Creator,"Rp433,9jt",6200.0,77.0,1.4,0,Kreator Kecil Laris,0,K0195
+Lv. 7,Pakaian & Dalaman Wanita,260000.0,Perempuan,"60%,",25-34,,Rp1JT+,15500.0,825.0,0.6,1,Kreator Besar,1,K0196
+Lv. 6,Pakaian & Dalaman Wanita,89100.0,Perempuan,"48%,",35-44,Star Creator,Rp1JT+,4400.0,283.0,1.0,1,Kreator Besar,1,K0197
+Lv. 7,Pakaian & Dalaman Wanita,58600.0,Perempuan,"46%,",35-44,,Rp1JT+,13300.0,966.0,0.6,1,Kreator Besar,1,K0198
+Lv. 7,Pakaian & Dalaman Wanita,48400.0,Perempuan,"59%,",25-34,Star Creator,Rp1JT+,21100.0,375.0,1.4,1,Kreator Besar,1,K0199
+Lv. 7,Pakaian & Dalaman Wanita,211000.0,Perempuan,"61%,",25-34,Star Creator,Rp1JT+,13700.0,1200.0,1.4,1,Kreator Besar,1,K0200
+Lv. 6,Pakaian & Dalaman Wanita,39800.0,Perempuan,"49%,",25-34,,"Rp192,3jt",3900.0,16.0,2.6,3,Kreator Laris Minim Tayangan,2,K0201
+Lv. 5,Pakaian & Dalaman Wanita,28100.0,Perempuan,"43%,",25-34,Star Creator,"Rp313,3jt",6100.0,885.0,1.4,1,Kreator Besar,1,K0202
+Lv. 1,Pakaian & Dalaman Wanita,2400.0,Laki-laki,"54%,",25-34,,Rp1JT+,3400.0,46.0,1.6,0,Kreator Kecil Laris,0,K0203
+Lv. 2,Pakaian & Dalaman Wanita,1200.0,Perempuan,"30%,",25-34,,Rp1JT+,4700.0,1300.0,2.0,0,Kreator Kecil Laris,0,K0204
+Lv. 5,Pakaian & Dalaman Wanita,5300.0,Perempuan,"43%,",25-34,Star Creator,"Rp173,4jt",3200.0,289.0,1.6,0,Kreator Kecil Laris,0,K0205
+Lv. 6,Pakaian & Dalaman Wanita,35500.0,Perempuan,"47%,",25-34,,"Rp443,1jt",8400.0,568.0,0.7,1,Kreator Besar,1,K0206
+Lv. 6,Pakaian & Dalaman Wanita,15700.0,Perempuan,"33%,",25-34,Star Creator,"Rp593,3jt",17000.0,813.0,1.0,0,Kreator Kecil Laris,0,K0207
+Lv. 7,Pakaian & Dalaman Wanita,636200.0,Perempuan,"61%,",25-34,Star Creator,"Rp1,1M",17800.0,2700.0,1.4,1,Kreator Besar,1,K0208
+Lv. 6,Pakaian & Dalaman Wanita,11400.0,Perempuan,"31%,",25-34,Star Creator,"Rp465,3jt",10300.0,700.0,0.9,0,Kreator Kecil Laris,0,K0209
+Lv. 6,Pakaian & Dalaman Wanita,110800.0,Perempuan,"56%,",35-44,,Rp1JT+,8000.0,1300.0,0.9,1,Kreator Besar,1,K0210
+Lv. 6,Pakaian & Dalaman Wanita,57400.0,Perempuan,"45%,",25-34,Star Creator,Rp1JT+,18700.0,1000.0,0.8,1,Kreator Besar,1,K0211
+Lv. 6,Pakaian & Dalaman Wanita,89600.0,Perempuan,"68%,",25-34,Star Creator,Rp1JT+,4500.0,879.0,0.5,1,Kreator Besar,1,K0212
+Lv. 7,Pakaian & Dalaman Wanita,217000.0,Perempuan,"51%,",35-44,Star Creator,Rp1JT+,16900.0,2900.0,0.7,1,Kreator Besar,1,K0213
+Lv. 7,Pakaian & Dalaman Wanita,351600.0,Perempuan,"61%,",25-34,Star Creator,Rp1JT+,15100.0,24.0,0.9,3,Kreator Laris Minim Tayangan,2,K0214
+Lv. 5,Pakaian & Dalaman Wanita,7300.0,Perempuan,"40%,",25-34,,Rp1JT+,7000.0,3600.0,0.6,0,Kreator Kecil Laris,0,K0215
+Lv. 4,Pakaian & Dalaman Wanita,13100.0,Perempuan,"35%,",35-44,,"Rp112,4jt",3400.0,63.0,2.4,0,Kreator Kecil Laris,0,K0216
+Lv. 6,Pakaian & Dalaman Wanita,5600.0,Perempuan,"53%,",25-34,,"Rp622,2jt",6800.0,1200.0,1.8,0,Kreator Kecil Laris,0,K0217
+Lv. 1,Pakaian & Dalaman Wanita,2700.0,Perempuan,"48%,",25-34,,Rp1JT+,11200.0,529.0,0.7,0,Kreator Kecil Laris,0,K0218
+Lv. 6,Pakaian & Dalaman Wanita,6700.0,Perempuan,"30%,",45-54,Star Creator,"Rp402,3jt",6300.0,2800.0,0.6,0,Kreator Kecil Laris,0,K0219
+Lv. 7,Pakaian & Dalaman Wanita,3800.0,Perempuan,"28%,",25-34,Star Creator,Rp667jt,11000.0,414.0,0.5,0,Kreator Kecil Laris,0,K0220
+Lv. 7,Pakaian & Dalaman Wanita,20200.0,Perempuan,"67%,",25-34,Star Creator,"Rp1,1M",11300.0,265.0,0.9,0,Kreator Kecil Laris,0,K0221
+Lv. 7,Pakaian & Dalaman Wanita,5600.0,Perempuan,"31%,",25-34,,"Rp1,1M",15200.0,1900.0,0.6,0,Kreator Kecil Laris,0,K0222
+Lv. 5,Pakaian & Dalaman Wanita,24900.0,Perempuan,"28%,",25-34,Star Creator,"Rp129,5jt",4000.0,240.0,1.2,0,Kreator Kecil Laris,0,K0223
+Lv. 5,Pakaian & Dalaman Wanita,24500.0,Laki-laki,"38%,",18-24,,"Rp175,6jt",3100.0,1000.0,3.6,2,Kreator Interaktif,0,K0224
+Lv. 6,Pakaian & Dalaman Wanita,114700.0,Laki-laki,"35%,",25-34,Star Creator,"Rp294,9jt",6400.0,581.0,7.6,2,Kreator Interaktif,1,K0225
+Lv. 7,Pakaian & Dalaman Wanita,13500.0,Perempuan,"56%,",18-24,Star Creator,"Rp1,5M",21500.0,1700.0,2.1,1,Kreator Besar,1,K0226
+Lv. 6,Pakaian & Dalaman Wanita,46300.0,Laki-laki,"46%,",25-34,,"Rp474,8jt",6100.0,1600.0,3.7,2,Kreator Interaktif,1,K0227
+Lv. 6,Pakaian & Dalaman Wanita,3500.0,Perempuan,"44%,",25-34,Star Creator,"Rp350,2jt",4000.0,326.0,1.6,0,Kreator Kecil Laris,0,K0228
+Lv. 4,Pakaian & Dalaman Wanita,5400.0,Laki-laki,"15%,",25-34,Star Creator,"Rp211,3jt",4100.0,1100.0,1.2,0,Kreator Kecil Laris,0,K0229
+Lv. 6,Pakaian & Dalaman Wanita,17100.0,Perempuan,"50%,",25-34,Star Creator,Rp1JT+,4000.0,2100.0,1.0,0,Kreator Kecil Laris,0,K0230
+Lv. 6,Pakaian & Dalaman Wanita,69400.0,Perempuan,"56%,",25-34,Star Creator,Rp274jt,4700.0,2100.0,0.7,1,Kreator Besar,1,K0231
+Lv. 4,Pakaian & Dalaman Wanita,81700.0,Perempuan,"65%,",25-34,,Rp1JT+,6000.0,8700.0,0.6,1,Kreator Besar,1,K0232
+Lv. 7,Pakaian & Dalaman Wanita,31900.0,Laki-laki,"55%,",25-34,Star Creator,Rp1JT+,39600.0,1000.0,1.0,1,Kreator Besar,1,K0233
+Lv. 7,Pakaian & Dalaman Wanita,385800.0,Perempuan,"68%,",25-34,Star Creator,Rp2M,17800.0,32.0,1.2,3,Kreator Laris Minim Tayangan,2,K0234
+Lv. 5,Pakaian & Dalaman Wanita,38800.0,Perempuan,"44%,",25-34,Star Creator,"Rp607,2jt",22000.0,348.0,1.5,1,Kreator Besar,1,K0235
+Lv. 6,Pakaian & Dalaman Wanita,22900.0,Perempuan,"53%,",25-34,,Rp1JT+,12600.0,407.0,1.2,0,Kreator Kecil Laris,0,K0236
+Lv. 7,Pakaian & Dalaman Wanita,230300.0,Perempuan,"64%,",35-44,Star Creator,"Rp1,3M",7600.0,307.0,1.5,1,Kreator Besar,1,K0237
+Lv. 7,Pakaian & Dalaman Wanita,32400.0,Perempuan,"51%,",18-24,Star Creator,"Rp840,1jt",10200.0,10300.0,4.7,2,Kreator Interaktif,1,K0238
+Lv. 7,Pakaian & Dalaman Wanita,82300.0,Laki-laki,"43%,",25-34,,"Rp712,5jt",7100.0,686.0,2.2,1,Kreator Besar,1,K0239
+Lv. 6,Pakaian & Dalaman Wanita,47500.0,Perempuan,"42%,",25-34,Star Creator,"Rp682,6jt",7800.0,162.0,1.0,1,Kreator Besar,1,K0240
+Lv. 5,Pakaian & Dalaman Wanita,3100.0,Perempuan,"39%,",25-34,,"Rp115,6jt",2800.0,62.0,0.9,0,Kreator Kecil Laris,0,K0241
+Lv. 6,Pakaian & Dalaman Wanita,4800.0,Perempuan,"43%,",25-34,Star Creator,Rp1JT+,5500.0,1300.0,0.6,0,Kreator Kecil Laris,0,K0242
+Lv. 6,Pakaian & Dalaman Wanita,111200.0,Perempuan,"57%,",25-34,Star Creator,"Rp663,7jt",9300.0,1000.0,0.8,1,Kreator Besar,1,K0243
+Lv. 7,Pakaian & Dalaman Wanita,26400.0,Perempuan,"34%,",35-44,,"Rp1,9M",20500.0,758.0,0.6,1,Kreator Besar,1,K0244
+Lv. 6,Pakaian & Dalaman Wanita,41600.0,Perempuan,"36%,",35-44,Star Creator,Rp1JT+,7700.0,380.0,0.6,1,Kreator Besar,1,K0245
+Lv. 6,Pakaian & Dalaman Wanita,94600.0,Perempuan,"57%,",25-34,Star Creator,"Rp605,1jt",8600.0,3100.0,0.7,1,Kreator Besar,1,K0246
+Lv. 6,Pakaian & Dalaman Wanita,70800.0,Perempuan,"59%,",25-34,Star Creator,"Rp903,6jt",28100.0,1400.0,0.5,1,Kreator Besar,1,K0247
+Lv. 6,Pakaian & Dalaman Wanita,138300.0,Perempuan,"51%,",25-34,Star Creator,"Rp423,2jt",12300.0,447.0,0.9,1,Kreator Besar,1,K0248
+Lv. 7,Pakaian & Dalaman Wanita,34700.0,Perempuan,"54%,",25-34,Star Creator,"Rp785,8jt",7400.0,1800.0,2.5,2,Kreator Interaktif,1,K0249
+Lv. 6,Pakaian & Dalaman Wanita,39700.0,Laki-laki,"37%,",25-34,,Rp1JT+,5400.0,0.0,0.0,3,Kreator Laris Minim Tayangan,2,K0250
+Lv. 6,Pakaian & Dalaman Wanita,82000.0,Perempuan,"58%,",25-34,Star Creator,"Rp224,2jt",3500.0,1300.0,0.8,1,Kreator Besar,1,K0251
+Lv. 6,Pakaian & Dalaman Wanita,156400.0,Perempuan,"61%,",25-34,,Rp1JT+,7300.0,1500.0,0.7,1,Kreator Besar,1,K0252
+Lv. 5,Pakaian & Dalaman Wanita,6000.0,Perempuan,"35%,",25-34,Star Creator,Rp1JT+,7100.0,334.0,0.4,0,Kreator Kecil Laris,0,K0253
+Lv. 6,Pakaian & Dalaman Wanita,47200.0,Perempuan,"62%,",25-34,Star Creator,Rp1JT+,4500.0,634.0,0.5,1,Kreator Besar,1,K0254
+Lv. 6,Pakaian & Dalaman Wanita,29400.0,Perempuan,"54%,",25-34,Star Creator,"Rp453,7jt",4900.0,314.0,0.4,0,Kreator Kecil Laris,0,K0255
+Lv. 7,Pakaian & Dalaman Wanita,73400.0,Perempuan,"45%,",35-44,Star Creator,Rp2M,40900.0,1500.0,0.6,1,Kreator Besar,1,K0256
+Lv. 7,Pakaian & Dalaman Wanita,130500.0,Perempuan,"58%,",25-34,Star Creator,"Rp804,3jt",12700.0,772.0,0.6,1,Kreator Besar,1,K0257
+Lv. 7,Pakaian & Dalaman Wanita,33900.0,Perempuan,"58%,",25-34,,Rp1M,12400.0,2300.0,0.7,1,Kreator Besar,1,K0258
+Lv. 7,Pakaian & Dalaman Wanita,69500.0,Perempuan,"72%,",25-34,,Rp1JT+,21000.0,10100.0,1.0,1,Kreator Besar,1,K0259
+Lv. 5,Pakaian & Dalaman Wanita,44000.0,Laki-laki,"23%,",25-34,,"Rp295,4jt",5600.0,438.0,1.6,1,Kreator Besar,1,K0260
+Lv. 7,Pakaian & Dalaman Wanita,347600.0,Perempuan,"57%,",25-34,Star Creator,Rp1JT+,41000.0,4600.0,1.0,1,Kreator Besar,1,K0261
+Lv. 7,Pakaian & Dalaman Wanita,11200.0,Perempuan,"22%,",25-34,Star Creator,"Rp1,1M",12200.0,2200.0,0.5,0,Kreator Kecil Laris,0,K0262
+Lv. 5,Pakaian & Dalaman Wanita,1800.0,Perempuan,"37%,",25-34,,"Rp112,6jt",3400.0,272.0,2.0,0,Kreator Kecil Laris,0,K0263
+Lv. 4,Pakaian & Dalaman Wanita,6300.0,Laki-laki,"25%,",55+,,"Rp191,2jt",3100.0,1200.0,0.6,0,Kreator Kecil Laris,0,K0264
+Lv. 6,Pakaian & Dalaman Wanita,33500.0,Perempuan,"46%,",25-34,,Rp1JT+,2900.0,5200.0,0.5,1,Kreator Besar,1,K0265
+Lv. 6,Pakaian & Dalaman Wanita,56300.0,Perempuan,"45%,",25-34,Star Creator,Rp1JT+,7500.0,1300.0,6.4,2,Kreator Interaktif,1,K0266
+Lv. 7,Pakaian & Dalaman Wanita,23100.0,Perempuan,"52%,",25-34,Star Creator,Rp1JT+,11600.0,2100.0,0.9,1,Kreator Besar,1,K0267
+Lv. 7,Pakaian & Dalaman Wanita,782200.0,Perempuan,"66%,",25-34,,Rp1JT+,71800.0,9700.0,0.4,1,Kreator Besar,1,K0268
+Lv. 7,Pakaian & Dalaman Wanita,84700.0,Perempuan,"51%,",25-34,,"Rp1,3M",6400.0,4600.0,0.8,1,Kreator Besar,1,K0269
+Lv. 6,Pakaian & Dalaman Wanita,53400.0,Laki-laki,"57%,",25-34,Star Creator,Rp1JT+,9000.0,10200.0,3.1,2,Kreator Interaktif,1,K0270
+Lv. 5,Pakaian & Dalaman Wanita,49400.0,Perempuan,"48%,",25-34,Star Creator,"Rp207,1jt",5300.0,87.0,1.4,0,Kreator Kecil Laris,0,K0271
+Lv. 7,Pakaian & Dalaman Wanita,14400.0,Perempuan,"26%,",25-34,Star Creator,"Rp1,1M",13900.0,3800.0,0.5,1,Kreator Besar,1,K0272
+Lv. 4,Pakaian & Dalaman Wanita,10100.0,Perempuan,"61%,",18-24,,"Rp438,3jt",8300.0,1000.0,2.0,0,Kreator Kecil Laris,0,K0273
+Lv. 6,Pakaian & Dalaman Wanita,360300.0,Perempuan,"72%,",25-34,,Rp644jt,13200.0,1500.0,3.0,1,Kreator Besar,1,K0274
+Lv. 1,Pakaian & Dalaman Wanita,2300.0,Perempuan,"25%,",25-34,,"Rp106,7jt",3000.0,28.0,6.2,4,Kreator Kecil Kurang Laris,0,K0275
+Lv. 5,Pakaian & Dalaman Wanita,9700.0,Perempuan,"38%,",25-34,Star Creator,"Rp206,6jt",3900.0,307.0,1.8,0,Kreator Kecil Laris,0,K0276
+Lv. 6,Pakaian & Dalaman Wanita,82400.0,Perempuan,"59%,",25-34,Star Creator,Rp1JT+,6300.0,4400.0,1.7,1,Kreator Besar,1,K0277
+Lv. 5,Pakaian & Dalaman Wanita,1200.0,Perempuan,"19%,",25-34,,"Rp165,3jt",3100.0,253.0,1.1,0,Kreator Kecil Laris,0,K0278
+Lv. 7,Pakaian & Dalaman Wanita,36600.0,Perempuan,"38%,",25-34,Star Creator,"Rp1,4M",19300.0,1900.0,0.6,1,Kreator Besar,1,K0279
+Lv. 5,Pakaian & Dalaman Wanita,29000.0,Perempuan,"51%,",25-34,,"Rp235,5jt",4600.0,132.0,0.7,0,Kreator Kecil Laris,0,K0280
+Lv. 6,Pakaian & Dalaman Wanita,31500.0,Perempuan,"40%,",25-34,Star Creator,"Rp525,3jt",11900.0,5700.0,1.7,1,Kreator Besar,1,K0281
+Lv. 4,Pakaian & Dalaman Wanita,5300.0,Perempuan,"39%,",25-34,,"Rp546,1jt",12100.0,765.0,1.1,0,Kreator Kecil Laris,0,K0282
+Lv. 4,Pakaian & Dalaman Wanita,17400.0,Perempuan,"45%,",25-34,Star Creator,"Rp332,2jt",8600.0,440.0,1.1,0,Kreator Kecil Laris,0,K0283
+Lv. 7,Pakaian & Dalaman Wanita,156600.0,Perempuan,"56%,",25-34,Star Creator,Rp1JT+,13200.0,245.0,1.5,1,Kreator Besar,1,K0284
+Lv. 6,Pakaian & Dalaman Wanita,54800.0,Perempuan,"50%,",35-44,,Rp1JT+,6800.0,272.0,0.4,1,Kreator Besar,1,K0285
+Lv. 3,Pakaian & Dalaman Wanita,24100.0,Perempuan,"48%,",25-34,,Rp1JT+,3200.0,0.0,0.0,3,Kreator Laris Minim Tayangan,2,K0286
+Lv. 5,Pakaian & Dalaman Wanita,4200.0,Perempuan,"23%,",18-24,Star Creator,"Rp228,1jt",5100.0,176.0,2.4,0,Kreator Kecil Laris,0,K0287
+Lv. 2,Pakaian & Dalaman Wanita,1700.0,Perempuan,"13%,",25-34,,Rp1JT+,2900.0,206.0,1.1,0,Kreator Kecil Laris,0,K0288
+Lv. 6,Pakaian & Dalaman Wanita,39400.0,Perempuan,"47%,",25-34,Star Creator,"Rp398,8jt",7900.0,208.0,1.3,1,Kreator Besar,1,K0289
+Lv. 6,Pakaian & Dalaman Wanita,210000.0,Perempuan,"55%,",35-44,Star Creator,Rp1JT+,3900.0,689.0,1.2,1,Kreator Besar,1,K0290
+Lv. 7,Pakaian & Dalaman Wanita,7600.0,Laki-laki,"47%,",25-34,Star Creator,"Rp713,4jt",7100.0,138.0,1.0,0,Kreator Kecil Laris,0,K0291
+Lv. 6,Pakaian & Dalaman Wanita,58100.0,Perempuan,"40%,",25-34,Star Creator,"Rp423,4jt",9600.0,1700.0,0.5,1,Kreator Besar,1,K0292
+Lv. 6,Pakaian & Dalaman Wanita,8800.0,Perempuan,"35%,",25-34,Star Creator,"Rp433,3jt",10600.0,4000.0,1.1,0,Kreator Kecil Laris,0,K0293
+Lv. 6,Pakaian & Dalaman Wanita,5200.0,Perempuan,"29%,",25-34,,"Rp440,9jt",7800.0,201.0,0.6,0,Kreator Kecil Laris,0,K0294
+Lv. 1,Pakaian & Dalaman Wanita,6400.0,Perempuan,"25%,",25-34,,Rp1JT+,15300.0,572.0,0.3,0,Kreator Kecil Laris,0,K0295
+Lv. 6,Pakaian & Dalaman Wanita,20000.0,Laki-laki,"45%,",25-34,Star Creator,Rp1JT+,7800.0,301.0,1.0,0,Kreator Kecil Laris,0,K0296
+Lv. 7,Pakaian & Dalaman Wanita,468800.0,Perempuan,"58%,",25-34,Star Creator,"Rp522,5jt",7500.0,11600.0,1.1,1,Kreator Besar,1,K0297
+Lv. 7,Pakaian & Dalaman Wanita,105000.0,Perempuan,"64%,",25-34,Star Creator,"Rp1,4M",19100.0,2200.0,0.7,1,Kreator Besar,1,K0298
+Lv. 5,Pakaian & Dalaman Wanita,70400.0,Perempuan,"57%,",25-34,,"Rp124,2jt",2800.0,242.0,6.6,2,Kreator Interaktif,1,K0299
+Lv. 3,Pakaian & Dalaman Wanita,3300.0,Perempuan,"19%,",25-34,,Rp1JT+,6000.0,1400.0,1.2,0,Kreator Kecil Laris,0,K0300
+Lv. 6,Pakaian & Dalaman Wanita,198700.0,Perempuan,"52%,",35-44,Star Creator,"Rp575,9jt",6200.0,1500.0,1.0,1,Kreator Besar,1,K0301
+Lv. 6,Pakaian & Dalaman Wanita,89700.0,Perempuan,"41%,",25-34,Star Creator,"Rp753,9jt",9700.0,3000.0,0.6,1,Kreator Besar,1,K0302
+Lv. 7,Pakaian & Dalaman Wanita,61800.0,Perempuan,"51%,",25-34,Star Creator,Rp1JT+,14800.0,1200.0,1.7,1,Kreator Besar,1,K0303
+Lv. 7,Pakaian & Dalaman Wanita,118500.0,Perempuan,"46%,",25-34,Star Creator,"Rp1,2M",12500.0,242.0,0.8,1,Kreator Besar,1,K0304
+Lv. 7,Pakaian & Dalaman Wanita,486200.0,Perempuan,"66%,",25-34,Star Creator,Rp1JT+,10100.0,1600.0,1.4,1,Kreator Besar,1,K0305
+Lv. 6,Pakaian & Dalaman Wanita,7500.0,Perempuan,"27%,",25-34,Pernah diundang,"Rp433,1jt",10100.0,631.0,9.8,2,Kreator Interaktif,0,K0306
+Lv. 6,Pakaian & Dalaman Wanita,45300.0,Perempuan,"47%,",25-34,,"Rp392,3jt",8400.0,205.0,1.8,1,Kreator Besar,1,K0307
+Lv. 5,Pakaian & Dalaman Wanita,57000.0,Perempuan,"42%,",25-34,Star Creator,"Rp227,2jt",4400.0,1500.0,0.8,1,Kreator Besar,1,K0308
+Lv. 6,Pakaian & Dalaman Wanita,13900.0,Laki-laki,"16%,",25-34,Star Creator,Rp1JT+,21500.0,258.0,1.1,0,Kreator Kecil Laris,0,K0309
+Lv. 6,Pakaian & Dalaman Wanita,38500.0,Perempuan,"53%,",25-34,Star Creator,Rp1JT+,7800.0,2600.0,0.7,1,Kreator Besar,1,K0310
+Lv. 6,Pakaian & Dalaman Wanita,113100.0,Perempuan,"66%,",25-34,Star Creator,"Rp552,1jt",6500.0,242.0,1.5,1,Kreator Besar,1,K0311
+Lv. 6,Pakaian & Dalaman Wanita,2300.0,Perempuan,"66%,",25-34,Star Creator,Rp422jt,5800.0,748.0,1.0,0,Kreator Kecil Laris,0,K0312
+Lv. 6,Pakaian & Dalaman Wanita,27700.0,Perempuan,"50%,",25-34,Star Creator,"Rp673,6jt",7000.0,994.0,2.3,1,Kreator Besar,1,K0313
+Lv. 5,Pakaian & Dalaman Wanita,12400.0,Perempuan,"40%,",25-34,Star Creator,"Rp169,6jt",4600.0,20300.0,0.7,1,Kreator Besar,1,K0314
+Lv. 6,Pakaian & Dalaman Wanita,183100.0,Perempuan,"58%,",25-34,Star Creator,Rp1JT+,2900.0,681.0,3.4,2,Kreator Interaktif,1,K0315
+Lv. 7,Pakaian & Dalaman Wanita,152600.0,Perempuan,"55%,",25-34,Star Creator,Rp1JT+,29100.0,807.0,1.1,1,Kreator Besar,1,K0316
+Lv. 7,Pakaian & Dalaman Wanita,77800.0,Laki-laki,"31%,",35-44,,Rp1JT+,17100.0,575.0,0.8,1,Kreator Besar,1,K0317
+Lv. 7,Pakaian & Dalaman Wanita,72900.0,Perempuan,"46%,",25-34,Star Creator,Rp1JT+,36800.0,569.0,0.5,1,Kreator Besar,1,K0318
+Lv. 7,Pakaian & Dalaman Wanita,224600.0,Perempuan,"59%,",25-34,Star Creator,Rp1JT+,72800.0,2500.0,1.1,1,Kreator Besar,1,K0319
+Lv. 7,Pakaian & Dalaman Wanita,11200.0,Perempuan,"58%,",25-34,,"Rp922,7jt",7700.0,1300.0,0.8,0,Kreator Kecil Laris,0,K0320
+Lv. 6,Pakaian & Dalaman Wanita,194400.0,Perempuan,"56%,",35-44,Star Creator,Rp1JT+,11000.0,1.0,0.8,3,Kreator Laris Minim Tayangan,2,K0321
+Lv. 7,Pakaian & Dalaman Wanita,180300.0,Perempuan,"45%,",25-34,,"Rp669,6jt",18200.0,1400.0,1.4,1,Kreator Besar,1,K0322
+Lv. 6,Pakaian & Dalaman Wanita,5200.0,Perempuan,"40%,",25-34,Star Creator,"Rp685,6jt",8000.0,238.0,0.6,0,Kreator Kecil Laris,0,K0323
+Lv. 4,Pakaian & Dalaman Wanita,2600.0,Perempuan,"27%,",55+,,Rp223jt,3300.0,1800.0,0.6,0,Kreator Kecil Laris,0,K0324
+Lv. 1,Pakaian & Dalaman Wanita,1400.0,Perempuan,"48%,",25-34,,"Rp751,2jt",10500.0,1400.0,1.2,0,Kreator Kecil Laris,0,K0325
+Lv. 5,Pakaian & Dalaman Wanita,7600.0,Perempuan,"37%,",25-34,,Rp1JT+,2700.0,543.0,0.8,0,Kreator Kecil Laris,0,K0326
+Lv. 4,Pakaian & Dalaman Wanita,11500.0,Perempuan,"53%,",25-34,Star Creator,"Rp405,2jt",5800.0,1800.0,2.2,0,Kreator Kecil Laris,0,K0327
+Lv. 5,Pakaian & Dalaman Wanita,22100.0,Laki-laki,"32%,",25-34,Star Creator,"Rp144,1jt",3100.0,779.0,2.5,2,Kreator Interaktif,0,K0328
+Lv. 6,Pakaian & Dalaman Wanita,27800.0,Perempuan,"69%,",25-34,Star Creator,"Rp441,3jt",5400.0,658.0,1.0,0,Kreator Kecil Laris,0,K0329
+Lv. 6,Pakaian & Dalaman Wanita,41100.0,Perempuan,"45%,",35-44,Star Creator,Rp1JT+,10100.0,1300.0,0.7,1,Kreator Besar,1,K0330
+Lv. 7,Pakaian & Dalaman Wanita,82000.0,Perempuan,"47%,",25-34,,"Rp633,1jt",10300.0,1900.0,0.7,1,Kreator Besar,1,K0331
+Lv. 6,Pakaian & Dalaman Wanita,3000.0,Laki-laki,"40%,",25-34,Star Creator,"Rp563,1jt",6900.0,271.0,1.0,0,Kreator Kecil Laris,0,K0332
+Lv. 7,Pakaian & Dalaman Wanita,151600.0,Perempuan,"54%,",25-34,Star Creator,"Rp1,8M",15300.0,5000.0,2.5,1,Kreator Besar,1,K0333
+Lv. 5,Pakaian & Dalaman Wanita,53800.0,Laki-laki,"32%,",25-34,Star Creator,"Rp216,1jt",4100.0,489.0,1.3,1,Kreator Besar,1,K0334
+Lv. 4,Pakaian & Dalaman Wanita,5700.0,Perempuan,"36%,",25-34,Star Creator,"Rp58,4jt",2600.0,0.0,0.0,3,Kreator Laris Minim Tayangan,2,K0335
+Lv. 5,Pakaian & Dalaman Wanita,12200.0,Laki-laki,"36%,",25-34,Star Creator,"Rp136,4jt",5000.0,389.0,1.2,0,Kreator Kecil Laris,0,K0336
+Lv. 2,Pakaian & Dalaman Wanita,5100.0,Perempuan,"21%,",25-34,Star Creator,Rp1JT+,9100.0,2900.0,2.5,0,Kreator Kecil Laris,0,K0337
+Lv. 6,Pakaian & Dalaman Wanita,8200.0,Perempuan,"25%,",25-34,Star Creator,"Rp764,8jt",9300.0,2000.0,2.2,0,Kreator Kecil Laris,0,K0338
+Lv. 5,Pakaian & Dalaman Wanita,10500.0,Perempuan,"40%,",25-34,Star Creator,"Rp159,8jt",2800.0,642.0,2.1,0,Kreator Kecil Laris,0,K0339
+Lv. 6,Pakaian & Dalaman Wanita,43400.0,Perempuan,"51%,",25-34,Star Creator,"Rp257,8jt",4500.0,978.0,1.3,1,Kreator Besar,1,K0340
+Lv. 5,Pakaian & Dalaman Wanita,54500.0,Perempuan,"44%,",25-34,,Rp1JT+,3000.0,139.0,0.2,0,Kreator Kecil Laris,0,K0341
+Lv. 7,Pakaian & Dalaman Wanita,56400.0,Perempuan,"61%,",25-34,Star Creator,"Rp1,3M",12000.0,2700.0,1.7,1,Kreator Besar,1,K0342
+Lv. 6,Pakaian & Dalaman Wanita,80200.0,Perempuan,"61%,",25-34,Star Creator,"Rp772,7jt",25800.0,173.0,1.0,1,Kreator Besar,1,K0343
+Lv. 7,Pakaian & Dalaman Wanita,153300.0,Perempuan,"61%,",25-34,Star Creator,"Rp1,1M",18200.0,697.0,1.8,1,Kreator Besar,1,K0344
+Lv. 7,Pakaian & Dalaman Wanita,426300.0,Perempuan,"63%,",25-34,Star Creator,"Rp1,5M",16900.0,416.0,1.2,1,Kreator Besar,1,K0345
+Lv. 7,Pakaian & Dalaman Wanita,83200.0,Perempuan,"58%,",25-34,Star Creator,"Rp885,6jt",11600.0,365.0,1.3,1,Kreator Besar,1,K0346
+Lv. 6,Pakaian & Dalaman Wanita,113300.0,Perempuan,"54%,",35-44,Star Creator,Rp1JT+,6900.0,801.0,0.8,1,Kreator Besar,1,K0347
+Lv. 6,Pakaian & Dalaman Wanita,8800.0,Perempuan,"28%,",45-54,Star Creator,Rp1JT+,5300.0,739.0,0.6,0,Kreator Kecil Laris,0,K0348
+Lv. 6,Pakaian & Dalaman Wanita,99700.0,Perempuan,"42%,",35-44,,Rp1JT+,18400.0,953.0,1.2,1,Kreator Besar,1,K0349
+Lv. 7,Pakaian & Dalaman Wanita,615500.0,Perempuan,"31%,",25-34,Star Creator,"Rp2,7M",55900.0,563.0,0.6,1,Kreator Besar,1,K0350
+Lv. 5,Pakaian & Dalaman Wanita,254300.0,Perempuan,"61%,",25-34,,"Rp459,4jt",13700.0,3600.0,0.7,1,Kreator Besar,1,K0351
+Lv. 6,Pakaian & Dalaman Wanita,37800.0,Perempuan,"47%,",25-34,Star Creator,Rp1JT+,3700.0,427.0,1.7,0,Kreator Kecil Laris,0,K0352
+Lv. 7,Pakaian & Dalaman Wanita,46900.0,Perempuan,"36%,",25-34,Star Creator,"Rp1,4M",19500.0,2900.0,0.9,1,Kreator Besar,1,K0353
+Lv. 3,Pakaian & Dalaman Wanita,7300.0,Perempuan,"34%,",25-34,,Rp1JT+,8100.0,864.0,1.3,0,Kreator Kecil Laris,0,K0354
+Lv. 7,Pakaian & Dalaman Wanita,97400.0,Perempuan,"63%,",25-34,Star Creator,Rp1JT+,8700.0,6000.0,2.9,2,Kreator Interaktif,1,K0355
+Lv. 5,Pakaian & Dalaman Wanita,52200.0,Perempuan,"54%,",25-34,Star Creator,Rp1JT+,7000.0,3000.0,0.4,1,Kreator Besar,1,K0356
+Lv. 5,Pakaian & Dalaman Wanita,14600.0,Perempuan,"43%,",25-34,Star Creator,Rp122jt,2700.0,258.0,3.9,2,Kreator Interaktif,0,K0357
+Lv. 7,Pakaian & Dalaman Wanita,31400.0,Perempuan,"26%,",25-34,Star Creator,"Rp798,7jt",7000.0,1300.0,1.9,1,Kreator Besar,1,K0358
+Lv. 4,Pakaian & Dalaman Wanita,1900.0,Perempuan,"39%,",25-34,,"Rp95,8jt",3400.0,1000.0,0.5,0,Kreator Kecil Laris,0,K0359
+Lv. 5,Pakaian & Dalaman Wanita,34300.0,Perempuan,"66%,",25-34,Star Creator,"Rp216,5jt",6500.0,193.0,1.5,0,Kreator Kecil Laris,0,K0360
+Lv. 6,Pakaian & Dalaman Wanita,12100.0,Perempuan,"42%,",25-34,Star Creator,Rp1JT+,5700.0,4.0,2.2,3,Kreator Laris Minim Tayangan,2,K0361
+Lv. 7,Pakaian & Dalaman Wanita,37800.0,Perempuan,"46%,",25-34,Star Creator,Rp1JT+,32000.0,823.0,1.0,1,Kreator Besar,1,K0362
+Lv. 7,Pakaian & Dalaman Wanita,88200.0,Laki-laki,"50%,",25-34,Star Creator,"Rp2,4M",26400.0,462.0,1.0,1,Kreator Besar,1,K0363
+Lv. 7,Pakaian & Dalaman Wanita,22200.0,Perempuan,"34%,",25-34,Star Creator,"Rp2,6M",31600.0,1100.0,0.6,1,Kreator Besar,1,K0364
+Lv. 6,Pakaian & Dalaman Wanita,63400.0,Perempuan,"48%,",25-34,Star Creator,"Rp359,7jt",9400.0,121.0,0.9,1,Kreator Besar,1,K0365
+Lv. 7,Pakaian & Dalaman Wanita,40600.0,Perempuan,"65%,",25-34,Star Creator,Rp1M,8700.0,418.0,1.4,1,Kreator Besar,1,K0366
+Lv. 5,Pakaian & Dalaman Wanita,14500.0,Perempuan,"40%,",25-34,Star Creator,Rp1JT+,6900.0,266.0,0.8,0,Kreator Kecil Laris,0,K0367
+Lv. 7,Pakaian & Dalaman Wanita,13400.0,Perempuan,"42%,",25-34,Star Creator,"Rp1,1M",7800.0,828.0,1.5,0,Kreator Kecil Laris,0,K0368
+Lv. 6,Pakaian & Dalaman Wanita,50900.0,Perempuan,"49%,",25-34,Star Creator,"Rp244,2jt",2800.0,382.0,1.0,1,Kreator Besar,1,K0369
+Lv. 6,Pakaian & Dalaman Wanita,170100.0,Perempuan,"57%,",25-34,Star Creator,Rp1JT+,6700.0,2800.0,1.1,1,Kreator Besar,1,K0370
+Lv. 6,Pakaian & Dalaman Wanita,34600.0,Perempuan,"37%,",25-34,Star Creator,Rp327jt,4800.0,37.0,2.1,3,Kreator Laris Minim Tayangan,2,K0371
+Lv. 6,Pakaian & Dalaman Wanita,106600.0,Perempuan,"63%,",25-34,Star Creator,Rp1JT+,6000.0,292.0,1.9,1,Kreator Besar,1,K0372
+Lv. 7,Pakaian & Dalaman Wanita,191100.0,Perempuan,"60%,",25-34,Star Creator,"Rp741,2jt",7200.0,1700.0,1.4,1,Kreator Besar,1,K0373
+Lv. 5,Pakaian & Dalaman Wanita,106300.0,Perempuan,"66%,",25-34,Star Creator,Rp1JT+,3800.0,11.0,1.0,3,Kreator Laris Minim Tayangan,2,K0374
+Lv. 6,Pakaian & Dalaman Wanita,239100.0,Perempuan,"67%,",25-34,Star Creator,"Rp334,4jt",7900.0,723.0,2.5,1,Kreator Besar,1,K0375
+Lv. 6,Pakaian & Dalaman Wanita,60900.0,Perempuan,"57%,",25-34,Star Creator,Rp1JT+,7700.0,950.0,1.4,1,Kreator Besar,1,K0376
+Lv. 7,Pakaian & Dalaman Wanita,16200.0,Laki-laki,"58%,",25-34,Star Creator,"Rp1,1M",17600.0,482.0,1.0,0,Kreator Kecil Laris,0,K0377
+Lv. 7,Pakaian & Dalaman Wanita,67900.0,Perempuan,"46%,",25-34,Star Creator,"Rp595,7jt",8000.0,956.0,1.2,1,Kreator Besar,1,K0378
+Lv. 7,Pakaian & Dalaman Wanita,69600.0,Perempuan,"52%,",25-34,Star Creator,Rp1JT+,9100.0,1300.0,0.4,1,Kreator Besar,1,K0379
+Lv. 5,Pakaian & Dalaman Wanita,14800.0,Perempuan,"30%,",35-44,Star Creator,Rp1JT+,8200.0,502.0,0.6,0,Kreator Kecil Laris,0,K0380
+Lv. 6,Pakaian & Dalaman Wanita,8200.0,Laki-laki,"27%,",25-34,Star Creator,"Rp373,7jt",4700.0,735.0,0.7,0,Kreator Kecil Laris,0,K0381
+Lv. 6,Pakaian & Dalaman Wanita,2100.0,Perempuan,"41%,",25-34,,Rp1JT+,4400.0,176.0,0.5,0,Kreator Kecil Laris,0,K0382
+Lv. 5,Pakaian & Dalaman Wanita,10100.0,Perempuan,"45%,",25-34,Star Creator,Rp283jt,4600.0,627.0,1.6,0,Kreator Kecil Laris,0,K0383
+Lv. 5,Pakaian & Dalaman Wanita,22300.0,Perempuan,"47%,",25-34,,Rp1JT+,6400.0,0.0,0.0,3,Kreator Laris Minim Tayangan,2,K0384
+Lv. 2,Pakaian & Dalaman Wanita,4100.0,Perempuan,"40%,",25-34,,Rp1JT+,6600.0,388.0,0.9,0,Kreator Kecil Laris,0,K0385
+Lv. 6,Pakaian & Dalaman Wanita,23500.0,Perempuan,"48%,",35-44,Star Creator,"Rp420,4jt",7600.0,2500.0,1.8,1,Kreator Besar,1,K0386
+Lv. 6,Pakaian & Dalaman Wanita,3300.0,Perempuan,"32%,",25-34,,Rp1JT+,6300.0,470.0,0.8,0,Kreator Kecil Laris,0,K0387
+Lv. 1,Pakaian & Dalaman Wanita,4700.0,Perempuan,"36%,",25-34,,"Rp288,3jt",4700.0,2700.0,4.0,2,Kreator Interaktif,0,K0388
+Lv. 2,Pakaian & Dalaman Wanita,1900.0,Laki-laki,"44%,",25-34,,Rp1JT+,2900.0,937.0,0.9,0,Kreator Kecil Laris,0,K0389
+Lv. 7,Pakaian & Dalaman Wanita,74900.0,Perempuan,"56%,",35-44,Star Creator,Rp1JT+,11400.0,22800.0,0.6,1,Kreator Besar,1,K0390
+Lv. 7,Pakaian & Dalaman Wanita,335800.0,Perempuan,"54%,",25-34,Star Creator,Rp1JT+,14700.0,288.0,3.6,2,Kreator Interaktif,1,K0391
+Lv. 5,Pakaian & Dalaman Wanita,19900.0,Perempuan,"47%,",25-34,Star Creator,"Rp143,6jt",2700.0,739.0,1.1,0,Kreator Kecil Laris,0,K0392
+Lv. 6,Pakaian & Dalaman Wanita,6900.0,Perempuan,"30%,",35-44,Star Creator,Rp1JT+,5100.0,138.0,0.6,0,Kreator Kecil Laris,0,K0393
+Lv. 6,Pakaian & Dalaman Wanita,9700.0,Perempuan,"46%,",35-44,,Rp1JT+,6600.0,673.0,0.5,0,Kreator Kecil Laris,0,K0394
+Lv. 5,Pakaian & Dalaman Wanita,7400.0,Perempuan,"21%,",25-34,Star Creator,Rp152jt,2900.0,284.0,1.1,0,Kreator Kecil Laris,0,K0395
+Lv. 6,Pakaian & Dalaman Wanita,103700.0,Perempuan,"52%,",25-34,Star Creator,"Rp702,9jt",10000.0,439.0,1.2,1,Kreator Besar,1,K0396
+Lv. 7,Pakaian & Dalaman Wanita,42500.0,Perempuan,"33%,",25-34,Star Creator,"Rp730,9jt",6800.0,7100.0,7.2,2,Kreator Interaktif,1,K0397
+Lv. 6,Pakaian & Dalaman Wanita,35900.0,Perempuan,"48%,",25-34,Star Creator,Rp404jt,7600.0,397.0,0.7,1,Kreator Besar,1,K0398
+Lv. 7,Pakaian & Dalaman Wanita,42100.0,Perempuan,"52%,",25-34,Star Creator,"Rp861,7jt",14100.0,418.0,0.9,1,Kreator Besar,1,K0399
+Lv. 6,Pakaian & Dalaman Wanita,119200.0,Perempuan,"45%,",25-34,Star Creator,"Rp303,8jt",4800.0,193.0,0.5,1,Kreator Besar,1,K0400
+Lv. 7,Pakaian & Dalaman Wanita,185200.0,Perempuan,"52%,",35-44,,Rp1JT+,19500.0,6100.0,0.5,1,Kreator Besar,1,K0401
+Lv. 5,Pakaian & Dalaman Wanita,6200.0,Perempuan,"24%,",25-34,Star Creator,"Rp350,8jt",7400.0,2000.0,0.6,0,Kreator Kecil Laris,0,K0402
+Lv. 6,Pakaian & Dalaman Wanita,56200.0,Perempuan,"51%,",35-44,Star Creator,"Rp749,9jt",5500.0,1600.0,1.4,1,Kreator Besar,1,K0403
+Lv. 2,Pakaian & Dalaman Wanita,11300.0,Laki-laki,"38%,",25-34,,Rp1JT+,2500.0,192.0,0.1,0,Kreator Kecil Laris,0,K0404
+Lv. 6,Pakaian & Dalaman Wanita,52500.0,Perempuan,"37%,",25-34,Star Creator,"Rp429,6jt",6000.0,5.0,1.7,3,Kreator Laris Minim Tayangan,2,K0405
+Lv. 1,Pakaian & Dalaman Wanita,1200.0,Perempuan,"27%,",25-34,,Rp1JT+,989.0,233.0,0.2,0,Kreator Kecil Laris,3,K0406
+Lv. 6,Pakaian & Dalaman Wanita,45600.0,Perempuan,"45%,",25-34,Star Creator,Rp1JT+,6900.0,8300.0,0.6,1,Kreator Besar,1,K0407
+Lv. 4,Pakaian & Dalaman Wanita,3700.0,Perempuan,"31%,",25-34,Star Creator,"Rp52,2jt",1500.0,249.0,1.6,0,Kreator Kecil Laris,0,K0408
+Lv. 6,Pakaian & Dalaman Wanita,43600.0,Perempuan,"32%,",18-24,Star Creator,Rp1JT+,6300.0,14400.0,13.6,2,Kreator Interaktif,1,K0409
+Lv. 6,Pakaian & Dalaman Wanita,14800.0,Perempuan,"49%,",25-34,Star Creator,"Rp315,8jt",6500.0,3.0,0.9,3,Kreator Laris Minim Tayangan,2,K0410
+Lv. 6,Pakaian & Dalaman Wanita,28100.0,Perempuan,"45%,",25-34,Star Creator,"Rp177,4jt",3400.0,498.0,1.6,0,Kreator Kecil Laris,0,K0411
+Lv. 7,Pakaian & Dalaman Wanita,273300.0,Perempuan,"54%,",25-34,Star Creator,Rp4M,47800.0,1000.0,0.7,1,Kreator Besar,1,K0412
+Lv. 7,Pakaian & Dalaman Wanita,241500.0,Perempuan,"66%,",25-34,,"Rp1,3M",12400.0,29300.0,3.1,2,Kreator Interaktif,1,K0413
+Lv. 5,Pakaian & Dalaman Wanita,86900.0,Laki-laki,"24%,",25-34,Star Creator,"Rp246,2jt",8200.0,4.0,13.5,2,Kreator Interaktif,2,K0414
+Lv. 5,Pakaian & Dalaman Wanita,7300.0,Perempuan,"58%,",25-34,Star Creator,"Rp226,8jt",4200.0,2.0,0.9,3,Kreator Laris Minim Tayangan,2,K0415
+Lv. 5,Pakaian & Dalaman Wanita,1600.0,Perempuan,"17%,",25-34,,Rp1JT+,2400.0,438.0,0.4,0,Kreator Kecil Laris,0,K0416
+Lv. 4,Pakaian & Dalaman Wanita,2800.0,Laki-laki,"12%,",25-34,,Rp1JT+,2800.0,96.0,2.0,0,Kreator Kecil Laris,0,K0417
+Lv. 2,Pakaian & Dalaman Wanita,13000.0,Perempuan,"49%,",25-34,,"Rp468,3jt",5000.0,517.0,4.3,2,Kreator Interaktif,0,K0418
+Lv. 5,Pakaian & Dalaman Wanita,11600.0,Perempuan,"43%,",35-44,,Rp1JT+,6300.0,1800.0,0.7,0,Kreator Kecil Laris,0,K0419
+Lv. 4,Pakaian & Dalaman Wanita,5600.0,Perempuan,"40%,",25-34,Star Creator,Rp1JT+,7500.0,1200.0,0.6,0,Kreator Kecil Laris,0,K0420
+Lv. 6,Pakaian & Dalaman Wanita,24800.0,Laki-laki,"43%,",25-34,Star Creator,"Rp459,5jt",6300.0,5100.0,0.7,1,Kreator Besar,1,K0421
+Lv. 7,Pakaian & Dalaman Wanita,23100.0,Perempuan,"35%,",25-34,Star Creator,"Rp905,4jt",9700.0,365.0,0.6,0,Kreator Kecil Laris,0,K0422
+Lv. 5,Pakaian & Dalaman Wanita,3200.0,Perempuan,"27%,",25-34,,"Rp235,9jt",3600.0,551.0,0.6,0,Kreator Kecil Laris,0,K0423
+Lv. 7,Pakaian & Dalaman Wanita,73500.0,Perempuan,"34%,",25-34,Star Creator,"Rp1,2M",12000.0,2500.0,1.2,1,Kreator Besar,1,K0424
+Lv. 5,Pakaian & Dalaman Wanita,24700.0,Perempuan,"50%,",35-44,,"Rp154,7jt",2300.0,185.0,0.4,0,Kreator Kecil Laris,0,K0425
+Lv. 6,Pakaian & Dalaman Wanita,53700.0,Perempuan,"67%,",25-34,,"Rp1,2M",10900.0,2700.0,2.2,1,Kreator Besar,1,K0426
+Lv. 7,Pakaian & Dalaman Wanita,235800.0,Perempuan,"57%,",25-34,Star Creator,"Rp748,2jt",10900.0,710.0,1.7,1,Kreator Besar,1,K0427
+Lv. 6,Pakaian & Dalaman Wanita,10500.0,Perempuan,"40%,",25-34,Star Creator,Rp162jt,3000.0,236.0,2.9,0,Kreator Kecil Laris,0,K0428
+Lv. 6,Pakaian & Dalaman Wanita,17100.0,Perempuan,"39%,",25-34,Star Creator,"Rp678,8jt",13500.0,418.0,1.0,0,Kreator Kecil Laris,0,K0429
+Lv. 1,Pakaian & Dalaman Wanita,6600.0,Laki-laki,"31%,",25-34,,Rp1JT+,4500.0,1100.0,3.7,2,Kreator Interaktif,0,K0430
+Lv. 7,Pakaian & Dalaman Wanita,80400.0,Perempuan,"57%,",25-34,Star Creator,"Rp829,9jt",8000.0,2400.0,1.0,1,Kreator Besar,1,K0431
+Lv. 2,Pakaian & Dalaman Wanita,10200.0,Laki-laki,"26%,",25-34,Star Creator,"Rp284,2jt",6600.0,1100.0,1.9,0,Kreator Kecil Laris,0,K0432
+Lv. 6,Pakaian & Dalaman Wanita,130199.99999999999,Perempuan,"45%,",25-34,,"Rp203,2jt",5600.0,119.0,0.6,1,Kreator Besar,1,K0433
+Lv. 7,Pakaian & Dalaman Wanita,26800.0,Perempuan,"54%,",25-34,Star Creator,"Rp1,4M",13900.0,821.0,1.0,1,Kreator Besar,1,K0434
+Lv. 4,Pakaian & Dalaman Wanita,42000.0,Perempuan,"51%,",25-34,Star Creator,"Rp79,6jt",2000.0,28.0,0.9,3,Kreator Laris Minim Tayangan,2,K0435
+Lv. 5,Pakaian & Dalaman Wanita,95100.0,Perempuan,"57%,",25-34,Star Creator,Rp1JT+,7700.0,1200.0,1.4,1,Kreator Besar,1,K0436
+Lv. 7,Pakaian & Dalaman Wanita,231400.0,Perempuan,"47%,",25-34,Star Creator,"Rp889,8jt",16000.0,116.0,1.7,1,Kreator Besar,1,K0437
+Lv. 7,Pakaian & Dalaman Wanita,334400.0,Perempuan,"70%,",25-34,Star Creator,Rp711jt,15700.0,1200.0,0.5,1,Kreator Besar,1,K0438
+Lv. 7,Pakaian & Dalaman Wanita,75100.0,Perempuan,"50%,",25-34,Star Creator,"Rp1,5M",17600.0,3700.0,1.0,1,Kreator Besar,1,K0439
+Lv. 6,Pakaian & Dalaman Wanita,35600.0,Perempuan,"50%,",25-34,Star Creator,"Rp726,2jt",7800.0,972.0,2.6,2,Kreator Interaktif,1,K0440
+Lv. 6,Pakaian & Dalaman Wanita,10800.0,Laki-laki,"12%,",25-34,Star Creator,Rp293jt,4500.0,116.0,0.6,0,Kreator Kecil Laris,0,K0441
+Lv. 2,Pakaian & Dalaman Wanita,1000.0,Perempuan,"29%,",25-34,,Rp1JT+,3100.0,7300.0,2.5,0,Kreator Kecil Laris,0,K0442
+Lv. 4,Pakaian & Dalaman Wanita,3500.0,Perempuan,"33%,",45-54,,Rp1JT+,5700.0,2000.0,0.7,0,Kreator Kecil Laris,0,K0443
+Lv. 6,Pakaian & Dalaman Wanita,9600.0,Perempuan,"24%,",35-44,Star Creator,Rp1JT+,8500.0,790.0,0.6,0,Kreator Kecil Laris,0,K0444
+Lv. 7,Pakaian & Dalaman Wanita,33700.0,Laki-laki,"48%,",25-34,Star Creator,Rp1JT+,7300.0,846.0,1.0,1,Kreator Besar,1,K0445
+Lv. 6,Pakaian & Dalaman Wanita,32600.0,Perempuan,"50%,",25-34,Star Creator,"Rp503,7jt",6400.0,209.0,1.1,0,Kreator Kecil Laris,0,K0446
+Lv. 7,Pakaian & Dalaman Wanita,98900.0,Perempuan,"74%,",18-24,Star Creator,Rp1JT+,8300.0,2400.0,0.8,1,Kreator Besar,1,K0447
+Lv. 5,Pakaian & Dalaman Wanita,12500.0,Perempuan,"48%,",35-44,Star Creator,"Rp185,6jt",3100.0,346.0,1.4,0,Kreator Kecil Laris,0,K0448
+Lv. 6,Pakaian & Dalaman Wanita,3300.0,Perempuan,"29%,",25-34,Star Creator,Rp1JT+,5500.0,211.0,0.7,0,Kreator Kecil Laris,0,K0449
+Lv. 7,Pakaian & Dalaman Wanita,46700.0,Perempuan,"52%,",25-34,Star Creator,"Rp1,9M",16800.0,127.0,0.9,1,Kreator Besar,1,K0450
+Lv. 7,Pakaian & Dalaman Wanita,128300.00000000001,Perempuan,"49%,",25-34,Star Creator,Rp1JT+,16600.0,3.0,1.6,3,Kreator Laris Minim Tayangan,2,K0451
+Lv. 6,Pakaian & Dalaman Wanita,1900.0,Perempuan,"41%,",25-34,,"Rp263,2jt",3900.0,487.0,1.6,0,Kreator Kecil Laris,0,K0452
+Lv. 2,Pakaian & Dalaman Wanita,1800.0,Perempuan,"22%,",25-34,,Rp1JT+,7900.0,1900.0,2.6,0,Kreator Kecil Laris,0,K0453
+Lv. 5,Pakaian & Dalaman Wanita,2800.0,Perempuan,"21%,",18-24,,"Rp196,1jt",5000.0,744.0,2.7,0,Kreator Kecil Laris,0,K0454
+Lv. 6,Pakaian & Dalaman Wanita,9600.0,Perempuan,"41%,",35-44,Star Creator,"Rp383,2jt",4700.0,147.0,0.8,0,Kreator Kecil Laris,0,K0455
+Lv. 4,Pakaian & Dalaman Wanita,15800.0,Perempuan,"51%,",25-34,Star Creator,"Rp125,2jt",4100.0,110.0,1.3,0,Kreator Kecil Laris,0,K0456
+Lv. 7,Pakaian & Dalaman Wanita,78000.0,Perempuan,"66%,",25-34,Star Creator,"Rp1,5M",12400.0,26300.0,4.0,2,Kreator Interaktif,1,K0457
+Lv. 6,Pakaian & Dalaman Wanita,5600.0,Perempuan,"42%,",25-34,Star Creator,Rp1JT+,4300.0,614.0,0.7,0,Kreator Kecil Laris,0,K0458
+Lv. 6,Pakaian & Dalaman Wanita,530600.0,Perempuan,"60%,",25-34,Star Creator,Rp1JT+,8300.0,13900.0,0.8,1,Kreator Besar,1,K0459
+Lv. 6,Pakaian & Dalaman Wanita,156300.0,Perempuan,"50%,",25-34,Star Creator,Rp1JT+,5000.0,894.0,0.9,1,Kreator Besar,1,K0460
+Lv. 6,Pakaian & Dalaman Wanita,53900.0,Perempuan,"56%,",25-34,,"Rp321,6jt",7300.0,219.0,1.5,1,Kreator Besar,1,K0461
+Lv. 7,Pakaian & Dalaman Wanita,64300.0,Perempuan,"52%,",25-34,Star Creator,"Rp1,2M",11200.0,669.0,0.5,1,Kreator Besar,1,K0462
+Lv. 6,Pakaian & Dalaman Wanita,16200.0,Perempuan,"47%,",25-34,Star Creator,"Rp397,8jt",7600.0,490.0,0.8,0,Kreator Kecil Laris,0,K0463
+Lv. 7,Pakaian & Dalaman Wanita,3400.0,Perempuan,"37%,",25-34,,"Rp1,6M",12500.0,606.0,1.0,0,Kreator Kecil Laris,0,K0464
+Lv. 4,Pakaian & Dalaman Wanita,2800.0,Laki-laki,"21%,",18-24,Star Creator,"Rp108,1jt",3500.0,285.0,1.0,0,Kreator Kecil Laris,0,K0465
+Lv. 5,Pakaian & Dalaman Wanita,26800.0,Perempuan,"46%,",35-44,Star Creator,Rp1JT+,6200.0,78.0,1.0,0,Kreator Kecil Laris,0,K0466
+Lv. 5,Pakaian & Dalaman Wanita,17300.0,Perempuan,"48%,",25-34,,Rp1JT+,3600.0,1200.0,0.7,0,Kreator Kecil Laris,0,K0467
+Lv. 7,Pakaian & Dalaman Wanita,25900.0,Perempuan,"43%,",25-34,,Rp1JT+,10100.0,1100.0,1.7,1,Kreator Besar,1,K0468
+Lv. 7,Pakaian & Dalaman Wanita,104000.0,Perempuan,"57%,",25-34,Star Creator,"Rp1,1M",13500.0,4800.0,0.3,1,Kreator Besar,1,K0469
+Lv. 7,Pakaian & Dalaman Wanita,83500.0,Perempuan,"49%,",25-34,Star Creator,Rp1JT+,22800.0,5100.0,6.0,2,Kreator Interaktif,1,K0470
+Lv. 6,Pakaian & Dalaman Wanita,51100.0,Perempuan,"51%,",25-34,Star Creator,Rp1JT+,6300.0,1500.0,2.4,1,Kreator Besar,1,K0471
+Lv. 7,Pakaian & Dalaman Wanita,55200.0,Perempuan,"32%,",25-34,Star Creator,"Rp1,1M",12500.0,1500.0,1.5,1,Kreator Besar,1,K0472
+Lv. 5,Pakaian & Dalaman Wanita,58900.0,Perempuan,"65%,",25-34,Star Creator,Rp1JT+,2700.0,219.0,0.8,1,Kreator Besar,1,K0473
+Lv. 5,Pakaian & Dalaman Wanita,48000.0,Perempuan,"52%,",25-34,Star Creator,"Rp191,3jt",3700.0,211.0,1.0,0,Kreator Kecil Laris,0,K0474
+Lv. 5,Pakaian & Dalaman Wanita,61800.0,Perempuan,"55%,",25-34,Star Creator,"Rp127,7jt",2500.0,111.0,2.4,0,Kreator Kecil Laris,0,K0475
+Lv. 2,Pakaian & Dalaman Wanita,43300.0,Laki-laki,"33%,",25-34,,"Rp208,9jt",4300.0,1200.0,2.9,2,Kreator Interaktif,1,K0476
+Lv. 5,Pakaian & Dalaman Wanita,16900.0,Perempuan,"33%,",25-34,Star Creator,Rp1JT+,2300.0,759.0,0.9,0,Kreator Kecil Laris,0,K0477
+Lv. 2,Pakaian & Dalaman Wanita,38800.0,Perempuan,"65%,",25-34,,Rp1JT+,4000.0,693.0,0.9,1,Kreator Besar,1,K0478
+Lv. 5,Pakaian & Dalaman Wanita,22400.0,Perempuan,"64%,",25-34,Star Creator,Rp1JT+,3900.0,599.0,1.6,0,Kreator Kecil Laris,0,K0479
+Lv. 7,Pakaian & Dalaman Wanita,329600.0,Perempuan,"64%,",25-34,,"Rp1,9M",19600.0,10100.0,0.4,1,Kreator Besar,1,K0480
+Lv. 5,Pakaian & Dalaman Wanita,87400.0,Perempuan,"56%,",35-44,,"Rp163,8jt",2600.0,826.0,0.9,1,Kreator Besar,1,K0481
+Lv. 6,Pakaian & Dalaman Wanita,81500.0,Perempuan,"66%,",25-34,Star Creator,Rp1JT+,9000.0,1200.0,0.4,1,Kreator Besar,1,K0482
+Lv. 6,Pakaian & Dalaman Wanita,268300.0,Perempuan,"41%,",25-34,Star Creator,"Rp946,1jt",12600.0,1500.0,1.2,1,Kreator Besar,1,K0483
+Lv. 6,Pakaian & Dalaman Wanita,35400.0,Perempuan,"46%,",25-34,Star Creator,"Rp752,8jt",17700.0,976.0,1.0,1,Kreator Besar,1,K0484
+Lv. 7,Pakaian & Dalaman Wanita,64000.0,Perempuan,"70%,",25-34,,"Rp974,4jt",7700.0,12800.0,1.6,1,Kreator Besar,1,K0485
+Lv. 5,Pakaian & Dalaman Wanita,3700.0,Laki-laki,"23%,",25-34,,"Rp155,8jt",3300.0,183.0,0.9,0,Kreator Kecil Laris,0,K0486
+Lv. 7,Pakaian & Dalaman Wanita,25700.0,Perempuan,"51%,",25-34,Star Creator,"Rp646,6jt",8100.0,879.0,1.2,1,Kreator Besar,1,K0487
+Lv. 2,Pakaian & Dalaman Wanita,4600.0,Perempuan,"41%,",25-34,,Rp327jt,7500.0,721.0,1.3,0,Kreator Kecil Laris,0,K0488
+Lv. 6,Pakaian & Dalaman Wanita,79700.0,Perempuan,"53%,",25-34,Star Creator,"Rp588,5jt",7000.0,469.0,1.2,1,Kreator Besar,1,K0489
+Lv. 4,Pakaian & Dalaman Wanita,1800.0,Perempuan,"62%,",18-24,,"Rp55,2jt",2500.0,227.0,3.3,4,Kreator Kecil Kurang Laris,0,K0490
+Lv. 6,Pakaian & Dalaman Wanita,2300.0,Perempuan,"28%,",18-24,,"Rp366,3jt",4100.0,1200.0,2.7,0,Kreator Kecil Laris,0,K0491
+Lv. 6,Pakaian & Dalaman Wanita,470600.0,Perempuan,"68%,",25-34,Star Creator,Rp1JT+,7800.0,8000.0,3.2,2,Kreator Interaktif,1,K0492
+Lv. 6,Pakaian & Dalaman Wanita,72200.0,Perempuan,"60%,",25-34,Star Creator,"Rp577,2jt",6100.0,1300.0,1.3,1,Kreator Besar,1,K0493
+Lv. 7,Pakaian & Dalaman Wanita,106900.0,Perempuan,"45%,",25-34,Star Creator,"Rp2,5M",24200.0,2200.0,2.8,1,Kreator Besar,1,K0494
+Lv. 7,Pakaian & Dalaman Wanita,571300.0,Perempuan,"53%,",25-34,Star Creator,"Rp5,9M",45400.0,11100.0,1.5,1,Kreator Besar,1,K0495
+Lv. 7,Pakaian & Dalaman Wanita,126500.0,Perempuan,"56%,",25-34,Star Creator,"Rp794,3jt",10500.0,844.0,1.0,1,Kreator Besar,1,K0496
+Lv. 7,Pakaian & Dalaman Wanita,82400.0,Perempuan,"68%,",25-34,Star Creator,"Rp814,5jt",8400.0,7900.0,1.9,1,Kreator Besar,1,K0497
+Lv. 2,Pakaian & Dalaman Wanita,794.0,Perempuan,"23%,",18-24,,"Rp82,4jt",2100.0,614.0,2.0,0,Kreator Kecil Laris,0,K0498
+Lv. 3,Pakaian & Dalaman Wanita,1600.0,Laki-laki,"53%,",25-34,,"Rp527,5jt",7200.0,673.0,0.8,0,Kreator Kecil Laris,0,K0499
+Lv. 5,Pakaian & Dalaman Wanita,108700.0,Perempuan,"58%,",25-34,Star Creator,"Rp207,5jt",3900.0,934.0,1.4,1,Kreator Besar,1,K0500
+Lv. 5,Pakaian & Dalaman Wanita,19400.0,Laki-laki,"36%,",25-34,Star Creator,"Rp100,8jt",2700.0,1300.0,2.3,2,Kreator Interaktif,0,K0501
+Lv. 6,Pakaian & Dalaman Wanita,180500.0,Perempuan,"64%,",25-34,,Rp1JT+,6100.0,150.0,1.2,1,Kreator Besar,1,K0502
+Lv. 6,Pakaian & Dalaman Wanita,33400.0,Perempuan,"49%,",25-34,Star Creator,"Rp739,7jt",7500.0,1800.0,2.7,2,Kreator Interaktif,1,K0503
+Lv. 7,Pakaian & Dalaman Wanita,43200.0,Perempuan,"50%,",25-34,Star Creator,Rp1M,9600.0,843.0,1.2,1,Kreator Besar,1,K0504
+Lv. 6,Pakaian & Dalaman Wanita,162700.0,Perempuan,"54%,",25-34,Star Creator,"Rp587,3jt",12400.0,1200.0,0.5,1,Kreator Besar,1,K0505
+Lv. 6,Pakaian & Dalaman Wanita,16500.0,Perempuan,"29%,",25-34,Star Creator,"Rp661,6jt",8900.0,265.0,0.9,0,Kreator Kecil Laris,0,K0506
+Lv. 6,Pakaian & Dalaman Wanita,78200.0,Laki-laki,"42%,",25-34,Star Creator,"Rp529,2jt",7400.0,2300.0,0.6,1,Kreator Besar,1,K0507
+Lv. 6,Pakaian & Dalaman Wanita,20700.0,Perempuan,"48%,",25-34,Star Creator,Rp828jt,10700.0,400.0,1.4,0,Kreator Kecil Laris,0,K0508
+Lv. 7,Pakaian & Dalaman Wanita,191500.0,Perempuan,"51%,",25-34,Star Creator,Rp1JT+,12900.0,5700.0,1.1,1,Kreator Besar,1,K0509
+Lv. 5,Pakaian & Dalaman Wanita,7400.0,Perempuan,"26%,",25-34,Star Creator,"Rp62,2jt",2400.0,151.0,3.2,0,Kreator Kecil Laris,0,K0510
+Lv. 6,Pakaian & Dalaman Wanita,137800.0,Perempuan,"64%,",25-34,Star Creator,"Rp322,9jt",4800.0,365.0,0.6,1,Kreator Besar,1,K0511
+Lv. 6,Pakaian & Dalaman Wanita,14700.0,Perempuan,"57%,",25-34,Star Creator,"Rp574,3jt",6400.0,282.0,1.5,0,Kreator Kecil Laris,0,K0512
+Lv. 2,Pakaian & Dalaman Wanita,3400.0,Laki-laki,"30%,",25-34,,"Rp164,9jt",4400.0,2400.0,1.7,0,Kreator Kecil Laris,0,K0513
+Lv. 3,Pakaian & Dalaman Wanita,1300.0,Perempuan,"31%,",25-34,,"Rp325,2jt",6100.0,636.0,1.1,0,Kreator Kecil Laris,0,K0514
+Lv. 6,Pakaian & Dalaman Wanita,79100.0,Perempuan,"69%,",25-34,Star Creator,"Rp756,8jt",5900.0,2500.0,3.2,2,Kreator Interaktif,1,K0515
+Lv. 6,Pakaian & Dalaman Wanita,53600.0,Perempuan,"43%,",35-44,Star Creator,"Rp413,7jt",8100.0,3600.0,0.8,1,Kreator Besar,1,K0516
+Lv. 5,Pakaian & Dalaman Wanita,3000.0,Perempuan,"19%,",25-34,,"Rp61,6jt",3200.0,952.0,0.5,0,Kreator Kecil Laris,0,K0517
+Lv. 6,Pakaian & Dalaman Wanita,56700.0,Laki-laki,"41%,",25-34,Star Creator,"Rp604,6jt",11200.0,2100.0,3.0,2,Kreator Interaktif,1,K0518
+Lv. 6,Pakaian & Dalaman Wanita,138200.0,Perempuan,"58%,",35-44,Star Creator,"Rp458,1jt",4800.0,197.0,1.1,1,Kreator Besar,1,K0519
+Lv. 6,Pakaian & Dalaman Wanita,57400.0,Perempuan,"54%,",25-34,Star Creator,"Rp767,6jt",7700.0,12500.0,4.3,2,Kreator Interaktif,1,K0520
+Lv. 6,Pakaian & Dalaman Wanita,61000.0,Perempuan,"65%,",25-34,Star Creator,"Rp446,2jt",7900.0,2000.0,0.4,1,Kreator Besar,1,K0521
+Lv. 5,Pakaian & Dalaman Wanita,1400.0,Perempuan,"30%,",25-34,,"Rp137,5jt",2800.0,300.0,0.9,0,Kreator Kecil Laris,0,K0522
+Lv. 4,Pakaian & Dalaman Wanita,4800.0,Laki-laki,"36%,",45-54,,Rp1JT+,2300.0,1200.0,0.8,0,Kreator Kecil Laris,0,K0523
+Lv. 6,Pakaian & Dalaman Wanita,37900.0,Perempuan,"23%,",35-44,Star Creator,Rp1JT+,11900.0,415.0,0.8,1,Kreator Besar,1,K0524
+Lv. 6,Pakaian & Dalaman Wanita,18300.0,Perempuan,"50%,",18-24,Star Creator,Rp385jt,4300.0,6100.0,8.5,2,Kreator Interaktif,1,K0525
+Lv. 6,Pakaian & Dalaman Wanita,335600.0,Perempuan,"65%,",25-34,Star Creator,Rp775jt,10600.0,2700.0,0.7,1,Kreator Besar,1,K0526
+Lv. 5,Pakaian & Dalaman Wanita,10200.0,Perempuan,"28%,",35-44,Star Creator,Rp1JT+,1200.0,199.0,0.6,0,Kreator Kecil Laris,0,K0527
+Lv. 6,Pakaian & Dalaman Wanita,35600.0,Perempuan,"42%,",25-34,Star Creator,Rp1JT+,10100.0,307.0,0.4,1,Kreator Besar,1,K0528
+Lv. 6,Pakaian & Dalaman Wanita,57300.0,Perempuan,"47%,",25-34,,"Rp290,2jt",8500.0,142.0,1.6,1,Kreator Besar,1,K0529
+Lv. 6,Pakaian & Dalaman Wanita,256500.0,Perempuan,"50%,",25-34,Star Creator,Rp583jt,13900.0,3800.0,0.4,1,Kreator Besar,1,K0530
+Lv. 5,Pakaian & Dalaman Wanita,9000.0,Perempuan,"27%,",25-34,,"Rp130,4jt",3300.0,653.0,0.9,0,Kreator Kecil Laris,0,K0531
+Lv. 2,Pakaian & Dalaman Wanita,1900.0,Perempuan,"51%,",25-34,,"Rp1,7jt",59.0,253.0,4.5,4,Kreator Kecil Kurang Laris,3,K0532
+Lv. 2,Pakaian & Dalaman Wanita,1100.0,Laki-laki,"12%,",25-34,,"Rp2,8jt",40.0,152.0,0.9,4,Kreator Kecil Kurang Laris,3,K0533
+Lv. 2,Pakaian & Dalaman Wanita,6700.0,Laki-laki,"20%,",25-34,,"Rp469,8jt",6600.0,3200.0,3.2,2,Kreator Interaktif,0,K0534
+Lv. 5,Pakaian & Dalaman Wanita,1600.0,Laki-laki,"26%,",25-34,,Rp1JT+,2900.0,2600.0,3.3,2,Kreator Interaktif,0,K0535
+Lv. 6,Pakaian & Dalaman Wanita,3200.0,Perempuan,"31%,",25-34,Star Creator,"Rp501,2jt",4000.0,5.0,0.6,3,Kreator Laris Minim Tayangan,2,K0536
+Lv. 5,Pakaian & Dalaman Wanita,31900.0,Perempuan,"54%,",25-34,Star Creator,"Rp281,9jt",6200.0,106.0,0.6,0,Kreator Kecil Laris,0,K0537
+Lv. 6,Pakaian & Dalaman Wanita,97000.0,Perempuan,"55%,",25-34,Star Creator,"Rp460,6jt",5900.0,1400.0,1.5,1,Kreator Besar,1,K0538
+Lv. 6,Pakaian & Dalaman Wanita,49600.0,Perempuan,"54%,",25-34,Star Creator,"Rp354,9jt",5600.0,966.0,1.5,1,Kreator Besar,1,K0539
+Lv. 2,Pakaian & Dalaman Wanita,1100.0,Laki-laki,"20%,",25-34,,"Rp5,1jt",173.0,24.0,3.1,4,Kreator Kecil Kurang Laris,3,K0540
+Lv. 6,Pakaian & Dalaman Wanita,11000.0,Perempuan,"43%,",25-34,Star Creator,"Rp753,2jt",4900.0,123.0,1.4,0,Kreator Kecil Laris,0,K0541
+Lv. 2,Pakaian & Dalaman Wanita,1200.0,Laki-laki,"44%,",25-34,,"Rp6,5jt",187.0,116.0,2.6,4,Kreator Kecil Kurang Laris,3,K0542
+Lv. 2,Pakaian & Dalaman Wanita,1300.0,Laki-laki,"13%,",25-34,,Rp1JT+,63.0,204.0,5.7,4,Kreator Kecil Kurang Laris,3,K0543
+Lv. 2,Pakaian & Dalaman Wanita,1100.0,Perempuan,"18%,",25-34,,Rp3jt,41.0,137.0,1.2,4,Kreator Kecil Kurang Laris,3,K0544
+Lv. 4,Pakaian & Dalaman Wanita,1900.0,Perempuan,"22%,",25-34,,Rp1JT+,1300.0,101.0,0.6,4,Kreator Kecil Kurang Laris,3,K0545
+Lv. 5,Pakaian & Dalaman Wanita,4300.0,Perempuan,"37%,",25-34,Star Creator,"Rp235,1jt",3400.0,159.0,0.4,0,Kreator Kecil Laris,0,K0546
+Lv. 2,Pakaian & Dalaman Wanita,21600.0,Laki-laki,"29%,",25-34,,"Rp252,9jt",4600.0,1600.0,3.8,2,Kreator Interaktif,0,K0547
+Lv. 7,Pakaian & Dalaman Wanita,23500.0,Perempuan,"23%,",18-24,Star Creator,"Rp838,7jt",7700.0,1500.0,1.9,1,Kreator Besar,1,K0548
+Lv. 2,Pakaian & Dalaman Wanita,1200.0,Laki-laki,"31%,",18-24,,Rp4jt,49.0,65.0,1.5,4,Kreator Kecil Kurang Laris,3,K0549
+Lv. 7,Pakaian & Dalaman Wanita,263600.0,Laki-laki,"27%,",25-34,Star Creator,"Rp3,1M",22100.0,2600.0,1.8,1,Kreator Besar,1,K0550
+Lv. 2,Pakaian & Dalaman Wanita,47000.0,Laki-laki,"44%,",25-34,,"Rp7,3jt",105.0,801.0,10.0,2,Kreator Interaktif,3,K0551
+Lv. 7,Pakaian & Dalaman Wanita,5000.0,Perempuan,"23%,",25-34,Star Creator,"Rp974,9jt",11100.0,688.0,0.4,0,Kreator Kecil Laris,0,K0552
+Lv. 1,Pakaian & Dalaman Wanita,1200.0,Laki-laki,"25%,",25-34,,"Rp3,6jt",86.0,138.0,5.1,4,Kreator Kecil Kurang Laris,3,K0553
+Lv. 0,Pakaian & Dalaman Wanita,5500.0,Laki-laki,"38%,",25-34,,Rp1JT+,7400.0,1400.0,0.5,0,Kreator Kecil Laris,0,K0554
+Lv. 3,Pakaian & Dalaman Wanita,1100.0,Laki-laki,"18%,",25-34,,"Rp21,7jt",723.0,178.0,0.5,4,Kreator Kecil Kurang Laris,3,K0555
+Lv. 1,Pakaian & Dalaman Wanita,1100.0,Perempuan,"15%,",25-34,,"Rp10,4jt",182.0,350.0,0.8,4,Kreator Kecil Kurang Laris,3,K0556
+Lv. 5,Pakaian & Dalaman Wanita,5600.0,Perempuan,"16%,",25-34,Star Creator,"Rp232,6jt",4400.0,406.0,0.9,0,Kreator Kecil Laris,0,K0557
+Lv. 6,Pakaian & Dalaman Wanita,129100.0,Perempuan,"51%,",25-34,Star Creator,Rp1JT+,13900.0,3700.0,0.4,1,Kreator Besar,1,K0558
+Lv. 2,Pakaian & Dalaman Wanita,2900.0,Laki-laki,"10%,",25-34,,"Rp8,9jt",143.0,48.0,0.8,4,Kreator Kecil Kurang Laris,3,K0559
+Lv. 1,Pakaian & Dalaman Wanita,999.0,Laki-laki,"23%,",25-34,,Rp1JT+,199.0,18.0,1.0,4,Kreator Kecil Kurang Laris,3,K0560
+Lv. 1,Pakaian & Dalaman Wanita,978.0,Laki-laki,"17%,",25-34,,"Rp11,7jt",292.0,255.0,1.0,4,Kreator Kecil Kurang Laris,3,K0561
+Lv. 2,Pakaian & Dalaman Wanita,4200.0,Laki-laki,"13%,",25-34,,Rp1JT+,59.0,351.0,6.1,4,Kreator Kecil Kurang Laris,3,K0562
+Lv. 4,Pakaian & Dalaman Wanita,5500.0,Laki-laki,"33%,",25-34,,"Rp47,4jt",1000.0,153.0,4.4,4,Kreator Kecil Kurang Laris,3,K0563
+Lv. 2,Pakaian & Dalaman Wanita,955.0,Laki-laki,"8%,",25-34,,"Rp2,1jt",41.0,254.0,0.3,4,Kreator Kecil Kurang Laris,3,K0564
+Lv. 3,Pakaian & Dalaman Wanita,1500.0,Perempuan,"37%,",25-34,,"Rp12,4jt",455.0,348.0,0.6,4,Kreator Kecil Kurang Laris,3,K0565
+Lv. 5,Pakaian & Dalaman Wanita,3900.0,Perempuan,"40%,",25-34,Star Creator,"Rp134,1jt",2000.0,474.0,3.2,0,Kreator Kecil Laris,0,K0566
+Lv. 2,Pakaian & Dalaman Wanita,1700.0,Perempuan,"24%,",25-34,,"Rp9,4jt",363.0,112.0,2.3,4,Kreator Kecil Kurang Laris,3,K0567
+Lv. 2,Pakaian & Dalaman Wanita,1400.0,Laki-laki,"28%,",25-34,,"Rp10,2jt",131.0,233.0,4.3,4,Kreator Kecil Kurang Laris,3,K0568
+Lv. 3,Pakaian & Dalaman Wanita,1100.0,Perempuan,"31%,",35-44,,"Rp222,8jt",2800.0,216.0,0.7,0,Kreator Kecil Laris,0,K0569
+Lv. 5,Pakaian & Dalaman Wanita,4200.0,Perempuan,"30%,",25-34,,Rp147jt,2500.0,328.0,0.6,0,Kreator Kecil Laris,0,K0570
+Lv. 4,Pakaian & Dalaman Wanita,3500.0,Laki-laki,"29%,",25-34,,Rp1JT+,576.0,184.0,2.2,4,Kreator Kecil Kurang Laris,3,K0571
+Lv. 7,Pakaian & Dalaman Wanita,59500.0,Perempuan,"43%,",25-34,Star Creator,Rp1JT+,8800.0,635.0,0.8,1,Kreator Besar,1,K0572
+Lv. 2,Pakaian & Dalaman Wanita,8100.0,Laki-laki,"55%,",25-34,,Rp7jt,163.0,72.0,8.9,4,Kreator Kecil Kurang Laris,3,K0573
+Lv. 6,Pakaian & Dalaman Wanita,46500.0,Perempuan,"28%,",25-34,Star Creator,Rp1JT+,9800.0,1200.0,1.6,1,Kreator Besar,1,K0574
+Lv. 2,Pakaian & Dalaman Wanita,3500.0,Perempuan,"27%,",18-24,,Rp1JT+,78.0,551.0,2.4,4,Kreator Kecil Kurang Laris,3,K0575
+Lv. 4,Pakaian & Dalaman Wanita,39900.0,Laki-laki,"26%,",18-24,,Rp1JT+,1700.0,3500.0,9.5,2,Kreator Interaktif,1,K0576
+Lv. 3,Pakaian & Dalaman Wanita,44100.0,Perempuan,"52%,",25-34,,Rp1JT+,503.0,256.0,3.0,4,Kreator Kecil Kurang Laris,3,K0577
+Lv. 4,Pakaian & Dalaman Wanita,5000.0,Perempuan,"39%,",25-34,Star Creator,"Rp39,7jt",841.0,91.0,0.8,4,Kreator Kecil Kurang Laris,3,K0578
+Lv. 2,Pakaian & Dalaman Wanita,1500.0,Perempuan,"35%,",25-34,,Rp13jt,616.0,125.0,0.7,4,Kreator Kecil Kurang Laris,3,K0579
+Lv. 2,Pakaian & Dalaman Wanita,1600.0,Laki-laki,"48%,",25-34,,"Rp14,2jt",373.0,62.0,5.0,4,Kreator Kecil Kurang Laris,3,K0580
+Lv. 2,Pakaian & Dalaman Wanita,1300.0,Perempuan,"22%,",25-34,,"Rp14,2jt",224.0,701.0,9.3,4,Kreator Kecil Kurang Laris,3,K0581
+Lv. 4,Pakaian & Dalaman Wanita,2000.0,Laki-laki,"58%,",25-34,,"Rp37,9jt",492.0,368.0,0.8,4,Kreator Kecil Kurang Laris,3,K0582
+Lv. 2,Pakaian & Dalaman Wanita,2400.0,Laki-laki,"34%,",25-34,,"Rp21,7jt",400.0,370.0,5.0,4,Kreator Kecil Kurang Laris,3,K0583
+Lv. 4,Pakaian & Dalaman Wanita,92300.0,Laki-laki,"32%,",25-34,,"Rp53,4jt",395.0,2500.0,10.3,2,Kreator Interaktif,1,K0584
+Lv. 2,Pakaian & Dalaman Wanita,1300.0,Perempuan,"10%,",18-24,,Rp1JT+,227.0,11.0,9.1,4,Kreator Kecil Kurang Laris,3,K0585
+Lv. 1,Pakaian & Dalaman Wanita,2400.0,Perempuan,"52%,",35-44,,Rp1JT+,148.0,248.0,0.5,4,Kreator Kecil Kurang Laris,3,K0586
+Lv. 4,Pakaian & Dalaman Wanita,3400.0,Perempuan,"16%,",25-34,,Rp51jt,647.0,211.0,0.9,4,Kreator Kecil Kurang Laris,3,K0587
+Lv. 4,Pakaian & Dalaman Wanita,31700.0,Laki-laki,"63%,",25-34,Star Creator,Rp22jt,575.0,311.0,11.3,2,Kreator Interaktif,3,K0588
+Lv. 5,Pakaian & Dalaman Wanita,2400.0,Perempuan,"20%,",25-34,,"Rp176,9jt",1800.0,30.0,1.6,4,Kreator Kecil Kurang Laris,3,K0589
+Lv. 7,Pakaian & Dalaman Wanita,29400.0,Laki-laki,"33%,",25-34,Star Creator,Rp1JT+,11900.0,841.0,2.2,1,Kreator Besar,1,K0590
+Lv. 4,Pakaian & Dalaman Wanita,3000.0,Laki-laki,"63%,",25-34,,"Rp27,1jt",622.0,30.0,6.4,4,Kreator Kecil Kurang Laris,3,K0591
+Lv. 5,Pakaian & Dalaman Wanita,80400.0,Laki-laki,"28%,",25-34,Star Creator,Rp145jt,2500.0,462.0,7.8,2,Kreator Interaktif,1,K0592
+Lv. 5,Pakaian & Dalaman Wanita,3100.0,Perempuan,"41%,",25-34,Star Creator,"Rp184,6jt",2900.0,5.0,0.7,3,Kreator Laris Minim Tayangan,2,K0593
+Lv. 6,Pakaian & Dalaman Wanita,1800.0,Perempuan,"25%,",18-24,,"Rp237,8jt",3400.0,52.0,0.4,0,Kreator Kecil Laris,0,K0594
+Lv. 1,Pakaian & Dalaman Wanita,1900.0,Laki-laki,"51%,",25-34,,"Rp11,8jt",236.0,0.0,0.0,3,Kreator Laris Minim Tayangan,3,K0595
+Lv. 6,Pakaian & Dalaman Wanita,3500.0,Perempuan,"39%,",25-34,Star Creator,"Rp824,2jt",6400.0,375.0,1.6,0,Kreator Kecil Laris,0,K0596
+Lv. 2,Pakaian & Dalaman Wanita,2200.0,Laki-laki,"70%,",25-34,,"Rp19,7jt",263.0,21.0,0.6,4,Kreator Kecil Kurang Laris,3,K0597
+Lv. 1,Pakaian & Dalaman Wanita,3400.0,Laki-laki,"27%,",25-34,,Rp1JT+,201.0,302.0,0.8,4,Kreator Kecil Kurang Laris,3,K0598
+Lv. 3,Pakaian & Dalaman Wanita,1000.0,Laki-laki,"22%,",25-34,,"Rp25,9jt",475.0,172.0,1.0,4,Kreator Kecil Kurang Laris,3,K0599
+Lv. 6,Pakaian & Dalaman Wanita,25000.0,Perempuan,"47%,",25-34,Star Creator,Rp1JT+,9300.0,2500.0,1.1,1,Kreator Besar,1,K0600
+Lv. 1,Pakaian & Dalaman Wanita,2900.0,Laki-laki,"63%,",25-34,,"Rp6,8jt",160.0,250.0,1.6,4,Kreator Kecil Kurang Laris,3,K0601
+Lv. 7,Pakaian & Dalaman Wanita,86300.0,Perempuan,"70%,",25-34,Star Creator,"Rp656,7jt",4700.0,392.0,0.6,1,Kreator Besar,1,K0602
+Lv. 4,Pakaian & Dalaman Wanita,4400.0,Perempuan,"29%,",25-34,,Rp1JT+,1800.0,170.0,3.6,4,Kreator Kecil Kurang Laris,0,K0603
+Lv. 4,Pakaian & Dalaman Wanita,1200.0,Perempuan,"32%,",25-34,,"Rp68,5jt",2200.0,218.0,3.2,4,Kreator Kecil Kurang Laris,0,K0604
+Lv. 4,Pakaian & Dalaman Wanita,12800.0,Laki-laki,"33%,",25-34,,"Rp56,8jt",848.0,98.0,3.2,4,Kreator Kecil Kurang Laris,3,K0605
+Lv. 4,Pakaian & Dalaman Wanita,9400.0,Perempuan,"55%,",25-34,Star Creator,"Rp35,7jt",509.0,21.0,0.9,4,Kreator Kecil Kurang Laris,3,K0606
+Lv. 4,Pakaian & Dalaman Wanita,4100.0,Perempuan,"41%,",25-34,Star Creator,"Rp60,6jt",995.0,819.0,5.5,2,Kreator Interaktif,3,K0607
+Lv. 2,Pakaian & Dalaman Wanita,1300.0,Perempuan,"28%,",25-34,,Rp3jt,69.0,23.0,0.6,4,Kreator Kecil Kurang Laris,3,K0608
+Lv. 3,Pakaian & Dalaman Wanita,1000.0,Laki-laki,"15%,",25-34,,Rp1JT+,118.0,119.0,0.8,4,Kreator Kecil Kurang Laris,3,K0609
+Lv. 0,Pakaian & Dalaman Wanita,4500.0,Perempuan,"54%,",35-44,,"Rp6,2jt",111.0,664.0,2.1,4,Kreator Kecil Kurang Laris,3,K0610
+Lv. 6,Pakaian & Dalaman Wanita,15900.0,Perempuan,"37%,",25-34,Star Creator,"Rp649,6jt",5800.0,428.0,1.2,0,Kreator Kecil Laris,0,K0611
+Lv. 3,Pakaian & Dalaman Wanita,1800.0,Laki-laki,"24%,",25-34,,"Rp21,7jt",296.0,218.0,5.0,4,Kreator Kecil Kurang Laris,3,K0612
+Lv. 2,Pakaian & Dalaman Wanita,1100.0,Laki-laki,"34%,",25-34,,"Rp7,6jt",134.0,104.0,1.5,4,Kreator Kecil Kurang Laris,3,K0613
+Lv. 7,Pakaian & Dalaman Wanita,100700.0,Perempuan,"54%,",25-34,Star Creator,"Rp953,6jt",7600.0,492.0,1.6,1,Kreator Besar,1,K0614
+Lv. 5,Pakaian & Dalaman Wanita,2800.0,Perempuan,"35%,",25-34,Star Creator,"Rp158,6jt",2600.0,592.0,5.4,2,Kreator Interaktif,0,K0615
+Lv. 4,Pakaian & Dalaman Wanita,3100.0,Laki-laki,"36%,",25-34,,"Rp126,8jt",2300.0,270.0,2.5,0,Kreator Kecil Laris,0,K0616
+Lv. 5,Pakaian & Dalaman Wanita,2000.0,Laki-laki,"50%,",25-34,,Rp1JT+,2400.0,2200.0,0.5,0,Kreator Kecil Laris,0,K0617
+Lv. 5,Pakaian & Dalaman Wanita,5800.0,Perempuan,"44%,",25-34,Star Creator,"Rp96,4jt",1200.0,173.0,2.4,4,Kreator Kecil Kurang Laris,3,K0618
+Lv. 2,Pakaian & Dalaman Wanita,2500.0,Perempuan,"21%,",25-34,,Rp1JT+,599.0,1.0,4.1,4,Kreator Kecil Kurang Laris,2,K0619
+Lv. 3,Pakaian & Dalaman Wanita,1000.0,Laki-laki,"17%,",25-34,,Rp1JT+,227.0,280.0,1.2,4,Kreator Kecil Kurang Laris,3,K0620
+Lv. 1,Pakaian & Dalaman Wanita,7100.0,Perempuan,"69%,",18-24,,"Rp107,3jt",1300.0,636.0,2.2,0,Kreator Kecil Laris,0,K0621
+Lv. 2,Pakaian & Dalaman Wanita,15500.0,Perempuan,"61%,",25-34,,"Rp96,4jt",1300.0,83.0,1.1,0,Kreator Kecil Laris,3,K0622
+Lv. 7,Pakaian & Dalaman Wanita,121600.0,Perempuan,"70%,",25-34,Star Creator,Rp1JT+,9600.0,2400.0,0.8,1,Kreator Besar,1,K0623
+Lv. 3,Pakaian & Dalaman Wanita,1000.0,Perempuan,"18%,",25-34,,"Rp35,7jt",827.0,251.0,1.2,4,Kreator Kecil Kurang Laris,3,K0624
+Lv. 1,Pakaian & Dalaman Wanita,2200.0,Laki-laki,"36%,",25-34,,Rp1JT+,1500.0,93.0,0.4,0,Kreator Kecil Laris,3,K0625
+Lv. 1,Pakaian & Dalaman Wanita,1200.0,Perempuan,"15%,",25-34,,"Rp24,2jt",376.0,136.0,0.8,4,Kreator Kecil Kurang Laris,3,K0626
+Lv. 4,Pakaian & Dalaman Wanita,2300.0,Perempuan,"40%,",25-34,,Rp1JT+,2200.0,41.0,1.5,4,Kreator Kecil Kurang Laris,0,K0627
+Lv. 2,Pakaian & Dalaman Wanita,2900.0,Perempuan,"33%,",25-34,,"Rp93,6jt",1800.0,119.0,1.2,0,Kreator Kecil Laris,0,K0628
+Lv. 5,Pakaian & Dalaman Wanita,2100.0,Perempuan,"46%,",18-24,,"Rp149,1jt",2000.0,110.0,4.2,4,Kreator Kecil Kurang Laris,0,K0629
+Lv. 4,Pakaian & Dalaman Wanita,2200.0,Laki-laki,"14%,",18-24,,Rp1JT+,1900.0,8500.0,5.0,2,Kreator Interaktif,0,K0630
+Lv. 2,Pakaian & Dalaman Wanita,10600.0,Perempuan,"52%,",25-34,,Rp1JT+,158.0,95.0,1.8,4,Kreator Kecil Kurang Laris,3,K0631
+Lv. 6,Pakaian & Dalaman Wanita,1100.0,Perempuan,"29%,",25-34,,"Rp350,4jt",4500.0,837.0,1.4,0,Kreator Kecil Laris,0,K0632
+Lv. 4,Pakaian & Dalaman Wanita,1300.0,Perempuan,"15%,",25-34,,"Rp42,6jt",965.0,536.0,1.1,4,Kreator Kecil Kurang Laris,3,K0633
+Lv. 7,Pakaian & Dalaman Wanita,2700.0,Perempuan,"43%,",25-34,Star Creator,Rp1M,12000.0,1200.0,0.8,0,Kreator Kecil Laris,0,K0634
+Lv. 1,Pakaian & Dalaman Wanita,9200.0,Perempuan,"22%,",25-34,,"Rp34,8jt",601.0,345.0,2.2,4,Kreator Kecil Kurang Laris,3,K0635
+Lv. 4,Pakaian & Dalaman Wanita,1600.0,Laki-laki,"33%,",25-34,,Rp1JT+,870.0,624.0,0.8,4,Kreator Kecil Kurang Laris,3,K0636
+Lv. 2,Pakaian & Dalaman Wanita,1200.0,Perempuan,"19%,",25-34,,"Rp96,4jt",1800.0,759.0,1.7,0,Kreator Kecil Laris,0,K0637
+Lv. 5,Pakaian & Dalaman Wanita,8800.0,Perempuan,"23%,",18-24,Star Creator,Rp1JT+,1900.0,327.0,2.0,0,Kreator Kecil Laris,0,K0638
+Lv. 2,Pakaian & Dalaman Wanita,3100.0,Perempuan,"48%,",18-24,,Rp1JT+,499.0,387.0,2.6,4,Kreator Kecil Kurang Laris,3,K0639
+Lv. 3,Pakaian & Dalaman Wanita,26100.0,Perempuan,"23%,",18-24,Star Creator,"Rp36,2jt",274.0,1400.0,5.3,2,Kreator Interaktif,3,K0640
+Lv. 5,Pakaian & Dalaman Wanita,5700.0,Laki-laki,"48%,",18-24,Star Creator,Rp1JT+,2100.0,555.0,1.8,0,Kreator Kecil Laris,0,K0641
+Lv. 5,Pakaian & Dalaman Wanita,35400.0,Perempuan,"31%,",18-24,Star Creator,"Rp130,4jt",1800.0,263.0,1.8,0,Kreator Kecil Laris,0,K0642
+Lv. 3,Pakaian & Dalaman Wanita,2500.0,Laki-laki,"52%,",25-34,,Rp1JT+,287.0,226.0,1.1,4,Kreator Kecil Kurang Laris,3,K0643
+Lv. 6,Pakaian & Dalaman Wanita,2700.0,Perempuan,"31%,",25-34,,"Rp705,3jt",5300.0,756.0,1.2,0,Kreator Kecil Laris,0,K0644
+Lv. 5,Pakaian & Dalaman Wanita,11200.0,Perempuan,"58%,",18-24,Star Creator,"Rp259,2jt",2800.0,1500.0,4.1,2,Kreator Interaktif,0,K0645
+Lv. 0,Pakaian & Dalaman Wanita,1000.0,Perempuan,"16%,",25-34,,"Rp32,7jt",376.0,497.0,1.4,4,Kreator Kecil Kurang Laris,3,K0646
+Lv. 6,Pakaian & Dalaman Wanita,6400.0,Perempuan,"37%,",45-54,Star Creator,"Rp748,7jt",5800.0,532.0,0.6,0,Kreator Kecil Laris,0,K0647
+Lv. 6,Pakaian & Dalaman Wanita,23600.0,Perempuan,"61%,",25-34,Star Creator,"Rp642,2jt",9000.0,578.0,0.4,0,Kreator Kecil Laris,0,K0648
+Lv. 7,Pakaian & Dalaman Wanita,106900.0,Perempuan,"65%,",25-34,Star Creator,Rp1JT+,7100.0,1500.0,1.9,1,Kreator Besar,1,K0649
+Lv. 5,Pakaian & Dalaman Wanita,7500.0,Perempuan,"42%,",25-34,,"Rp174,8jt",2800.0,593.0,5.6,2,Kreator Interaktif,0,K0650
+Lv. 1,Pakaian & Dalaman Wanita,1700.0,Laki-laki,"58%,",25-34,,Rp1JT+,234.0,21.0,2.4,4,Kreator Kecil Kurang Laris,3,K0651
+Lv. 3,Pakaian & Dalaman Wanita,993.0,Perempuan,"38%,",25-34,,"Rp15,3jt",284.0,381.0,3.2,4,Kreator Kecil Kurang Laris,3,K0652
+Lv. 5,Pakaian & Dalaman Wanita,42000.0,Laki-laki,"31%,",25-34,Pernah diundang,"Rp182,4jt",2500.0,1200.0,4.2,2,Kreator Interaktif,1,K0653
+Lv. 3,Pakaian & Dalaman Wanita,980.0,Laki-laki,"35%,",25-34,,"Rp9,7jt",211.0,63.0,6.2,4,Kreator Kecil Kurang Laris,3,K0654
+Lv. 2,Pakaian & Dalaman Wanita,2300.0,Perempuan,"30%,",25-34,Star Creator,Rp1JT+,73.0,132.0,0.5,4,Kreator Kecil Kurang Laris,3,K0655
+Lv. 2,Pakaian & Dalaman Wanita,1700.0,Perempuan,"27%,",18-24,,"Rp5,9jt",118.0,740.0,1.7,4,Kreator Kecil Kurang Laris,3,K0656
+Lv. 6,Pakaian & Dalaman Wanita,6900.0,Perempuan,"25%,",25-34,Star Creator,"Rp773,3jt",8700.0,1800.0,0.6,0,Kreator Kecil Laris,0,K0657
+Lv. 1,Pakaian & Dalaman Wanita,2000.0,Laki-laki,"46%,",18-24,,"Rp3,8jt",93.0,196.0,4.6,4,Kreator Kecil Kurang Laris,3,K0658
+Lv. 4,Pakaian & Dalaman Wanita,10900.0,Perempuan,"34%,",25-34,Star Creator,"Rp22,7jt",339.0,407.0,0.9,4,Kreator Kecil Kurang Laris,3,K0659
+Lv. 5,Pakaian & Dalaman Wanita,8000.0,Perempuan,"16%,",25-34,Star Creator,"Rp253,9jt",2600.0,1200.0,2.0,0,Kreator Kecil Laris,0,K0660
+Lv. 4,Pakaian & Dalaman Wanita,3400.0,Laki-laki,"8%,",25-34,,"Rp54,7jt",790.0,374.0,0.6,4,Kreator Kecil Kurang Laris,3,K0661
+Lv. 5,Pakaian & Dalaman Wanita,1700.0,Perempuan,"64%,",18-24,,"Rp64,1jt",1100.0,277.0,2.5,4,Kreator Kecil Kurang Laris,3,K0662
+Lv. 4,Pakaian & Dalaman Wanita,1200.0,Perempuan,"32%,",25-34,,"Rp181,1jt",2900.0,1900.0,2.4,0,Kreator Kecil Laris,0,K0663
+Lv. 2,Pakaian & Dalaman Wanita,5300.0,Perempuan,"26%,",25-34,,"Rp371,5jt",9200.0,2200.0,0.8,0,Kreator Kecil Laris,0,K0664
+Lv. 2,Pakaian & Dalaman Wanita,1000.0,Perempuan,"29%,",25-34,,"Rp3,6jt",95.0,24.0,0.8,4,Kreator Kecil Kurang Laris,3,K0665
+Lv. 2,Pakaian & Dalaman Wanita,1100.0,Perempuan,"40%,",25-34,,Rp1JT+,1100.0,256.0,1.8,4,Kreator Kecil Kurang Laris,3,K0666
+Lv. 2,Pakaian & Dalaman Wanita,113200.0,Laki-laki,"56%,",25-34,Star Creator,Rp1JT+,66.0,23400.0,22.2,2,Kreator Interaktif,3,K0667
+Lv. 7,Pakaian & Dalaman Wanita,150900.0,Perempuan,"54%,",25-34,Star Creator,"Rp1,3M",9000.0,1000.0,0.9,1,Kreator Besar,1,K0668
+Lv. 5,Pakaian & Dalaman Wanita,1700.0,Perempuan,"27%,",25-34,,"Rp279,2jt",2800.0,525.0,1.5,0,Kreator Kecil Laris,0,K0669
+Lv. 6,Pakaian & Dalaman Wanita,12300.0,Laki-laki,"14%,",25-34,Star Creator,"Rp653,9jt",9400.0,1600.0,1.9,0,Kreator Kecil Laris,0,K0670
+Lv. 4,Pakaian & Dalaman Wanita,2500.0,Laki-laki,"28%,",25-34,Star Creator,"Rp36,1jt",753.0,93.0,0.6,4,Kreator Kecil Kurang Laris,3,K0671
+Lv. 5,Pakaian & Dalaman Wanita,42100.0,Laki-laki,"11%,",25-34,Star Creator,Rp1JT+,7500.0,607.0,1.1,1,Kreator Besar,1,K0672
+Lv. 5,Pakaian & Dalaman Wanita,2700.0,Perempuan,"46%,",18-24,,"Rp146,7jt",2600.0,1100.0,3.0,0,Kreator Kecil Laris,0,K0673
+Lv. 8,Pakaian & Dalaman Wanita,3100.0,Laki-laki,"51%,",25-34,Star Creator,Rp1JT+,1400.0,214.0,2.0,4,Kreator Kecil Kurang Laris,3,K0674
+Lv. 6,Pakaian & Dalaman Wanita,7700.0,Laki-laki,"40%,",25-34,Star Creator,Rp1JT+,3900.0,498.0,1.7,0,Kreator Kecil Laris,0,K0675
+Lv. 4,Pakaian & Dalaman Wanita,70400.0,Laki-laki,"31%,",25-34,,Rp125jt,1700.0,1600.0,9.0,2,Kreator Interaktif,1,K0676
+Lv. 5,Pakaian & Dalaman Wanita,1400.0,Laki-laki,"31%,",25-34,,"Rp135,2jt",1500.0,25.0,4.0,4,Kreator Kecil Kurang Laris,3,K0677
+Lv. 4,Pakaian & Dalaman Wanita,4000.0,Laki-laki,"55%,",25-34,Star Creator,Rp1JT+,763.0,135.0,0.4,4,Kreator Kecil Kurang Laris,3,K0678
+Lv. 1,Pakaian & Dalaman Wanita,1300.0,Perempuan,"17%,",25-34,,"Rp7,6jt",117.0,55.0,1.0,4,Kreator Kecil Kurang Laris,3,K0679
+Lv. 4,Pakaian & Dalaman Wanita,8800.0,Laki-laki,"67%,",25-34,Star Creator,"Rp5,1jt",107.0,181.0,4.0,4,Kreator Kecil Kurang Laris,3,K0680
+Lv. 2,Pakaian & Dalaman Wanita,41500.0,Laki-laki,"45%,",25-34,,Rp1JT+,151.0,5600.0,15.8,2,Kreator Interaktif,3,K0681
+Lv. 6,Pakaian & Dalaman Wanita,3400.0,Perempuan,"24%,",25-34,,"Rp719,1jt",9500.0,953.0,0.4,0,Kreator Kecil Laris,0,K0682
+Lv. 3,Pakaian & Dalaman Wanita,979.0,Perempuan,"30%,",25-34,,"Rp8,9jt",334.0,165.0,1.7,4,Kreator Kecil Kurang Laris,3,K0683
+Lv. 5,Pakaian & Dalaman Wanita,1500.0,Perempuan,"30%,",25-34,,Rp1JT+,2500.0,644.0,1.4,0,Kreator Kecil Laris,0,K0684
+Lv. 6,Pakaian & Dalaman Wanita,2000.0,Perempuan,"53%,",25-34,,"Rp615,9jt",6100.0,249.0,0.6,0,Kreator Kecil Laris,0,K0685
+Lv. 6,Pakaian & Dalaman Wanita,27800.0,Perempuan,"52%,",25-34,Star Creator,Rp1JT+,5700.0,7.0,1.3,3,Kreator Laris Minim Tayangan,2,K0686
+Lv. 2,Pakaian & Dalaman Wanita,1000.0,Perempuan,"16%,",25-34,,"Rp2,5jt",44.0,221.0,2.2,4,Kreator Kecil Kurang Laris,3,K0687
+Lv. 4,Pakaian & Dalaman Wanita,1500.0,Laki-laki,"48%,",35-44,,"Rp19,5jt",178.0,2.0,0.6,4,Kreator Kecil Kurang Laris,3,K0688
+Lv. 6,Pakaian & Dalaman Wanita,123300.0,Perempuan,"56%,",25-34,Star Creator,"Rp696,3jt",6200.0,262.0,0.9,1,Kreator Besar,1,K0689
+Lv. 6,Pakaian & Dalaman Wanita,68100.0,Perempuan,"56%,",25-34,Star Creator,Rp1JT+,4400.0,721.0,0.9,1,Kreator Besar,1,K0690
+Lv. 6,Pakaian & Dalaman Wanita,5600.0,Perempuan,"48%,",25-34,Star Creator,"Rp248,9jt",3800.0,3600.0,2.9,2,Kreator Interaktif,0,K0691
+Lv. 7,Pakaian & Dalaman Wanita,70800.0,Perempuan,"53%,",35-44,Star Creator,Rp1JT+,6100.0,597.0,0.8,1,Kreator Besar,1,K0692
+Lv. 4,Pakaian & Dalaman Wanita,1200.0,Perempuan,"19%,",25-34,,Rp1JT+,462.0,158.0,0.4,4,Kreator Kecil Kurang Laris,3,K0693
+Lv. 1,Pakaian & Dalaman Wanita,12000.0,Laki-laki,"28%,",35-44,,Rp1JT+,592.0,1100.0,6.0,2,Kreator Interaktif,3,K0694
+Lv. 2,Pakaian & Dalaman Wanita,2800.0,Laki-laki,"34%,",25-34,,Rp1JT+,603.0,168.0,2.2,4,Kreator Kecil Kurang Laris,3,K0695
+Lv. 5,Pakaian & Dalaman Wanita,44500.0,Perempuan,"49%,",25-34,Star Creator,Rp1JT+,6800.0,1600.0,0.6,1,Kreator Besar,1,K0696
+Lv. 6,Pakaian & Dalaman Wanita,171000.0,Perempuan,"61%,",25-34,,Rp1JT+,6700.0,0.0,0.0,3,Kreator Laris Minim Tayangan,2,K0697
+Lv. 6,Pakaian & Dalaman Wanita,47800.0,Perempuan,"54%,",25-34,Star Creator,"Rp625,4jt",5600.0,816.0,1.0,1,Kreator Besar,1,K0698
+Lv. 6,Pakaian & Dalaman Wanita,7200.0,Perempuan,"51%,",25-34,Star Creator,Rp1JT+,6700.0,1100.0,1.2,0,Kreator Kecil Laris,0,K0699
+Lv. 6,Pakaian & Dalaman Wanita,25300.0,Perempuan,"43%,",25-34,Star Creator,Rp622jt,7200.0,30.0,0.5,3,Kreator Laris Minim Tayangan,2,K0700
+Lv. 2,Pakaian & Dalaman Wanita,3300.0,Laki-laki,"29%,",25-34,,"Rp613,5jt",8300.0,2500.0,1.8,0,Kreator Kecil Laris,0,K0701
+Lv. 2,Pakaian & Dalaman Wanita,3500.0,Perempuan,"9%,",18-24,,Rp1JT+,304.0,2800.0,1.5,4,Kreator Kecil Kurang Laris,3,K0702
+Lv. 7,Pakaian & Dalaman Wanita,23400.0,Perempuan,"31%,",25-34,Star Creator,"Rp665,6jt",9200.0,441.0,0.9,0,Kreator Kecil Laris,0,K0703
+Lv. 7,Pakaian & Dalaman Wanita,367000.0,Perempuan,"67%,",25-34,Star Creator,"Rp712,9jt",7200.0,3.0,3.7,3,Kreator Laris Minim Tayangan,2,K0704
+Lv. 7,Pakaian & Dalaman Wanita,92500.0,Perempuan,"72%,",25-34,Star Creator,Rp1JT+,7400.0,10900.0,0.8,1,Kreator Besar,1,K0705
+Lv. 7,Pakaian & Dalaman Wanita,262000.0,Perempuan,"63%,",25-34,Star Creator,Rp1JT+,6400.0,2800.0,1.6,1,Kreator Besar,1,K0706
+Lv. 6,Pakaian & Dalaman Wanita,38700.0,Perempuan,"47%,",25-34,Star Creator,"Rp757,7jt",5500.0,2500.0,1.0,1,Kreator Besar,1,K0707
+Lv. 5,Pakaian & Dalaman Wanita,15000.0,Perempuan,"29%,",35-44,Star Creator,"Rp172,4jt",5600.0,388.0,5.5,2,Kreator Interaktif,0,K0708
+Lv. 6,Pakaian & Dalaman Wanita,48100.0,Perempuan,"58%,",25-34,,Rp1JT+,5500.0,5000.0,0.5,1,Kreator Besar,1,K0709
+Lv. 6,Pakaian & Dalaman Wanita,740100.0,Perempuan,"72%,",25-34,Star Creator,Rp1JT+,6400.0,4.0,1.1,3,Kreator Laris Minim Tayangan,2,K0710
+Lv. 6,Pakaian & Dalaman Wanita,165300.0,Perempuan,"55%,",25-34,Star Creator,Rp1JT+,7300.0,5.0,2.8,3,Kreator Laris Minim Tayangan,2,K0711
+Lv. 2,Pakaian & Dalaman Wanita,3400000.0,Perempuan,"65%,",18-24,,Rp1JT+,7700.0,5200.0,6.1,2,Kreator Interaktif,1,K0712
+Lv. 5,Pakaian & Dalaman Wanita,90600.0,Laki-laki,"25%,",25-34,Star Creator,Rp1JT+,2500.0,2100.0,5.2,2,Kreator Interaktif,1,K0713
+Lv. 4,Pakaian & Dalaman Wanita,8000.0,Laki-laki,"24%,",45-54,,"Rp25,5jt",307.0,142.0,0.7,4,Kreator Kecil Kurang Laris,3,K0714
+Lv. 7,Pakaian & Dalaman Wanita,117000.0,Perempuan,"61%,",25-34,,Rp1JT+,10100.0,2100.0,1.2,1,Kreator Besar,1,K0715
+Lv. 5,Pakaian & Dalaman Wanita,2800.0,Laki-laki,"31%,",25-34,Star Creator,"Rp52,6jt",1800.0,282.0,3.8,4,Kreator Kecil Kurang Laris,0,K0716
+Lv. 6,Pakaian & Dalaman Wanita,8200.0,Perempuan,"26%,",25-34,Star Creator,Rp1JT+,5200.0,217.0,0.8,0,Kreator Kecil Laris,0,K0717
+Lv. 6,Pakaian & Dalaman Wanita,4200.0,Perempuan,"22%,",25-34,,"Rp932,8jt",8300.0,193.0,0.6,0,Kreator Kecil Laris,0,K0718
+Lv. 5,Pakaian & Dalaman Wanita,3000.0,Perempuan,"24%,",25-34,,Rp1JT+,3100.0,371.0,3.0,0,Kreator Kecil Laris,0,K0719
+Lv. 5,Pakaian & Dalaman Wanita,23200.0,Perempuan,"32%,",25-34,Star Creator,"Rp151,6jt",4900.0,202.0,0.5,0,Kreator Kecil Laris,0,K0720
+Lv. 7,Pakaian & Dalaman Wanita,46000.0,Perempuan,"52%,",25-34,Star Creator,Rp922jt,9300.0,2.0,2.0,3,Kreator Laris Minim Tayangan,2,K0721
+Lv. 7,Pakaian & Dalaman Wanita,17100.0,Laki-laki,"33%,",25-34,Star Creator,"Rp804,2jt",12700.0,604.0,0.9,0,Kreator Kecil Laris,0,K0722
+Lv. 1,Pakaian & Dalaman Wanita,3500.0,Laki-laki,"57%,",25-34,,Rp1JT+,56.0,179.0,1.3,4,Kreator Kecil Kurang Laris,3,K0723
+Lv. 1,Pakaian & Dalaman Wanita,3800.0,Perempuan,"30%,",25-34,,"Rp90,6jt",930.0,55.0,2.6,4,Kreator Kecil Kurang Laris,3,K0724
+Lv. 3,Pakaian & Dalaman Wanita,2300.0,Perempuan,"38%,",45-54,Star Creator,"Rp22,5jt",302.0,129.0,1.4,4,Kreator Kecil Kurang Laris,3,K0725
+Lv. 6,Pakaian & Dalaman Wanita,35400.0,Perempuan,"55%,",18-24,Star Creator,Rp1JT+,4100.0,1100.0,3.5,2,Kreator Interaktif,1,K0726
+Lv. 6,Pakaian & Dalaman Wanita,439100.0,Perempuan,"62%,",25-34,,Rp1JT+,4900.0,79.0,0.8,1,Kreator Besar,1,K0727
+Lv. 3,Pakaian & Dalaman Wanita,12900.0,Laki-laki,"12%,",18-24,Star Creator,"Rp67,6jt",1300.0,2000.0,1.6,0,Kreator Kecil Laris,0,K0728
+Lv. 7,Pakaian & Dalaman Wanita,71100.0,Perempuan,"29%,",25-34,Star Creator,"Rp1,2M",21300.0,1000.0,0.5,1,Kreator Besar,1,K0729
+Lv. 3,Pakaian & Dalaman Wanita,9400.0,Perempuan,"53%,",25-34,Star Creator,"Rp12,1jt",337.0,84.0,0.4,4,Kreator Kecil Kurang Laris,3,K0730
+Lv. 7,Pakaian & Dalaman Wanita,3400000.0,Perempuan,"74%,",25-34,Star Creator,Rp1JT+,7200.0,49000.0,3.8,2,Kreator Interaktif,1,K0731
+Lv. 6,Pakaian & Dalaman Wanita,137100.0,Perempuan,"52%,",35-44,Star Creator,Rp1JT+,5200.0,271.0,0.9,1,Kreator Besar,1,K0732
+Lv. 6,Pakaian & Dalaman Wanita,73600.0,Laki-laki,"25%,",35-44,Star Creator,Rp1JT+,7600.0,6400.0,5.2,2,Kreator Interaktif,1,K0733
+Lv. 3,Pakaian & Dalaman Wanita,1200.0,Perempuan,"14%,",25-34,,"Rp24,7jt",272.0,333.0,1.6,4,Kreator Kecil Kurang Laris,3,K0734
+Lv. 7,Pakaian & Dalaman Wanita,255800.0,Perempuan,"63%,",35-44,Star Creator,"Rp1,2M",7800.0,2000.0,0.6,1,Kreator Besar,1,K0735
+Lv. 7,Pakaian & Dalaman Wanita,23200.0,Perempuan,"47%,",25-34,Star Creator,Rp1M,11100.0,570.0,1.1,1,Kreator Besar,0,K0736
+Lv. 7,Pakaian & Dalaman Wanita,131700.0,Perempuan,"59%,",25-34,Star Creator,Rp1JT+,5500.0,2900.0,1.0,1,Kreator Besar,1,K0737
+Lv. 5,Pakaian & Dalaman Wanita,8200.0,Perempuan,"21%,",25-34,Star Creator,Rp1JT+,9300.0,1200.0,0.9,0,Kreator Kecil Laris,0,K0738
+Lv. 5,Pakaian & Dalaman Wanita,16300.0,Laki-laki,"23%,",25-34,Star Creator,Rp1JT+,9300.0,816.0,0.7,0,Kreator Kecil Laris,0,K0739
+Lv. 7,Pakaian & Dalaman Wanita,84400.0,Laki-laki,"33%,",25-34,Star Creator,"Rp2,1M",19600.0,2800.0,1.6,1,Kreator Besar,1,K0740
+Lv. 6,Pakaian & Dalaman Wanita,4000.0,Perempuan,"23%,",25-34,Star Creator,"Rp248,9jt",3600.0,1500.0,2.3,0,Kreator Kecil Laris,0,K0741
+Lv. 7,Pakaian & Dalaman Wanita,14800.0,Perempuan,"56%,",25-34,Star Creator,"Rp957,1jt",8800.0,576.0,1.6,0,Kreator Kecil Laris,0,K0742
+Lv. 6,Pakaian & Dalaman Wanita,261300.0,Perempuan,"63%,",25-34,,Rp1JT+,4200.0,5300.0,0.6,1,Kreator Besar,1,K0743
+Lv. 6,Pakaian & Dalaman Wanita,22100.0,Perempuan,"41%,",25-34,Star Creator,Rp1JT+,6500.0,2.0,0.8,3,Kreator Laris Minim Tayangan,2,K0744
+Lv. 5,Pakaian & Dalaman Wanita,5400.0,Perempuan,"51%,",25-34,Star Creator,Rp1JT+,1300.0,1100.0,2.8,2,Kreator Interaktif,0,K0745
+Lv. 3,Pakaian & Dalaman Wanita,1200.0,Perempuan,"23%,",25-34,,Rp21jt,508.0,219.0,1.0,4,Kreator Kecil Kurang Laris,3,K0746
+Lv. 6,Pakaian & Dalaman Wanita,29900.0,Perempuan,"49%,",25-34,Star Creator,Rp1JT+,5100.0,728.0,0.6,1,Kreator Besar,1,K0747
+Lv. 6,Pakaian & Dalaman Wanita,5100.0,Perempuan,"49%,",25-34,Star Creator,Rp1JT+,8200.0,457.0,0.7,0,Kreator Kecil Laris,0,K0748
+Lv. 7,Pakaian & Dalaman Wanita,22400.0,Perempuan,"47%,",25-34,Star Creator,Rp1JT+,13200.0,1300.0,0.9,1,Kreator Besar,1,K0749
+Lv. 6,Pakaian & Dalaman Wanita,21200.0,Perempuan,"48%,",25-34,Star Creator,Rp1JT+,12100.0,2.0,1.3,3,Kreator Laris Minim Tayangan,2,K0750
+Lv. 6,Pakaian & Dalaman Wanita,5500.0,Perempuan,"23%,",25-34,Star Creator,"Rp772,9jt",10200.0,6300.0,0.5,0,Kreator Kecil Laris,0,K0751
+Lv. 6,Pakaian & Dalaman Wanita,47300.0,Perempuan,"44%,",25-34,Star Creator,"Rp303,2jt",5300.0,584.0,1.0,1,Kreator Besar,1,K0752
+Lv. 6,Pakaian & Dalaman Wanita,19600.0,Perempuan,"33%,",25-34,Star Creator,"Rp517,2jt",6000.0,1100.0,2.0,0,Kreator Kecil Laris,0,K0753
+Lv. 6,Pakaian & Dalaman Wanita,3600.0,Perempuan,"44%,",25-34,Star Creator,"Rp598,7jt",8700.0,527.0,1.2,0,Kreator Kecil Laris,0,K0754
+Lv. 6,Pakaian & Dalaman Wanita,44300.0,Perempuan,"54%,",25-34,,"Rp600,5jt",11900.0,33300.0,3.4,2,Kreator Interaktif,1,K0755
+Lv. 7,Pakaian & Dalaman Wanita,521700.00000000006,Perempuan,"59%,",25-34,Star Creator,"Rp1,5M",14800.0,1200.0,2.1,1,Kreator Besar,1,K0756
+Lv. 5,Pakaian & Dalaman Wanita,29900.0,Perempuan,"47%,",25-34,Star Creator,Rp1JT+,6500.0,1.0,0.4,3,Kreator Laris Minim Tayangan,2,K0757
+Lv. 6,Pakaian & Dalaman Wanita,112100.0,Perempuan,"34%,",25-34,Star Creator,"Rp670,9jt",8600.0,2500.0,2.1,1,Kreator Besar,1,K0758
+Lv. 5,Pakaian & Dalaman Wanita,13800.0,Perempuan,"39%,",35-44,Star Creator,Rp113jt,1600.0,154.0,0.3,0,Kreator Kecil Laris,0,K0759
+Lv. 6,Pakaian & Dalaman Wanita,56400.0,Perempuan,"58%,",25-34,Star Creator,Rp1JT+,7400.0,1600.0,0.9,1,Kreator Besar,1,K0760
+Lv. 3,Pakaian & Dalaman Wanita,1000.0,Laki-laki,"33%,",25-34,,"Rp18,2jt",502.0,59.0,6.8,4,Kreator Kecil Kurang Laris,3,K0761
+Lv. 7,Pakaian & Dalaman Wanita,228900.0,Perempuan,"59%,",25-34,Star Creator,"Rp2,3M",11400.0,2200.0,0.5,1,Kreator Besar,1,K0762
+Lv. 4,Pakaian & Dalaman Wanita,1700.0,Perempuan,"52%,",25-34,,"Rp60,9jt",2100.0,10.0,1.1,3,Kreator Laris Minim Tayangan,2,K0763
+Lv. 6,Pakaian & Dalaman Wanita,72100.0,Perempuan,"50%,",25-34,Star Creator,Rp1JT+,3300.0,1.0,0.0,3,Kreator Laris Minim Tayangan,2,K0764
+Lv. 6,Pakaian & Dalaman Wanita,2300.0,Perempuan,"49%,",25-34,,"Rp605,4jt",11300.0,231.0,0.3,0,Kreator Kecil Laris,0,K0765
+Lv. 6,Pakaian & Dalaman Wanita,25700.0,Perempuan,"31%,",25-34,Star Creator,"Rp512,6jt",8500.0,8300.0,0.9,1,Kreator Besar,1,K0766
+Lv. 7,Pakaian & Dalaman Wanita,182200.0,Perempuan,"54%,",25-34,Star Creator,Rp1JT+,5900.0,1200.0,0.9,1,Kreator Besar,1,K0767
+Lv. 2,Pakaian & Dalaman Wanita,96100.0,Laki-laki,"32%,",25-34,,"Rp23,6jt",378.0,8100.0,7.9,2,Kreator Interaktif,1,K0768
+Lv. 7,Pakaian & Dalaman Wanita,6200.0,Perempuan,"34%,",25-34,,Rp1JT+,12900.0,633.0,0.7,0,Kreator Kecil Laris,0,K0769
+Lv. 0,Pakaian & Dalaman Wanita,4300.0,Perempuan,"26%,",25-34,,Rp1JT+,419.0,4.0,0.9,4,Kreator Kecil Kurang Laris,3,K0770
+Lv. 3,Pakaian & Dalaman Wanita,2900.0,Perempuan,"41%,",25-34,Star Creator,"Rp4,7jt",105.0,197.0,3.2,4,Kreator Kecil Kurang Laris,3,K0771
+Lv. 3,Pakaian & Dalaman Wanita,2300.0,Perempuan,"62%,",25-34,,"Rp15,7jt",256.0,437.0,0.8,4,Kreator Kecil Kurang Laris,3,K0772
+Lv. 7,Pakaian & Dalaman Wanita,33700.0,Perempuan,"61%,",25-34,,Rp1JT+,7700.0,1200.0,3.5,2,Kreator Interaktif,1,K0773
+Lv. 7,Pakaian & Dalaman Wanita,464500.0,Perempuan,"50%,",25-34,Star Creator,"Rp2,2M",21300.0,773.0,0.7,1,Kreator Besar,1,K0774
+Lv. 6,Pakaian & Dalaman Wanita,210500.0,Perempuan,"60%,",35-44,Star Creator,Rp1JT+,6200.0,6000.0,1.0,1,Kreator Besar,1,K0775
+Lv. 6,Pakaian & Dalaman Wanita,101200.0,Laki-laki,"30%,",25-34,Star Creator,Rp1JT+,5400.0,499.0,2.3,1,Kreator Besar,1,K0776
+Lv. 7,Pakaian & Dalaman Wanita,139200.0,Perempuan,"67%,",25-34,Star Creator,"Rp697,8jt",6100.0,1400.0,1.2,1,Kreator Besar,1,K0777
+Lv. 6,Pakaian & Dalaman Wanita,5600.0,Laki-laki,"23%,",35-44,Star Creator,"Rp947,7jt",11100.0,877.0,0.4,0,Kreator Kecil Laris,0,K0778
+Lv. 7,Pakaian & Dalaman Wanita,38400.0,Perempuan,"60%,",25-34,Star Creator,Rp1JT+,10200.0,327.0,2.6,1,Kreator Besar,1,K0779
+Lv. 7,Pakaian & Dalaman Wanita,28400.0,Perempuan,"42%,",25-34,Star Creator,"Rp1,1M",11000.0,4.0,6.1,3,Kreator Laris Minim Tayangan,2,K0780
+Lv. 6,Pakaian & Dalaman Wanita,12900.0,Perempuan,"66%,",18-24,Star Creator,"Rp596,3jt",5900.0,73.0,1.2,0,Kreator Kecil Laris,0,K0781
+Lv. 6,Pakaian & Dalaman Wanita,53800.0,Perempuan,"33%,",25-34,Star Creator,"Rp722,1jt",6700.0,1200.0,7.4,2,Kreator Interaktif,1,K0782
+Lv. 6,Pakaian & Dalaman Wanita,12800.0,Perempuan,"33%,",35-44,Star Creator,"Rp861,8jt",7200.0,249.0,0.8,0,Kreator Kecil Laris,0,K0783
+Lv. 2,Pakaian & Dalaman Wanita,7000.0,Laki-laki,"34%,",35-44,Star Creator,"Rp10,7jt",267.0,101.0,2.0,4,Kreator Kecil Kurang Laris,3,K0784
+Lv. 7,Pakaian & Dalaman Wanita,23000.0,Perempuan,"15%,",25-34,Star Creator,Rp1JT+,14500.0,705.0,0.6,1,Kreator Besar,1,K0785
+Lv. 6,Pakaian & Dalaman Wanita,25500.0,Perempuan,"38%,",25-34,Star Creator,Rp1JT+,4600.0,1200.0,0.8,1,Kreator Besar,1,K0786
+Lv. 6,Pakaian & Dalaman Wanita,66600.0,Perempuan,"36%,",25-34,Star Creator,"Rp565,2jt",6200.0,510.0,1.3,1,Kreator Besar,1,K0787
+Lv. 6,Pakaian & Dalaman Wanita,5600.0,Perempuan,"25%,",25-34,,Rp1JT+,7100.0,429.0,0.7,0,Kreator Kecil Laris,0,K0788
+Lv. 6,Pakaian & Dalaman Wanita,16500.0,Perempuan,"31%,",25-34,Star Creator,"Rp913,6jt",8900.0,933.0,1.2,0,Kreator Kecil Laris,0,K0789
+Lv. 5,Pakaian & Dalaman Wanita,11500.0,Perempuan,"41%,",25-34,Star Creator,"Rp98,3jt",1900.0,304.0,4.6,2,Kreator Interaktif,0,K0790
+Lv. 2,Pakaian & Dalaman Wanita,1100.0,Perempuan,"55%,",25-34,,"Rp12,2jt",249.0,2.0,0.0,4,Kreator Kecil Kurang Laris,3,K0791
+Lv. 6,Pakaian & Dalaman Wanita,42200.0,Perempuan,"39%,",25-34,Star Creator,"Rp620,4jt",7400.0,220.0,0.5,1,Kreator Besar,1,K0792
+Lv. 7,Pakaian & Dalaman Wanita,140000.0,Perempuan,"59%,",25-34,Star Creator,Rp1JT+,7700.0,110.0,1.2,1,Kreator Besar,1,K0793
+Lv. 6,Pakaian & Dalaman Wanita,9200.0,Perempuan,"36%,",25-34,Star Creator,"Rp627,3jt",5400.0,1000.0,1.2,0,Kreator Kecil Laris,0,K0794
+Lv. 7,Pakaian & Dalaman Wanita,235000.0,Perempuan,"45%,",25-34,Star Creator,Rp1JT+,19000.0,485.0,2.2,1,Kreator Besar,1,K0795
+Lv. 7,Pakaian & Dalaman Wanita,14100.0,Perempuan,"50%,",25-34,Star Creator,Rp1JT+,4800.0,895.0,0.9,0,Kreator Kecil Laris,0,K0796
+Lv. 7,Pakaian & Dalaman Wanita,1600000.0,Perempuan,"66%,",25-34,Star Creator,Rp1JT+,21300.0,3200.0,1.3,1,Kreator Besar,1,K0797
+Lv. 6,Pakaian & Dalaman Wanita,55800.0,Laki-laki,"33%,",25-34,Star Creator,Rp1JT+,7800.0,263.0,9.6,2,Kreator Interaktif,1,K0798
+Lv. 6,Pakaian & Dalaman Wanita,160300.0,Perempuan,"72%,",25-34,Star Creator,"Rp568,1jt",5000.0,490.0,1.4,1,Kreator Besar,1,K0799
+Lv. 6,Pakaian & Dalaman Wanita,131300.0,Perempuan,"69%,",25-34,Star Creator,Rp1JT+,4700.0,5400.0,1.3,1,Kreator Besar,1,K0800
+Lv. 6,Pakaian & Dalaman Wanita,443700.0,Perempuan,"69%,",25-34,Star Creator,Rp1JT+,1600.0,1800.0,1.8,1,Kreator Besar,1,K0801
+Lv. 6,Pakaian & Dalaman Wanita,308200.0,Perempuan,"62%,",25-34,Star Creator,"Rp541,7jt",5100.0,382.0,1.1,1,Kreator Besar,1,K0802
+Lv. 6,Pakaian & Dalaman Wanita,132200.0,Perempuan,"49%,",25-34,Star Creator,Rp1JT+,4900.0,1100.0,0.8,1,Kreator Besar,1,K0803
+Lv. 5,Pakaian & Dalaman Wanita,9400.0,Perempuan,"19%,",45-54,Star Creator,Rp1JT+,5700.0,1200.0,0.4,0,Kreator Kecil Laris,0,K0804
+Lv. 2,Pakaian & Dalaman Wanita,1100.0,Laki-laki,"78%,",18-24,,Rp9jt,226.0,119.0,0.7,4,Kreator Kecil Kurang Laris,3,K0805
+Lv. 3,Pakaian & Dalaman Wanita,1400.0,Laki-laki,"26%,",25-34,,"Rp44,1jt",1200.0,1100.0,1.3,0,Kreator Kecil Laris,0,K0806
+Lv. 5,Pakaian & Dalaman Wanita,26800.0,Perempuan,"45%,",25-34,Star Creator,"Rp35,3jt",460.0,98.0,1.2,4,Kreator Kecil Kurang Laris,3,K0807
+Lv. 7,Pakaian & Dalaman Wanita,23000.0,Perempuan,"36%,",25-34,Star Creator,"Rp943,5jt",10000.0,441.0,0.8,0,Kreator Kecil Laris,0,K0808
+Lv. 6,Pakaian & Dalaman Wanita,2500.0,Perempuan,"36%,",25-34,,Rp657jt,13400.0,355.0,0.9,0,Kreator Kecil Laris,0,K0809
+Lv. 6,Pakaian & Dalaman Wanita,12700.0,Laki-laki,"50%,",25-34,Star Creator,Rp1JT+,4600.0,888.0,1.1,0,Kreator Kecil Laris,0,K0810
+Lv. 7,Pakaian & Dalaman Wanita,12500.0,Perempuan,"29%,",25-34,Star Creator,"Rp2,1M",17600.0,610.0,1.9,0,Kreator Kecil Laris,0,K0811
+Lv. 5,Pakaian & Dalaman Wanita,12500.0,Laki-laki,"62%,",25-34,Star Creator,"Rp53,1jt",958.0,346.0,4.2,2,Kreator Interaktif,3,K0812
+Lv. 7,Pakaian & Dalaman Wanita,211900.0,Perempuan,"61%,",25-34,Star Creator,"Rp1,1M",9700.0,1800.0,1.2,1,Kreator Besar,1,K0813
+Lv. 4,Pakaian & Dalaman Wanita,79100.0,Perempuan,"58%,",25-34,,Rp1JT+,2200.0,51600.0,2.2,2,Kreator Interaktif,1,K0814
+Lv. 6,Pakaian & Dalaman Wanita,201000.0,Perempuan,"69%,",25-34,,Rp1JT+,5100.0,1600.0,0.4,1,Kreator Besar,1,K0815
+Lv. 7,Pakaian & Dalaman Wanita,429300.0,Perempuan,"72%,",25-34,Star Creator,"Rp955,8jt",5500.0,2400.0,0.6,1,Kreator Besar,1,K0816
+Lv. 1,Pakaian & Dalaman Wanita,1400.0,Perempuan,"32%,",25-34,,Rp1JT+,1300.0,762.0,2.7,4,Kreator Kecil Kurang Laris,0,K0817
+Lv. 0,Pakaian & Dalaman Wanita,3900.0,Perempuan,"61%,",25-34,,Rp1JT+,314.0,264.0,1.2,4,Kreator Kecil Kurang Laris,3,K0818
+Lv. 7,Pakaian & Dalaman Wanita,88000.0,Perempuan,"54%,",25-34,Star Creator,Rp1JT+,4300.0,1100.0,0.6,1,Kreator Besar,1,K0819
+Lv. 6,Pakaian & Dalaman Wanita,20300.0,Perempuan,"46%,",25-34,Star Creator,Rp1JT+,5300.0,267.0,1.4,0,Kreator Kecil Laris,0,K0820
+Lv. 4,Pakaian & Dalaman Wanita,13100.0,Perempuan,"16%,",25-34,,Rp1JT+,2300.0,176.0,0.7,0,Kreator Kecil Laris,0,K0821
+Lv. 6,Pakaian & Dalaman Wanita,16900.0,Perempuan,"45%,",35-44,Star Creator,Rp1JT+,9000.0,66.0,2.1,0,Kreator Kecil Laris,0,K0822
+Lv. 6,Pakaian & Dalaman Wanita,119900.0,Perempuan,"60%,",25-34,Star Creator,"Rp551,9jt",5800.0,539.0,0.7,1,Kreator Besar,1,K0823
+Lv. 6,Pakaian & Dalaman Wanita,130000.0,Laki-laki,"35%,",25-34,Star Creator,"Rp508,7jt",6100.0,388.0,0.5,1,Kreator Besar,1,K0824
+Lv. 7,Pakaian & Dalaman Wanita,267700.0,Perempuan,"75%,",25-34,Star Creator,Rp1JT+,6000.0,3700.0,0.8,1,Kreator Besar,1,K0825
+Lv. 7,Pakaian & Dalaman Wanita,7200.0,Perempuan,"48%,",25-34,Star Creator,"Rp883,2jt",6700.0,582.0,0.9,0,Kreator Kecil Laris,0,K0826
+Lv. 7,Pakaian & Dalaman Wanita,193200.0,Perempuan,"57%,",25-34,Star Creator,Rp811jt,10800.0,283.0,1.2,1,Kreator Besar,1,K0827
+Lv. 7,Pakaian & Dalaman Wanita,337600.0,Perempuan,"68%,",25-34,Star Creator,Rp1JT+,19400.0,8100.0,0.8,1,Kreator Besar,1,K0828
+Lv. 6,Pakaian & Dalaman Wanita,7200.0,Perempuan,"35%,",25-34,Star Creator,"Rp629,5jt",5700.0,60.0,0.5,0,Kreator Kecil Laris,0,K0829
+Lv. 7,Pakaian & Dalaman Wanita,98300.0,Perempuan,"53%,",25-34,Star Creator,Rp1JT+,6900.0,2200.0,1.0,1,Kreator Besar,1,K0830
+Lv. 6,Pakaian & Dalaman Wanita,4100.0,Perempuan,"38%,",25-34,Star Creator,"Rp737,6jt",7300.0,265.0,0.5,0,Kreator Kecil Laris,0,K0831
+Lv. 6,Pakaian & Dalaman Wanita,8700.0,Perempuan,"25%,",18-24,Star Creator,Rp1JT+,9500.0,577.0,0.9,0,Kreator Kecil Laris,0,K0832
+Lv. 5,Pakaian & Dalaman Wanita,1400.0,Perempuan,"19%,",25-34,,"Rp73,2jt",2200.0,101.0,1.0,0,Kreator Kecil Laris,0,K0833
+Lv. 6,Pakaian & Dalaman Wanita,106900.0,Perempuan,"66%,",25-34,Star Creator,Rp1JT+,5500.0,190.0,1.3,1,Kreator Besar,1,K0834
+Lv. 6,Pakaian & Dalaman Wanita,7800.0,Perempuan,"37%,",25-34,Star Creator,Rp1JT+,6500.0,882.0,0.5,0,Kreator Kecil Laris,0,K0835
+Lv. 5,Pakaian & Dalaman Wanita,5400.0,Perempuan,"30%,",25-34,,"Rp571,7jt",4500.0,862.0,3.5,2,Kreator Interaktif,0,K0836
+Lv. 4,Pakaian & Dalaman Wanita,2600.0,Perempuan,"34%,",25-34,Star Creator,"Rp48,4jt",915.0,258.0,5.0,4,Kreator Kecil Kurang Laris,3,K0837
+Lv. 7,Pakaian & Dalaman Wanita,266600.0,Perempuan,"35%,",25-34,,"Rp1,6M",16200.0,1600.0,0.6,1,Kreator Besar,1,K0838
+Lv. 4,Pakaian & Dalaman Wanita,11400.0,Perempuan,"37%,",45-54,Star Creator,Rp1JT+,638.0,219.0,0.5,4,Kreator Kecil Kurang Laris,3,K0839
+Lv. 7,Pakaian & Dalaman Wanita,39100.0,Perempuan,"50%,",25-34,Star Creator,Rp1JT+,10400.0,192.0,0.6,1,Kreator Besar,1,K0840
+Lv. 6,Pakaian & Dalaman Wanita,56500.0,Perempuan,"45%,",25-34,Star Creator,"Rp625,2jt",9400.0,689.0,2.0,1,Kreator Besar,1,K0841
+Lv. 7,Pakaian & Dalaman Wanita,8900.0,Perempuan,"26%,",25-34,,Rp1JT+,20700.0,1000.0,0.4,0,Kreator Kecil Laris,0,K0842
+Lv. 7,Pakaian & Dalaman Wanita,24900.0,Perempuan,"28%,",25-34,Star Creator,Rp1JT+,14500.0,283.0,0.8,0,Kreator Kecil Laris,0,K0843
+Lv. 4,Pakaian & Dalaman Wanita,13000.0,Perempuan,"47%,",25-34,Star Creator,"Rp66,6jt",2100.0,186.0,5.1,2,Kreator Interaktif,0,K0844
+Lv. 6,Pakaian & Dalaman Wanita,57300.0,Perempuan,"50%,",25-34,Star Creator,"Rp542,7jt",4700.0,6.0,1.1,3,Kreator Laris Minim Tayangan,2,K0845
+Lv. 6,Pakaian & Dalaman Wanita,45900.0,Perempuan,"40%,",35-44,Star Creator,"Rp548,3jt",5700.0,4100.0,1.5,1,Kreator Besar,1,K0846
+Lv. 6,Pakaian & Dalaman Wanita,3300.0,Perempuan,"29%,",25-34,,Rp607jt,6200.0,904.0,1.8,0,Kreator Kecil Laris,0,K0847
+Lv. 2,Pakaian & Dalaman Wanita,8500.0,Laki-laki,"48%,",25-34,,"Rp10,6jt",144.0,539.0,10.6,2,Kreator Interaktif,3,K0848
+Lv. 4,Pakaian & Dalaman Wanita,10100.0,Perempuan,"63%,",25-34,,Rp1JT+,1800.0,724.0,0.5,0,Kreator Kecil Laris,0,K0849
+Lv. 4,Pakaian & Dalaman Wanita,135700.0,Perempuan,"41%,",18-24,,Rp1JT+,1900.0,35500.0,16.3,2,Kreator Interaktif,1,K0850
+Lv. 5,Pakaian & Dalaman Wanita,16300.0,Perempuan,"33%,",45-54,Star Creator,"Rp170,9jt",1900.0,291.0,0.4,0,Kreator Kecil Laris,0,K0851
+Lv. 3,Pakaian & Dalaman Wanita,5600.0,Laki-laki,"34%,",25-34,Star Creator,Rp27jt,421.0,194.0,5.8,4,Kreator Kecil Kurang Laris,3,K0852
+Lv. 7,Pakaian & Dalaman Wanita,41800.0,Perempuan,"53%,",25-34,Star Creator,"Rp881,6jt",5900.0,275.0,1.6,1,Kreator Besar,1,K0853
+Lv. 7,Pakaian & Dalaman Wanita,50400.0,Perempuan,"51%,",25-34,Star Creator,"Rp732,4jt",8900.0,339.0,0.5,1,Kreator Besar,1,K0854
+Lv. 7,Pakaian & Dalaman Wanita,154100.0,Perempuan,"57%,",25-34,Star Creator,Rp1JT+,9500.0,1400.0,1.2,1,Kreator Besar,1,K0855
+Lv. 3,Pakaian & Dalaman Wanita,2800.0,Perempuan,"60%,",25-34,,"Rp65,2jt",2000.0,126.0,0.6,0,Kreator Kecil Laris,0,K0856
+Lv. 7,Pakaian & Dalaman Wanita,66000.0,Perempuan,"56%,",25-34,,Rp1JT+,3600.0,693.0,0.6,1,Kreator Besar,1,K0857
+Lv. 6,Pakaian & Dalaman Wanita,2500.0,Perempuan,"57%,",25-34,,"Rp586,7jt",5900.0,638.0,1.3,0,Kreator Kecil Laris,0,K0858
+Lv. 6,Pakaian & Dalaman Wanita,22800.0,Perempuan,"35%,",35-44,Star Creator,Rp1JT+,5700.0,125.0,1.3,0,Kreator Kecil Laris,0,K0859
+Lv. 6,Pakaian & Dalaman Wanita,6900.0,Perempuan,"58%,",25-34,,Rp1JT+,4200.0,327.0,1.5,0,Kreator Kecil Laris,0,K0860
+Lv. 7,Pakaian & Dalaman Wanita,60600.0,Perempuan,"52%,",25-34,Star Creator,"Rp1,1M",9900.0,1500.0,2.5,1,Kreator Besar,1,K0861
+Lv. 4,Pakaian & Dalaman Wanita,1100.0,Perempuan,"20%,",25-34,,Rp1JT+,1100.0,205.0,0.4,4,Kreator Kecil Kurang Laris,3,K0862
+Lv. 5,Pakaian & Dalaman Wanita,4800.0,Perempuan,"26%,",25-34,Star Creator,"Rp163,2jt",2200.0,206.0,1.2,0,Kreator Kecil Laris,0,K0863
+Lv. 7,Pakaian & Dalaman Wanita,185700.0,Perempuan,"49%,",25-34,Star Creator,"Rp1,7M",21600.0,5100.0,1.0,1,Kreator Besar,1,K0864
+Lv. 7,Pakaian & Dalaman Wanita,40300.0,Perempuan,"63%,",25-34,Star Creator,"Rp1,1M",9200.0,871.0,0.8,1,Kreator Besar,1,K0865
+Lv. 2,Pakaian & Dalaman Wanita,39500.0,Perempuan,"41%,",25-34,Star Creator,Rp1JT+,284.0,1800.0,3.3,2,Kreator Interaktif,3,K0866
+Lv. 7,Pakaian & Dalaman Wanita,97800.0,Perempuan,"53%,",25-34,Star Creator,"Rp1,4M",13100.0,8300.0,1.7,1,Kreator Besar,1,K0867
+Lv. 6,Pakaian & Dalaman Wanita,7800.0,Perempuan,"18%,",18-24,,"Rp413,3jt",7000.0,218.0,1.8,0,Kreator Kecil Laris,0,K0868
+Lv. 6,Pakaian & Dalaman Wanita,16500.0,Perempuan,"50%,",25-34,Star Creator,"Rp418,5jt",6200.0,706.0,0.5,0,Kreator Kecil Laris,0,K0869
+Lv. 7,Pakaian & Dalaman Wanita,378100.0,Perempuan,"68%,",25-34,Star Creator,Rp1JT+,2300.0,1700.0,0.8,1,Kreator Besar,1,K0870
+Lv. 5,Pakaian & Dalaman Wanita,87600.0,Perempuan,"54%,",25-34,Star Creator,Rp1JT+,4500.0,1900.0,0.9,1,Kreator Besar,1,K0871
+Lv. 6,Pakaian & Dalaman Wanita,3000.0,Perempuan,"53%,",25-34,Star Creator,Rp1JT+,5000.0,172.0,1.9,0,Kreator Kecil Laris,0,K0872
+Lv. 6,Pakaian & Dalaman Wanita,123500.0,Perempuan,"54%,",25-34,,"Rp584,4jt",6800.0,202.0,0.6,1,Kreator Besar,1,K0873
+Lv. 4,Pakaian & Dalaman Wanita,2200.0,Perempuan,"49%,",25-34,Star Creator,"Rp68,8jt",1200.0,213.0,0.6,0,Kreator Kecil Laris,3,K0874
+Lv. 6,Pakaian & Dalaman Wanita,109400.0,Perempuan,"51%,",25-34,Star Creator,"Rp704,1jt",6500.0,1700.0,0.6,1,Kreator Besar,1,K0875
+Lv. 6,Pakaian & Dalaman Wanita,11400.0,Perempuan,"27%,",45-54,Star Creator,Rp628jt,8200.0,2000.0,0.5,0,Kreator Kecil Laris,0,K0876
+Lv. 2,Pakaian & Dalaman Wanita,10300.0,Perempuan,"44%,",25-34,,"Rp6,1jt",159.0,221.0,1.5,4,Kreator Kecil Kurang Laris,3,K0877
+Lv. 6,Pakaian & Dalaman Wanita,164500.0,Perempuan,"69%,",25-34,Star Creator,Rp1JT+,4900.0,894.0,1.2,1,Kreator Besar,1,K0878
+Lv. 7,Pakaian & Dalaman Wanita,460200.0,Perempuan,"75%,",25-34,Star Creator,"Rp889,4jt",7200.0,875.0,3.6,2,Kreator Interaktif,1,K0879
+Lv. 6,Pakaian & Dalaman Wanita,56200.0,Perempuan,"36%,",18-24,Star Creator,"Rp520,9jt",5700.0,2800.0,3.0,2,Kreator Interaktif,1,K0880
+Lv. 6,Pakaian & Dalaman Wanita,8600.0,Perempuan,"47%,",25-34,Star Creator,"Rp470,3jt",10300.0,332.0,0.8,0,Kreator Kecil Laris,0,K0881
+Lv. 5,Pakaian & Dalaman Wanita,7100.0,Perempuan,"43%,",25-34,Star Creator,Rp1JT+,2300.0,206.0,1.0,0,Kreator Kecil Laris,0,K0882
+Lv. 6,Pakaian & Dalaman Wanita,44100.0,Perempuan,"50%,",25-34,Star Creator,Rp1JT+,3600.0,10000.0,0.6,1,Kreator Besar,1,K0883
+Lv. 6,Pakaian & Dalaman Wanita,2600.0,Perempuan,"21%,",25-34,,"Rp568,8jt",8800.0,1100.0,0.6,0,Kreator Kecil Laris,0,K0884
+Lv. 1,Pakaian & Dalaman Wanita,48500.0,Laki-laki,"30%,",25-34,,Rp1JT+,5200.0,3200.0,2.0,1,Kreator Besar,1,K0885
+Lv. 6,Pakaian & Dalaman Wanita,220600.0,Laki-laki,"28%,",25-34,Star Creator,Rp671jt,7500.0,36400.0,4.1,2,Kreator Interaktif,1,K0886
+Lv. 2,Pakaian & Dalaman Wanita,7700.0,Perempuan,"70%,",18-24,,Rp1JT+,502.0,733.0,6.5,2,Kreator Interaktif,3,K0887
+Lv. 7,Pakaian & Dalaman Wanita,51900.0,Perempuan,"61%,",25-34,Star Creator,"Rp785,4jt",6000.0,8400.0,3.6,2,Kreator Interaktif,1,K0888
+Lv. 6,Pakaian & Dalaman Wanita,36000.0,Perempuan,"55%,",25-34,Star Creator,Rp843jt,3700.0,753.0,0.6,1,Kreator Besar,1,K0889
+Lv. 6,Pakaian & Dalaman Wanita,89700.0,Perempuan,"67%,",25-34,,Rp1JT+,3600.0,1900.0,2.0,1,Kreator Besar,1,K0890
+Lv. 5,Pakaian & Dalaman Wanita,1900.0,Perempuan,"28%,",25-34,,"Rp275,3jt",5300.0,355.0,1.4,0,Kreator Kecil Laris,0,K0891
+Lv. 6,Pakaian & Dalaman Wanita,2200.0,Perempuan,"24%,",25-34,,"Rp528,7jt",4600.0,256.0,0.6,0,Kreator Kecil Laris,0,K0892
+Lv. 6,Pakaian & Dalaman Wanita,214500.0,Perempuan,"70%,",25-34,Star Creator,"Rp504,3jt",3900.0,1900.0,2.0,1,Kreator Besar,1,K0893
+Lv. 7,Pakaian & Dalaman Wanita,29800.0,Laki-laki,"54%,",25-34,,"Rp698,8jt",10200.0,381.0,2.5,1,Kreator Besar,1,K0894
+Lv. 6,Pakaian & Dalaman Wanita,3500.0,Perempuan,"45%,",25-34,Star Creator,"Rp596,6jt",13000.0,287.0,1.1,0,Kreator Kecil Laris,0,K0895
+Lv. 6,Pakaian & Dalaman Wanita,28500.0,Perempuan,"40%,",25-34,Star Creator,"Rp683,8jt",5100.0,705.0,1.6,0,Kreator Kecil Laris,0,K0896
+Lv. 7,Pakaian & Dalaman Wanita,66600.0,Perempuan,"51%,",25-34,Star Creator,Rp1JT+,9700.0,471.0,1.1,1,Kreator Besar,1,K0897
+Lv. 7,Pakaian & Dalaman Wanita,14200.0,Perempuan,"36%,",25-34,Star Creator,"Rp873,6jt",21400.0,1700.0,0.8,1,Kreator Besar,1,K0898
+Lv. 6,Pakaian & Dalaman Wanita,16100.000000000002,Perempuan,"46%,",25-34,Star Creator,"Rp680,7jt",11800.0,287.0,0.6,0,Kreator Kecil Laris,0,K0899
+Lv. 7,Pakaian & Dalaman Wanita,40500.0,Perempuan,"38%,",25-34,Star Creator,Rp2M,15300.0,581.0,1.0,1,Kreator Besar,1,K0900
+Lv. 6,Pakaian & Dalaman Wanita,132800.0,Perempuan,"63%,",25-34,Star Creator,Rp1JT+,8700.0,1100.0,0.6,1,Kreator Besar,1,K0901
+Lv. 4,Pakaian & Dalaman Wanita,14200.0,Perempuan,"54%,",18-24,,"Rp520,5jt",5700.0,1600.0,2.0,0,Kreator Kecil Laris,0,K0902
+Lv. 6,Pakaian & Dalaman Wanita,58800.0,Perempuan,"59%,",25-34,Star Creator,Rp1JT+,5300.0,3600.0,1.5,1,Kreator Besar,1,K0903
+Lv. 6,Pakaian & Dalaman Wanita,12200.0,Perempuan,"34%,",45-54,Star Creator,"Rp518,5jt",7200.0,2400.0,0.8,0,Kreator Kecil Laris,0,K0904
+Lv. 6,Pakaian & Dalaman Wanita,55100.0,Perempuan,"66%,",25-34,Star Creator,"Rp396,9jt",3100.0,747.0,1.7,1,Kreator Besar,1,K0905
+Lv. 6,Pakaian & Dalaman Wanita,24400.0,Perempuan,"37%,",25-34,,"Rp511,7jt",6700.0,1200.0,0.7,1,Kreator Besar,1,K0906
+Lv. 6,Pakaian & Dalaman Wanita,47500.0,Perempuan,"52%,",25-34,Star Creator,Rp1JT+,4500.0,1200.0,0.6,1,Kreator Besar,1,K0907
+Lv. 6,Pakaian & Dalaman Wanita,16600.0,Perempuan,"63%,",25-34,Star Creator,Rp1JT+,3900.0,920.0,3.8,2,Kreator Interaktif,0,K0908
+Lv. 3,Pakaian & Dalaman Wanita,5200.0,Perempuan,"43%,",25-34,Star Creator,"Rp6,7jt",168.0,149.0,9.4,4,Kreator Kecil Kurang Laris,3,K0909
+Lv. 6,Pakaian & Dalaman Wanita,27900.0,Perempuan,"49%,",25-34,Star Creator,"Rp593,6jt",5000.0,464.0,4.5,2,Kreator Interaktif,0,K0910
+Lv. 6,Pakaian & Dalaman Wanita,6100.0,Perempuan,"49%,",25-34,Star Creator,"Rp580,3jt",5000.0,3.0,0.8,3,Kreator Laris Minim Tayangan,2,K0911
+Lv. 6,Pakaian & Dalaman Wanita,101800.0,Perempuan,"59%,",25-34,,Rp1JT+,6800.0,2700.0,0.8,1,Kreator Besar,1,K0912
+Lv. 7,Pakaian & Dalaman Wanita,60000.0,Perempuan,"51%,",25-34,Star Creator,"Rp1,3M",10900.0,11500.0,1.0,1,Kreator Besar,1,K0913
+Lv. 2,Pakaian & Dalaman Wanita,1400.0,Perempuan,"25%,",25-34,,Rp1JT+,5100.0,343.0,0.9,0,Kreator Kecil Laris,0,K0914
+Lv. 6,Pakaian & Dalaman Wanita,12100.0,Laki-laki,"18%,",25-34,,Rp1JT+,4200.0,684.0,2.5,0,Kreator Kecil Laris,0,K0915
+Lv. 5,Pakaian & Dalaman Wanita,34000.0,Perempuan,"60%,",25-34,Star Creator,Rp1JT+,1900.0,362.0,0.6,0,Kreator Kecil Laris,0,K0916
+Lv. 6,Pakaian & Dalaman Wanita,61500.0,Perempuan,"45%,",25-34,Star Creator,Rp1JT+,5200.0,531.0,0.8,1,Kreator Besar,1,K0917
+Lv. 6,Pakaian & Dalaman Wanita,377700.0,Laki-laki,"35%,",25-34,Star Creator,"Rp621,4jt",5900.0,73400.0,5.7,2,Kreator Interaktif,1,K0918
+Lv. 3,Pakaian & Dalaman Wanita,10800.0,Perempuan,"43%,",25-34,Star Creator,Rp10jt,255.0,68.0,2.0,4,Kreator Kecil Kurang Laris,3,K0919
+Lv. 6,Pakaian & Dalaman Wanita,24900.0,Perempuan,"39%,",25-34,Star Creator,"Rp597,4jt",5700.0,1300.0,5.8,2,Kreator Interaktif,1,K0920
+Lv. 6,Pakaian & Dalaman Wanita,7900.0,Perempuan,"20%,",25-34,Star Creator,"Rp743,3jt",7000.0,599.0,0.8,0,Kreator Kecil Laris,0,K0921
+Lv. 6,Pakaian & Dalaman Wanita,206300.0,Perempuan,"60%,",35-44,Star Creator,"Rp521,7jt",7300.0,2200.0,0.6,1,Kreator Besar,1,K0922
+Lv. 6,Pakaian & Dalaman Wanita,11700.0,Perempuan,"40%,",25-34,Star Creator,"Rp597,3jt",7500.0,408.0,0.4,0,Kreator Kecil Laris,0,K0923
+Lv. 6,Pakaian & Dalaman Wanita,2100.0,Perempuan,"46%,",18-24,Star Creator,"Rp208,1jt",3300.0,1200.0,2.2,0,Kreator Kecil Laris,0,K0924
+Lv. 6,Pakaian & Dalaman Wanita,98200.0,Perempuan,"47%,",35-44,Star Creator,"Rp504,2jt",5300.0,288.0,1.9,1,Kreator Besar,1,K0925
+Lv. 6,Pakaian & Dalaman Wanita,69800.0,Perempuan,"54%,",35-44,Star Creator,Rp1JT+,4300.0,440.0,0.5,1,Kreator Besar,1,K0926
+Lv. 5,Pakaian & Dalaman Wanita,2400.0,Perempuan,"34%,",35-44,,Rp513jt,4300.0,151.0,0.6,0,Kreator Kecil Laris,0,K0927
+Lv. 6,Pakaian & Dalaman Wanita,323700.0,Perempuan,"64%,",25-34,,Rp1JT+,5200.0,8000.0,2.5,1,Kreator Besar,1,K0928
+Lv. 6,Pakaian & Dalaman Wanita,30900.0,Perempuan,"51%,",25-34,Star Creator,"Rp610,7jt",4600.0,2400.0,0.6,1,Kreator Besar,1,K0929
+Lv. 7,Pakaian & Dalaman Wanita,143100.0,Perempuan,"62%,",25-34,Star Creator,"Rp1,3M",12400.0,63600.0,0.5,1,Kreator Besar,1,K0930
+Lv. 6,Pakaian & Dalaman Wanita,44800.0,Perempuan,"53%,",25-34,Star Creator,"Rp580,5jt",6200.0,218.0,1.4,1,Kreator Besar,1,K0931
+Lv. 7,Pakaian & Dalaman Wanita,30400.0,Perempuan,"59%,",25-34,Star Creator,Rp1JT+,2400.0,3900.0,2.3,2,Kreator Interaktif,1,K0932
+Lv. 7,Pakaian & Dalaman Wanita,164200.0,Perempuan,"58%,",25-34,Star Creator,Rp1JT+,8300.0,352.0,1.5,1,Kreator Besar,1,K0933
+Lv. 7,Pakaian & Dalaman Wanita,107400.0,Perempuan,"58%,",25-34,Star Creator,Rp1JT+,8900.0,6100.0,0.9,1,Kreator Besar,1,K0934
+Lv. 3,Pakaian & Dalaman Wanita,30100.0,Perempuan,"50%,",25-34,,"Rp2,5jt",62.0,60.0,3.5,4,Kreator Kecil Kurang Laris,3,K0935
+Lv. 7,Pakaian & Dalaman Wanita,70100.0,Perempuan,"69%,",25-34,,Rp1JT+,5900.0,2600.0,1.5,1,Kreator Besar,1,K0936
+Lv. 6,Pakaian & Dalaman Wanita,685500.0,Perempuan,"65%,",25-34,Star Creator,Rp1JT+,5600.0,1900.0,1.3,1,Kreator Besar,1,K0937
+Lv. 4,Pakaian & Dalaman Wanita,11400.0,Perempuan,"45%,",35-44,,Rp1JT+,4200.0,1600.0,0.7,0,Kreator Kecil Laris,0,K0938
+Lv. 6,Pakaian & Dalaman Wanita,40700.0,Perempuan,"55%,",25-34,Star Creator,"Rp503,2jt",3200.0,2700.0,1.0,1,Kreator Besar,1,K0939
+Lv. 5,Pakaian & Dalaman Wanita,74000.0,Perempuan,"69%,",25-34,Star Creator,Rp1JT+,4400.0,2300.0,0.6,1,Kreator Besar,1,K0940
+Lv. 6,Pakaian & Dalaman Wanita,72100.0,Perempuan,"63%,",25-34,Star Creator,Rp1JT+,4300.0,138.0,0.7,1,Kreator Besar,1,K0941
+Lv. 6,Pakaian & Dalaman Wanita,31500.0,Perempuan,"42%,",25-34,Star Creator,"Rp517,9jt",5000.0,1800.0,0.8,1,Kreator Besar,1,K0942
+Lv. 7,Pakaian & Dalaman Wanita,36600.0,Perempuan,"30%,",18-24,Star Creator,"Rp1,2M",11000.0,1100.0,2.0,1,Kreator Besar,1,K0943
+Lv. 3,Pakaian & Dalaman Wanita,9200.0,Laki-laki,"67%,",25-34,Star Creator,"Rp25,9jt",466.0,5.0,0.8,3,Kreator Laris Minim Tayangan,3,K0944
+Lv. 4,Pakaian & Dalaman Wanita,38700.0,Perempuan,"48%,",35-44,,"Rp47,5jt",1200.0,33.0,1.6,3,Kreator Laris Minim Tayangan,2,K0945
+Lv. 6,Pakaian & Dalaman Wanita,194200.0,Perempuan,"62%,",25-34,Star Creator,Rp1JT+,11400.0,5900.0,0.5,1,Kreator Besar,1,K0946
+Lv. 1,Pakaian & Dalaman Wanita,6800.0,Laki-laki,"32%,",25-34,,Rp1JT+,1500.0,1000.0,1.5,0,Kreator Kecil Laris,0,K0947
+Lv. 3,Pakaian & Dalaman Wanita,9100.0,Perempuan,"32%,",25-34,Star Creator,Rp1JT+,6600.0,1100.0,1.1,0,Kreator Kecil Laris,0,K0948
+Lv. 6,Pakaian & Dalaman Wanita,44500.0,Perempuan,"59%,",25-34,Star Creator,Rp1JT+,5500.0,691.0,0.8,1,Kreator Besar,1,K0949
+Lv. 6,Pakaian & Dalaman Wanita,14900.0,Perempuan,"49%,",25-34,Star Creator,Rp1JT+,4700.0,942.0,0.8,0,Kreator Kecil Laris,0,K0950
+Lv. 6,Pakaian & Dalaman Wanita,25600.0,Laki-laki,"36%,",25-34,Star Creator,Rp1JT+,7100.0,199.0,3.4,2,Kreator Interaktif,0,K0951
+Lv. 7,Pakaian & Dalaman Wanita,26900.0,Perempuan,"29%,",35-44,,Rp1JT+,6400.0,606.0,0.8,0,Kreator Kecil Laris,0,K0952
+Lv. 5,Pakaian & Dalaman Wanita,1500.0,Perempuan,"22%,",25-34,,"Rp80,7jt",1600.0,218.0,0.3,0,Kreator Kecil Laris,0,K0953
+Lv. 6,Pakaian & Dalaman Wanita,98500.0,Perempuan,"49%,",35-44,Star Creator,Rp1JT+,2700.0,182.0,0.9,1,Kreator Besar,1,K0954
+Lv. 5,Pakaian & Dalaman Wanita,67600.0,Perempuan,"45%,",25-34,Star Creator,Rp1JT+,10200.0,791.0,0.7,1,Kreator Besar,1,K0955
+Lv. 7,Pakaian & Dalaman Wanita,235400.0,Perempuan,"68%,",25-34,Star Creator,"Rp566,2jt",6900.0,1800.0,0.8,1,Kreator Besar,1,K0956
+Lv. 4,Pakaian & Dalaman Wanita,206900.0,Perempuan,"70%,",25-34,Star Creator,"Rp38,8jt",1100.0,302.0,3.8,2,Kreator Interaktif,1,K0957
+Lv. 3,Pakaian & Dalaman Wanita,13700.0,Perempuan,"73%,",25-34,,"Rp577,9jt",4800.0,820.0,0.9,0,Kreator Kecil Laris,0,K0958
+Lv. 6,Pakaian & Dalaman Wanita,32200.000000000004,Perempuan,"44%,",25-34,,Rp1JT+,8700.0,1300.0,0.5,1,Kreator Besar,1,K0959
+Lv. 6,Pakaian & Dalaman Wanita,69500.0,Laki-laki,"40%,",25-34,Star Creator,"Rp494,9jt",5300.0,1300.0,1.9,1,Kreator Besar,1,K0960
+Lv. 6,Pakaian & Dalaman Wanita,4000.0,Perempuan,"53%,",25-34,Star Creator,Rp1JT+,5700.0,503.0,1.7,0,Kreator Kecil Laris,0,K0961
+Lv. 6,Pakaian & Dalaman Wanita,34700.0,Perempuan,"46%,",25-34,Star Creator,"Rp499,4jt",4700.0,6300.0,0.8,1,Kreator Besar,1,K0962
+Lv. 5,Pakaian & Dalaman Wanita,10800.0,Perempuan,"66%,",25-34,Star Creator,"Rp112,6jt",2200.0,256.0,0.7,0,Kreator Kecil Laris,0,K0963
+Lv. 6,Pakaian & Dalaman Wanita,2300.0,Perempuan,"23%,",25-34,,"Rp498,4jt",5300.0,243.0,0.6,0,Kreator Kecil Laris,0,K0964
+Lv. 6,Pakaian & Dalaman Wanita,27200.0,Perempuan,"45%,",25-34,Star Creator,Rp1JT+,6000.0,88.0,0.8,0,Kreator Kecil Laris,0,K0965
+Lv. 6,Pakaian & Dalaman Wanita,207900.0,Laki-laki,"37%,",18-24,Star Creator,"Rp513,8jt",5400.0,10800.0,7.1,2,Kreator Interaktif,1,K0966
+Lv. 6,Pakaian & Dalaman Wanita,646500.0,Perempuan,"60%,",25-34,Star Creator,Rp1JT+,4500.0,3000.0,1.6,1,Kreator Besar,1,K0967
+Lv. 7,Pakaian & Dalaman Wanita,50800.0,Perempuan,"50%,",25-34,Star Creator,"Rp681,8jt",6300.0,2200.0,1.6,1,Kreator Besar,1,K0968
+Lv. 7,Pakaian & Dalaman Wanita,84200.0,Perempuan,"42%,",25-34,Star Creator,"Rp767,6jt",6900.0,1600.0,1.0,1,Kreator Besar,1,K0969
+Lv. 6,Pakaian & Dalaman Wanita,27800.0,Perempuan,"39%,",25-34,Star Creator,"Rp495,6jt",7700.0,358.0,2.8,2,Kreator Interaktif,0,K0970
+Lv. 4,Pakaian & Dalaman Wanita,8700.0,Perempuan,"35%,",25-34,Star Creator,Rp1JT+,4600.0,367.0,0.6,0,Kreator Kecil Laris,0,K0971
+Lv. 6,Pakaian & Dalaman Wanita,1500.0,Perempuan,"41%,",25-34,,"Rp496,3jt",3900.0,264.0,0.7,0,Kreator Kecil Laris,0,K0972
+Lv. 6,Pakaian & Dalaman Wanita,28100.0,Perempuan,"47%,",25-34,Star Creator,"Rp477,3jt",5100.0,501.0,0.7,0,Kreator Kecil Laris,0,K0973
+Lv. 7,Pakaian & Dalaman Wanita,16800.0,Perempuan,"41%,",18-24,Star Creator,"Rp752,2jt",6200.0,1000.0,0.8,0,Kreator Kecil Laris,0,K0974
+Lv. 5,Pakaian & Dalaman Wanita,15800.0,Perempuan,"50%,",25-34,Star Creator,Rp1JT+,5700.0,714.0,1.1,0,Kreator Kecil Laris,0,K0975
+Lv. 6,Pakaian & Dalaman Wanita,174400.0,Perempuan,"59%,",25-34,Star Creator,"Rp755,1jt",5000.0,1500.0,0.9,1,Kreator Besar,1,K0976
+Lv. 7,Pakaian & Dalaman Wanita,13500.0,Perempuan,"21%,",25-34,Star Creator,Rp1JT+,8600.0,43.0,1.1,3,Kreator Laris Minim Tayangan,2,K0977
+Lv. 4,Pakaian & Dalaman Wanita,16700.0,Perempuan,"58%,",25-34,,"Rp31,5jt",348.0,244.0,0.6,4,Kreator Kecil Kurang Laris,3,K0978
+Lv. 6,Pakaian & Dalaman Wanita,54500.0,Perempuan,"49%,",25-34,Star Creator,"Rp613,6jt",7900.0,3100.0,0.8,1,Kreator Besar,1,K0979
+Lv. 7,Pakaian & Dalaman Wanita,712800.0,Perempuan,"48%,",25-34,Star Creator,Rp1JT+,59700.0,946.0,0.8,1,Kreator Besar,1,K0980
+Lv. 7,Pakaian & Dalaman Wanita,123800.0,Perempuan,"54%,",25-34,Star Creator,Rp1JT+,15400.0,1.0,0.8,3,Kreator Laris Minim Tayangan,2,K0981
+Lv. 6,Pakaian & Dalaman Wanita,20900.0,Perempuan,"32%,",25-34,,"Rp484,3jt",5600.0,528.0,1.2,0,Kreator Kecil Laris,0,K0982
+Lv. 7,Pakaian & Dalaman Wanita,250400.0,Perempuan,"62%,",25-34,Star Creator,"Rp907,1jt",7900.0,14900.0,2.0,1,Kreator Besar,1,K0983
+Lv. 6,Pakaian & Dalaman Wanita,158800.0,Perempuan,"52%,",35-44,,"Rp475,8jt",3700.0,141.0,1.9,1,Kreator Besar,1,K0984
+Lv. 6,Pakaian & Dalaman Wanita,68600.0,Perempuan,"59%,",25-34,Star Creator,"Rp474,5jt",6100.0,241.0,0.5,1,Kreator Besar,1,K0985
+Lv. 6,Pakaian & Dalaman Wanita,12400.0,Perempuan,"44%,",25-34,Star Creator,Rp1JT+,2600.0,0.0,0.0,3,Kreator Laris Minim Tayangan,2,K0986
+Lv. 7,Pakaian & Dalaman Wanita,58100.0,Laki-laki,"26%,",35-44,Star Creator,"Rp487,9jt",6600.0,5200.0,4.9,2,Kreator Interaktif,1,K0987
+Lv. 6,Pakaian & Dalaman Wanita,88500.0,Perempuan,"71%,",25-34,,"Rp466,9jt",2500.0,9100.0,1.9,1,Kreator Besar,1,K0988
+Lv. 6,Pakaian & Dalaman Wanita,214400.0,Perempuan,"64%,",35-44,Star Creator,"Rp466,7jt",4500.0,855.0,0.7,1,Kreator Besar,1,K0989
+Lv. 6,Pakaian & Dalaman Wanita,31400.0,Perempuan,"43%,",25-34,Star Creator,Rp1JT+,4000.0,276.0,0.7,0,Kreator Kecil Laris,0,K0990
+Lv. 6,Pakaian & Dalaman Wanita,35400.0,Perempuan,"41%,",25-34,Star Creator,Rp1JT+,6600.0,1600.0,1.1,1,Kreator Besar,1,K0991
+Lv. 7,Pakaian & Dalaman Wanita,17400.0,Perempuan,"27%,",25-34,Star Creator,Rp1JT+,6800.0,262.0,0.9,0,Kreator Kecil Laris,0,K0992
+Lv. 5,Pakaian & Dalaman Wanita,16200.0,Perempuan,"30%,",25-34,Star Creator,"Rp127,2jt",1500.0,214.0,1.5,0,Kreator Kecil Laris,0,K0993
